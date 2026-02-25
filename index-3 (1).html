@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JNM - Entreprise de Technologie Innovante</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            400: '#60a5fa',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            900: '#1e3a8a',
+                            950: '#172554',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #020617;
+            background-image: 
+                radial-gradient(at 0% 0%, hsla(253,16%,7%,1) 0, transparent 50%), 
+                radial-gradient(at 50% 0%, hsla(225,39%,30%,0.2) 0, transparent 50%), 
+                radial-gradient(at 100% 0%, hsla(339,49%,30%,0.2) 0, transparent 50%);
+            background-attachment: fixed;
+            color: #f8fafc;
+        }
+
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .glass-card {
+            background: rgba(30, 41, 59, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 1.5rem;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .glass-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.05), transparent);
+            transform: skewX(-25deg);
+            transition: all 0.7s;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(59, 130, 246, 0.3);
+            box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.5), 0 0 20px rgba(59, 130, 246, 0.1);
+        }
+
+        .glass-card:hover::before {
+            left: 200%;
+        }
+
+        .glass-button {
+            background: rgba(59, 130, 246, 0.1);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            color: #60a5fa;
+            transition: all 0.3s ease;
+        }
+
+        .glass-button:hover {
+            background: rgba(59, 130, 246, 0.2);
+            border-color: rgba(59, 130, 246, 0.6);
+            color: #fff;
+            box-shadow: 0 0 15px rgba(59, 130, 246, 0.3);
+            transform: scale(1.05);
+        }
+
+        .glass-button-primary {
+            background: linear-gradient(135deg, #3b82f6, #2563eb);
+            border: none;
+            box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .glass-button-primary:hover {
+            box-shadow: 0 8px 25px rgba(37, 99, 235, 0.6);
+            transform: translateY(-2px);
+            filter: brightness(1.1);
+        }
+
+        .text-gradient {
+            background: linear-gradient(to right, #60a5fa, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .section-padding {
+            padding-top: 6rem;
+            padding-bottom: 6rem;
+        }
+
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: #60a5fa;
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .blob {
+            position: absolute;
+            filter: blur(80px);
+            z-index: -1;
+            opacity: 0.4;
+            animation: move 10s infinite alternate;
+        }
+
+        @keyframes move {
+            from { transform: translate(0, 0) scale(1); }
+            to { transform: translate(20px, -20px) scale(1.1); }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Blobs en arrière-plan -->
+    <div class="blob bg-brand-600 w-96 h-96 rounded-full top-0 left-0"></div>
+    <div class="blob bg-purple-600 w-80 h-80 rounded-full bottom-0 right-0" style="animation-delay: -5s;"></div>
+    <div class="blob bg-blue-900 w-96 h-96 rounded-full top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-3xl font-extrabold tracking-tighter text-white">
+                        JNM<span class="text-brand-500">.</span>
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#accueil" class="nav-link text-slate-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Accueil</a>
+                        <a href="#apropos" class="nav-link text-slate-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">À propos</a>
+                        <a href="#expertises" class="nav-link text-slate-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Expertises</a>
+                        <a href="#services" class="nav-link text-slate-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Services</a>
+                        <a href="#academy" class="nav-link text-slate-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Academy</a>
+                        <a href="#equipe" class="nav-link text-slate-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Équipe</a>
+                        <a href="#faq" class="nav-link text-slate-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">FAQ</a>
+                        <a href="#avis" class="nav-link text-slate-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Avis</a>
+                        <a href="#contact" class="nav-link text-slate-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Contact</a>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <a href="#soumettre" class="glass-button-primary px-6 py-2.5 rounded-full text-sm font-bold text-white shadow-lg">
+                        Soumettre une idée
+                    </a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-300 hover:text-white focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glass-nav absolute w-full border-t border-slate-700/50">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 flex flex-col">
+                <a href="#accueil" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Accueil</a>
+                <a href="#apropos" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">À propos</a>
+                <a href="#expertises" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Expertises</a>
+                <a href="#services" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Services</a>
+                <a href="#academy" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Academy</a>
+                <a href="#faq" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">FAQ</a>
+                <a href="#avis" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Avis</a>
+                <a href="#contact" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Accueil Hero -->
+    <header id="accueil" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden flex items-center min-h-screen">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="text-center max-w-4xl mx-auto">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card border border-brand-500/30 mb-8 animate-fade-in-up">
+                    <span class="flex h-2 w-2 rounded-full bg-brand-400"></span>
+                    <span class="text-sm font-medium text-slate-300">Fondée en 2025 · France</span>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-8 leading-tight">
+                    Nous créons l'<span class="text-gradient">écosystème numérique</span> de demain.
+                </h1>
+                <p class="mt-4 text-xl md:text-2xl text-slate-400 mb-10 max-w-3xl mx-auto font-light leading-relaxed">
+                    JNM est une structure technologique indépendante. Nous développons, exploitons et structurons des solutions numériques avancées pour dépasser les limites actuelles.
+                </p>
+                
+                <div class="flex flex-wrap justify-center gap-4 mb-12">
+                    <span class="px-5 py-2 rounded-full glass-card text-sm font-medium border-brand-500/20"><i class="fas fa-microchip text-brand-400 mr-2"></i>Technologie utile</span>
+                    <span class="px-5 py-2 rounded-full glass-card text-sm font-medium border-purple-500/20"><i class="fas fa-shield-alt text-purple-400 mr-2"></i>Sécurité</span>
+                    <span class="px-5 py-2 rounded-full glass-card text-sm font-medium border-blue-500/20"><i class="fas fa-brain text-blue-400 mr-2"></i>IA</span>
+                    <span class="px-5 py-2 rounded-full glass-card text-sm font-medium border-indigo-500/20"><i class="fas fa-network-wired text-indigo-400 mr-2"></i>Interconnexion</span>
+                </div>
+
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#services" class="glass-button-primary px-8 py-4 rounded-xl text-lg font-bold text-white">
+                        Découvrir nos services
+                    </a>
+                    <a href="#soumettre" class="glass-button px-8 py-4 rounded-xl text-lg font-bold">
+                        Lancer votre projet
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- À Propos -->
+    <section id="apropos" class="section-padding relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-brand-400 font-semibold tracking-wide uppercase text-sm mb-2">Qui sommes-nous ?</h2>
+                <h3 class="text-3xl md:text-4xl font-bold">Une vision long terme du numérique</h3>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="glass-card p-10">
+                    <h4 class="text-2xl font-bold mb-6">Notre Fonctionnement</h4>
+                    <p class="text-slate-300 leading-relaxed mb-6 text-lg font-light">
+                        JNM agit comme un véritable laboratoire technologique. Chaque projet est conçu pour évoluer, s'interconnecter et s'améliorer dans le temps.
+                    </p>
+                    <p class="text-slate-300 leading-relaxed mb-6 text-lg font-light">
+                        L'objectif n'est pas de créer une application unique, mais un écosystème technologique cohérent capable de centraliser plusieurs services et simplifier l'usage de la technologie.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mt-8">
+                        <div class="border-l-2 border-brand-500 pl-4">
+                            <div class="text-3xl font-bold text-white">10+</div>
+                            <div class="text-sm text-slate-400 mt-1">Projets actifs</div>
+                        </div>
+                        <div class="border-l-2 border-purple-500 pl-4">
+                            <div class="text-3xl font-bold text-white">100%</div>
+                            <div class="text-sm text-slate-400 mt-1">Indépendant</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="glass-card p-6 border-t-4 border-t-green-400">
+                        <div class="text-green-400 mb-4 text-xl font-bold"><i class="fas fa-check-circle mr-2"></i>Ce que JNM EST</div>
+                        <ul class="space-y-3 text-slate-300 text-sm">
+                            <li>Une structure technologique</li>
+                            <li>Un créateur de solutions</li>
+                            <li>Un écosystème évolutif</li>
+                            <li>Une vision long terme</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card p-6 border-t-4 border-t-red-400">
+                        <div class="text-red-400 mb-4 text-xl font-bold"><i class="fas fa-times-circle mr-2"></i>Ce que JNM N'EST PAS</div>
+                        <ul class="space-y-3 text-slate-300 text-sm">
+                            <li>Une simple application</li>
+                            <li>Un produit unique</li>
+                            <li>Un projet figé</li>
+                            <li>Un effet de mode</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card p-6 sm:col-span-2">
+                        <h5 class="font-bold mb-4 text-lg">Méthode de travail</h5>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-slate-800/50 rounded text-sm text-slate-300">Conception structurée</span>
+                            <span class="px-3 py-1 bg-slate-800/50 rounded text-sm text-slate-300">Développement progressif</span>
+                            <span class="px-3 py-1 bg-slate-800/50 rounded text-sm text-slate-300">Tests continus</span>
+                            <span class="px-3 py-1 bg-slate-800/50 rounded text-sm text-slate-300">Sécurité et stabilité</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertises -->
+    <section id="expertises" class="section-padding relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-brand-400 font-semibold tracking-wide uppercase text-sm mb-2">Nos Domaines d'Intervention</h2>
+                <h3 class="text-3xl md:text-4xl font-bold">L'expertise au service de l'innovation</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Carte 1 -->
+                <div class="glass-card p-8 group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-500/20 flex items-center justify-center mb-6 text-brand-400 text-2xl group-hover:scale-110 transition-transform">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Développement</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Applications web et mobiles, logiciels sur mesure, outils internes et systèmes modulaires évolutifs.
+                    </p>
+                </div>
+
+                <!-- Carte 2 -->
+                <div class="glass-card p-8 group">
+                    <div class="w-14 h-14 rounded-2xl bg-purple-500/20 flex items-center justify-center mb-6 text-purple-400 text-2xl group-hover:scale-110 transition-transform">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Intelligence Artificielle</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Assistants intelligents, automatisation, IA éducative, analyse et optimisation des données.
+                    </p>
+                </div>
+
+                <!-- Carte 3 -->
+                <div class="glass-card p-8 group">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-500/20 flex items-center justify-center mb-6 text-emerald-400 text-2xl group-hover:scale-110 transition-transform">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Éducation Numérique</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Outils pédagogiques, plateformes d'apprentissage interactives et solutions assistées par IA.
+                    </p>
+                </div>
+
+                <!-- Carte 4 -->
+                <div class="glass-card p-8 group">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-500/20 flex items-center justify-center mb-6 text-blue-400 text-2xl group-hover:scale-110 transition-transform">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Services Numériques</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Systèmes de gestion, espaces communautaires, solutions centralisées et outils collaboratifs.
+                    </p>
+                </div>
+
+                <!-- Carte 5 -->
+                <div class="glass-card p-8 group">
+                    <div class="w-14 h-14 rounded-2xl bg-pink-500/20 flex items-center justify-center mb-6 text-pink-400 text-2xl group-hover:scale-110 transition-transform">
+                        <i class="fas fa-vr-cardboard"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Tech. Émergentes</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Réalité virtuelle, environnements immersifs, projets expérimentaux et recherche R&D.
+                    </p>
+                </div>
+
+                <!-- Carte 6 -->
+                <div class="glass-card p-8 group border-brand-500/30">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-400 to-purple-500 flex items-center justify-center mb-6 text-white text-2xl group-hover:scale-110 transition-transform">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Interconnexion</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Écosystème de projets interconnectés, création d'API unifiées et synchronisation des données en temps réel.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Prix -->
+    <section id="services" class="section-padding">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-brand-400 font-semibold tracking-wide uppercase text-sm mb-2">Catalogue</h2>
+                <h3 class="text-3xl md:text-4xl font-bold mb-6">Nous réalisons tes idées</h3>
+                <p class="text-slate-400 max-w-2xl mx-auto text-lg">Site web, application, jeu, logiciel ou prototype – on transforme chaque concept en projet concret et professionnel.</p>
+            </div>
+
+            <div class="glass-card overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slate-800/50 text-slate-300 text-sm uppercase tracking-wider border-b border-slate-700/50">
+                                <th class="p-6 font-medium">Type de projet</th>
+                                <th class="p-6 font-medium">Description</th>
+                                <th class="p-6 font-medium text-right">Prix indicatif</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-slate-300 divide-y divide-slate-700/30">
+                            <tr class="hover:bg-slate-800/30 transition-colors">
+                                <td class="p-6 font-semibold text-white">Site vitrine</td>
+                                <td class="p-6 text-slate-400">3-5 pages, design moderne, responsive</td>
+                                <td class="p-6 text-right font-medium text-brand-400">300€ – 800€</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/30 transition-colors">
+                                <td class="p-6 font-semibold text-white">Site e-commerce</td>
+                                <td class="p-6 text-slate-400">Boutique en ligne, catalogue, paiement</td>
+                                <td class="p-6 text-right font-medium text-brand-400">800€ – 2 500€</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/30 transition-colors">
+                                <td class="p-6 font-semibold text-white">Application Web</td>
+                                <td class="p-6 text-slate-400">Outil sur mesure, BDD, dashboard d'admin</td>
+                                <td class="p-6 text-right font-medium text-brand-400">1 500€ – 4 000€</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/30 transition-colors">
+                                <td class="p-6 font-semibold text-white">Application Mobile</td>
+                                <td class="p-6 text-slate-400">iOS ou Android (React Native / Flutter)</td>
+                                <td class="p-6 text-right font-medium text-brand-400">2 000€ – 6 000€</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/30 transition-colors">
+                                <td class="p-6 font-semibold text-white">Logiciel de gestion</td>
+                                <td class="p-6 text-slate-400">Stock, clients, facturation, CRM</td>
+                                <td class="p-6 text-right font-medium text-brand-400">1 500€ – 4 000€</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/30 transition-colors">
+                                <td class="p-6 font-semibold text-white">Jeu / Prototype</td>
+                                <td class="p-6 text-slate-400">Jeu web/mobile ou MVP de votre concept</td>
+                                <td class="p-6 text-right font-medium text-brand-400">500€ – 2 500€</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+                <div class="glass-card p-6 border-t-2 border-t-brand-400">
+                    <h4 class="font-bold text-xl mb-2">Pack Start</h4>
+                    <p class="text-brand-400 font-bold text-2xl mb-4">400€</p>
+                    <p class="text-slate-400 text-sm">Site vitrine 3 pages + 1 template.</p>
+                </div>
+                <div class="glass-card p-6 border-t-2 border-t-purple-400">
+                    <h4 class="font-bold text-xl mb-2">Pack Pro</h4>
+                    <p class="text-purple-400 font-bold text-2xl mb-4">1 200€</p>
+                    <p class="text-slate-400 text-sm">Site 5 pages + application simple interconnectée.</p>
+                </div>
+                <div class="glass-card p-6 border-t-2 border-t-emerald-400">
+                    <h4 class="font-bold text-xl mb-2">Pack Business</h4>
+                    <p class="text-emerald-400 font-bold text-2xl mb-4">2 500€</p>
+                    <p class="text-slate-400 text-sm">Site e-commerce complet + outil de gestion interne.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academy -->
+    <section id="academy" class="section-padding relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glass-card p-8 md:p-12 overflow-hidden relative">
+                <!-- Décoration -->
+                <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 bg-brand-500/20 rounded-full blur-3xl"></div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 relative z-10 items-center">
+                    <div>
+                        <span class="px-4 py-1.5 rounded-full bg-brand-500/20 text-brand-400 text-sm font-bold mb-6 inline-block">JNM CODE ACADEMY</span>
+                        <h3 class="text-3xl md:text-5xl font-bold mb-6 leading-tight">Apprenez à coder,<br>créez votre futur.</h3>
+                        <p class="text-slate-300 text-lg mb-8 font-light leading-relaxed">
+                            Notre mission : Former les jeunes et les débutants aux compétences du numérique et du codage, de façon pratique, accessible et concrète.
+                        </p>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-center text-slate-300"><i class="fas fa-check-circle text-brand-400 mr-3 text-xl"></i>Développement Web (HTML/CSS/JS)</li>
+                            <li class="flex items-center text-slate-300"><i class="fas fa-check-circle text-brand-400 mr-3 text-xl"></i>Programmation (Python, Java, C++)</li>
+                            <li class="flex items-center text-slate-300"><i class="fas fa-check-circle text-brand-400 mr-3 text-xl"></i>Intelligence Artificielle & Data</li>
+                            <li class="flex items-center text-slate-300"><i class="fas fa-check-circle text-brand-400 mr-3 text-xl"></i>Création d'Applications & Jeux</li>
+                        </ul>
+                        <div class="flex gap-4">
+                            <span class="glass-card px-4 py-2 text-sm border-emerald-500/30 text-emerald-400"><i class="fas fa-gift mr-2"></i>Initiations gratuites</span>
+                            <span class="glass-card px-4 py-2 text-sm border-blue-500/30 text-blue-400"><i class="fas fa-laptop-code mr-2"></i>Bootcamps</span>
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 gap-6">
+                        <div class="glass-card p-6 border-l-4 border-l-brand-400">
+                            <p class="italic text-slate-300 mb-4">"J'ai créé mon premier site sans aucune connaissance préalable. L'approche par projet est géniale."</p>
+                            <p class="font-bold text-white text-sm">— Lucas, 16 ans</p>
+                        </div>
+                        <div class="glass-card p-6 border-l-4 border-l-purple-400">
+                            <p class="italic text-slate-300 mb-4">"Enfin quelqu'un qui explique simplement le code sans pression. J'ai pu développer mon portfolio."</p>
+                            <p class="font-bold text-white text-sm">— Camille, 24 ans</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipe -->
+    <section id="equipe" class="section-padding">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="text-center mb-16">
+                  <h2 class="text-brand-400 font-semibold tracking-wide uppercase text-sm mb-2">Les cerveaux</h2>
+                  <h3 class="text-3xl md:text-4xl font-bold">L'équipe derrière l'écosystème</h3>
+              </div>
+
+              <!-- Direction -->
+              <h4 class="text-xl font-bold text-white mb-6 border-b border-slate-700/50 pb-2">Direction & Vision</h4>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+                  <div class="glass-card p-6 flex items-center gap-6">
+                      <div class="w-16 h-16 rounded-full bg-slate-800 border-2 border-brand-500/50 flex items-center justify-center text-xl font-bold text-brand-400 shrink-0">J</div>
+                      <div>
+                          <h4 class="font-bold text-lg text-white">J. NM</h4>
+                          <p class="text-brand-400 text-sm font-medium mb-1">Fondateur & CEO</p>
+                          <p class="text-slate-400 text-sm">Vision stratégique, conception de l'écosystème JNM, direction technologique globale.</p>
+                      </div>
+                  </div>
+                  <div class="glass-card p-6 flex items-center gap-6">
+                      <div class="w-16 h-16 rounded-full bg-slate-800 border-2 border-purple-500/50 flex items-center justify-center text-xl font-bold text-purple-400 shrink-0">AM</div>
+                      <div>
+                          <h4 class="font-bold text-lg text-white">Alexandre Morel</h4>
+                          <p class="text-purple-400 text-sm font-medium mb-1">Chief Technology Officer (CTO)</p>
+                          <p class="text-slate-400 text-sm">Architecture logicielle, choix technologiques, supervision du développement.</p>
+                      </div>
+                  </div>
+              </div>
+
+              <!-- Développement & Tech -->
+              <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-12">
+                  <div>
+                      <h4 class="text-xl font-bold text-white mb-6 border-b border-slate-700/50 pb-2">Pôle Développement</h4>
+                      <div class="space-y-4">
+                          <div class="glass-card p-5 flex items-center gap-4">
+                              <div class="w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 flex items-center justify-center font-bold shrink-0">LP</div>
+                              <div>
+                                  <h5 class="font-bold text-white">Lucas Pereira</h5>
+                                  <p class="text-blue-400 text-xs mb-1">Développeur Full-Stack</p>
+                                  <p class="text-slate-400 text-xs">Applications web, back-end, intégration systèmes.</p>
+                              </div>
+                          </div>
+                          <div class="glass-card p-5 flex items-center gap-4">
+                              <div class="w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 flex items-center justify-center font-bold shrink-0">YB</div>
+                              <div>
+                                  <h5 class="font-bold text-white">Yanis Benkacem</h5>
+                                  <p class="text-blue-400 text-xs mb-1">Développeur Logiciel</p>
+                                  <p class="text-slate-400 text-xs">Outils internes, optimisation, performances.</p>
+                              </div>
+                          </div>
+                          <div class="glass-card p-5 flex items-center gap-4">
+                              <div class="w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 flex items-center justify-center font-bold shrink-0">TR</div>
+                              <div>
+                                  <h5 class="font-bold text-white">Thomas Rivière</h5>
+                                  <p class="text-blue-400 text-xs mb-1">Ingénieur Systèmes & Sécurité</p>
+                                  <p class="text-slate-400 text-xs">Infrastructure, sécurité applicative, fiabilité.</p>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+
+                  <!-- Autres pôles -->
+                  <div>
+                      <h4 class="text-xl font-bold text-white mb-6 border-b border-slate-700/50 pb-2">Pôles d'Expertise</h4>
+                      <div class="space-y-4">
+                          <div class="glass-card p-5 flex items-center gap-4">
+                              <div class="w-12 h-12 rounded-full bg-indigo-500/20 text-indigo-400 flex items-center justify-center font-bold shrink-0">ND</div>
+                              <div>
+                                  <h5 class="font-bold text-white">Nolan Dubois</h5>
+                                  <p class="text-indigo-400 text-xs mb-1">Responsable IA & Automatisation</p>
+                                  <p class="text-slate-400 text-xs">Conception d'assistants intelligents, algorithmique.</p>
+                              </div>
+                          </div>
+                          <div class="glass-card p-5 flex items-center gap-4">
+                              <div class="w-12 h-12 rounded-full bg-pink-500/20 text-pink-400 flex items-center justify-center font-bold shrink-0">EL</div>
+                              <div>
+                                  <h5 class="font-bold text-white">Emma Laurent</h5>
+                                  <p class="text-pink-400 text-xs mb-1">UI / UX Designer</p>
+                                  <p class="text-slate-400 text-xs">Design d'interfaces, expérience utilisateur.</p>
+                              </div>
+                          </div>
+                          <div class="glass-card p-5 flex items-center gap-4">
+                              <div class="w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold shrink-0">SM</div>
+                              <div>
+                                  <h5 class="font-bold text-white">Sarah Mendy</h5>
+                                  <p class="text-emerald-400 text-xs mb-1">Responsable Éducation Numérique</p>
+                                  <p class="text-slate-400 text-xs">Contenus pédagogiques, parcours JNM Academy.</p>
+                              </div>
+                          </div>
+                          <div class="glass-card p-5 flex items-center gap-4">
+                              <div class="w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold shrink-0">HM</div>
+                              <div>
+                                  <h5 class="font-bold text-white">Hugo Martin</h5>
+                                  <p class="text-amber-400 text-xs mb-1">Community & Communication</p>
+                                  <p class="text-slate-400 text-xs">Gestion de la communauté, annonces publiques.</p>
+                              </div>
+                          </div>
+                          <div class="glass-card p-5 flex items-center gap-4">
+                              <div class="w-12 h-12 rounded-full bg-orange-500/20 text-orange-400 flex items-center justify-center font-bold shrink-0">RE</div>
+                              <div>
+                                  <h5 class="font-bold text-white">Rayan El Idrissi</h5>
+                                  <p class="text-orange-400 text-xs mb-1">Chef de Projet Numérique</p>
+                                  <p class="text-slate-400 text-xs">Organisation des projets, suivi, coordination technique.</p>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+              
+              <div class="mt-16 pt-10 border-t border-slate-800/50">
+                  <div class="text-center mb-10">
+                      <h2 class="text-brand-400 font-semibold tracking-wide uppercase text-sm mb-2">Notre Réseau</h2>
+                      <h3 class="text-3xl font-bold">Nos Partenaires</h3>
+                  </div>
+
+                  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                      <div class="glass-card p-6">
+                          <h4 class="font-bold text-brand-400 mb-4 border-b border-slate-700/50 pb-2"><i class="fas fa-code mr-2"></i>Développement & Tech</h4>
+                          <ul class="space-y-4">
+                              <li><strong class="text-white block">TechNova Studio</strong><span class="text-slate-400 text-sm leading-tight block mt-1">Développement web et mobile, collaboration sur certaines apps JNM</span></li>
+                              <li><strong class="text-white block">CodeLab</strong><span class="text-slate-400 text-sm leading-tight block mt-1">Espace collaboratif pour startups et développeurs</span></li>
+                              <li><strong class="text-white block">SoftEdge Solutions</strong><span class="text-slate-400 text-sm leading-tight block mt-1">Experts en logiciels éducatifs et outils numériques</span></li>
+                          </ul>
+                      </div>
+                      
+                      <div class="glass-card p-6">
+                          <h4 class="font-bold text-pink-400 mb-4 border-b border-slate-700/50 pb-2"><i class="fas fa-paint-brush mr-2"></i>Design & UI/UX</h4>
+                          <ul class="space-y-4">
+                              <li><strong class="text-white block">PixelArt Création</strong><span class="text-slate-400 text-sm leading-tight block mt-1">Studio graphique, design des interfaces</span></li>
+                              <li><strong class="text-white block">VisionGraph</strong><span class="text-slate-400 text-sm leading-tight block mt-1">Atelier créatif spécialisé en branding</span></li>
+                          </ul>
+                      </div>
+
+                      <div class="glass-card p-6">
+                          <h4 class="font-bold text-emerald-400 mb-4 border-b border-slate-700/50 pb-2"><i class="fas fa-graduation-cap mr-2"></i>Éducation & Ateliers</h4>
+                          <ul class="space-y-4">
+                              <li><strong class="text-white block">InnovEdu</strong><span class="text-slate-400 text-sm leading-tight block mt-1">Association éducative, création d'ateliers numériques</span></li>
+                              <li><strong class="text-white block">LearnTech Hub</strong><span class="text-slate-400 text-sm leading-tight block mt-1">Partenaire contenus pédagogiques</span></li>
+                          </ul>
+                      </div>
+
+                      <div class="glass-card p-6">
+                          <h4 class="font-bold text-blue-400 mb-4 border-b border-slate-700/50 pb-2"><i class="fas fa-users mr-2"></i>Communautés</h4>
+                          <ul class="space-y-4">
+                              <li><strong class="text-white block">DevCircle</strong><span class="text-slate-400 text-sm leading-tight block mt-1">Communauté de développeurs, partage d'astuces</span></li>
+                              <li><strong class="text-white block">FutureMinds</strong><span class="text-slate-400 text-sm leading-tight block mt-1">Réseau d'innovation et de mentorat</span></li>
+                          </ul>
+                      </div>
+
+                      <div class="glass-card p-6">
+                          <h4 class="font-bold text-purple-400 mb-4 border-b border-slate-700/50 pb-2"><i class="fas fa-flask mr-2"></i>Projets spéciaux</h4>
+                          <ul class="space-y-4">
+                              <li><strong class="text-white block">NextGen Labs</strong><span class="text-slate-400 text-sm leading-tight block mt-1">Laboratoire de prototypage d'applications</span></li>
+                              <li><strong class="text-white block">AR/VR Studio</strong><span class="text-slate-400 text-sm leading-tight block mt-1">Partenaire pour la réalité virtuelle et augmentée</span></li>
+                          </ul>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </section>
+
+    <!-- Soumettre une idée & Contact -->
+    <section id="contact" class="section-padding relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Formulaire -->
+                <div id="soumettre" class="glass-card p-8 md:p-10">
+                    <h3 class="text-3xl font-bold mb-2">Soumettre une idée</h3>
+                    <p class="text-slate-400 mb-8">Transformons ton concept en projet concret. Pas besoin d'être expert, on s'occupe de la technique.</p>
+                    
+                    <form class="space-y-6" id="ideaForm" onsubmit="submitIdea(event)">
+                          <div>
+                              <label class="block text-sm font-medium text-slate-300 mb-2">Ton idée en quelques mots</label>
+                              <textarea id="ideaDesc" rows="4" required class="w-full bg-slate-900/50 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors resize-none" placeholder="Décris ce que tu souhaites créer..."></textarea>
+                          </div>
+                          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                              <div>
+                                  <label class="block text-sm font-medium text-slate-300 mb-2">Type de projet</label>
+                                  <select id="ideaType" class="w-full bg-slate-900/50 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500 transition-colors appearance-none">
+                                      <option value="Site vitrine">Site vitrine</option>
+                                      <option value="Application Web / Mobile">Application Web / Mobile</option>
+                                      <option value="Jeu">Jeu</option>
+                                      <option value="Logiciel interne">Logiciel interne</option>
+                                      <option value="Prototype">Prototype</option>
+                                      <option value="Autre">Autre</option>
+                                  </select>
+                              </div>
+                              <div>
+                                  <label class="block text-sm font-medium text-slate-300 mb-2">Budget approximatif</label>
+                                  <select id="ideaBudget" class="w-full bg-slate-900/50 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500 transition-colors appearance-none">
+                                      <option value="Gratuit">Gratuit</option>
+                                      <option value="Petit budget (&lt; 500€)">Petit budget (&lt; 500€)</option>
+                                      <option value="Moyen (500€ - 2000€)">Moyen (500€ - 2000€)</option>
+                                      <option value="Projet complet (2000€+)">Projet complet (2000€+)</option>
+                                  </select>
+                              </div>
+                          </div>
+                          <button type="submit" class="w-full glass-button-primary py-4 rounded-xl font-bold text-lg shadow-lg flex items-center justify-center">
+                              <i class="fas fa-paper-plane mr-2"></i> Envoyer via Gmail
+                          </button>
+                      </form>
+                      <script>
+                          function submitIdea(e) {
+                              e.preventDefault();
+                              const desc = document.getElementById('ideaDesc').value;
+                              const type = document.getElementById('ideaType').value;
+                              const budget = document.getElementById('ideaBudget').value;
+                              
+                              const subject = encodeURIComponent("Nouvelle Idée de Projet : " + type);
+                              const body = encodeURIComponent(
+                                  "Bonjour l'équipe JNM,\n\nJe souhaite vous soumettre une idée de projet :\n\n" +
+                                  "- Type de projet : " + type + "\n" +
+                                  "- Budget approximatif : " + budget + "\n\n" +
+                                  "- Description de l'idée :\n" + desc + "\n\n" +
+                                  "Dans l'attente de votre retour.\nCordialement,"
+                              );
+                              
+                              window.location.href = "mailto:contact.jnm.official@gmail.com?subject=" + subject + "&body=" + body;
+                          }
+                      </script>
+                </div>
+
+                <!-- Coordonnées et réseaux purs (CE QUE LE USER VEUT) -->
+                <div class="flex flex-col justify-center space-y-8">
+                    <div>
+                        <h2 class="text-brand-400 font-semibold tracking-wide uppercase text-sm mb-2">Contact Direct</h2>
+                        <h3 class="text-4xl font-bold mb-6">Parlons de l'avenir.</h3>
+                        <p class="text-slate-400 text-lg leading-relaxed">
+                            Basés à Blois (France), nous travaillons avec des porteurs de projets dans le monde entier. L'écosystème JNM est ouvert à toutes les collaborations.
+                        </p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <!-- Email -->
+                        <a href="mailto:contact.jnm.official@gmail.com" class="flex items-center p-4 glass-card group hover:bg-slate-800/50">
+                            <div class="w-12 h-12 rounded-full bg-brand-500/20 flex items-center justify-center text-brand-400 group-hover:bg-brand-500 group-hover:text-white transition-colors">
+                                <i class="fas fa-envelope text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <p class="text-sm text-slate-400">Email Officiel</p>
+                                <p class="text-lg font-semibold text-white">contact.jnm.official@gmail.com</p>
+                            </div>
+                        </a>
+
+                        <!-- Telegram -->
+                        <a href="https://t.me/+DvFNZ1FASk41NmQ0" target="_blank" rel="noopener noreferrer" class="flex items-center p-4 glass-card group hover:bg-slate-800/50">
+                            <div class="w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center text-blue-400 group-hover:bg-blue-500 group-hover:text-white transition-colors">
+                                <i class="fab fa-telegram-plane text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <p class="text-sm text-slate-400">Canal Telegram</p>
+                                <p class="text-lg font-semibold text-white">Rejoindre la communauté</p>
+                            </div>
+                        </a>
+
+                        <!-- Instagram -->
+                        <a href="https://instagram.com/jnm_innovationtechnologie" target="_blank" rel="noopener noreferrer" class="flex items-center p-4 glass-card group hover:bg-slate-800/50">
+                            <div class="w-12 h-12 rounded-full bg-pink-500/20 flex items-center justify-center text-pink-400 group-hover:bg-pink-500 group-hover:text-white transition-colors">
+                                <i class="fab fa-instagram text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <p class="text-sm text-slate-400">Instagram</p>
+                                <p class="text-lg font-semibold text-white">@jnm_innovationtechnologie</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+      <!-- FAQ -->
+      <section id="faq" class="section-padding relative">
+          <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="text-center mb-16">
+                  <h2 class="text-brand-400 font-semibold tracking-wide uppercase text-sm mb-2">Questions fréquentes</h2>
+                  <h3 class="text-3xl md:text-4xl font-bold">FAQ Générale</h3>
+              </div>
+              <div class="space-y-4">
+                  <details class="glass-card p-6 group cursor-pointer">
+                      <summary class="font-bold text-lg text-white list-none flex justify-between items-center">
+                          Qu'est-ce que JNM ?
+                          <i class="fas fa-chevron-down text-brand-400 transition-transform group-open:rotate-180"></i>
+                      </summary>
+                      <p class="text-slate-400 mt-4 leading-relaxed">JNM est une entreprise de technologie innovante, pas un simple produit. C'est une structure capable de créer et gérer plusieurs projets numériques.</p>
+                  </details>
+                  <details class="glass-card p-6 group cursor-pointer">
+                      <summary class="font-bold text-lg text-white list-none flex justify-between items-center">
+                          Quels services proposez-vous ?
+                          <i class="fas fa-chevron-down text-brand-400 transition-transform group-open:rotate-180"></i>
+                      </summary>
+                      <p class="text-slate-400 mt-4 leading-relaxed">Développement sur mesure : sites web, applications, logiciels, jeux, prototypes, formation, conseil technique.</p>
+                  </details>
+                  <details class="glass-card p-6 group cursor-pointer">
+                      <summary class="font-bold text-lg text-white list-none flex justify-between items-center">
+                          Puis-je proposer une idée sans budget ?
+                          <i class="fas fa-chevron-down text-brand-400 transition-transform group-open:rotate-180"></i>
+                      </summary>
+                      <p class="text-slate-400 mt-4 leading-relaxed">Oui, nous étudions toutes les idées gratuitement, sans engagement.</p>
+                  </details>
+                  <details class="glass-card p-6 group cursor-pointer">
+                      <summary class="font-bold text-lg text-white list-none flex justify-between items-center">
+                          Comment sont fixés les prix ?
+                          <i class="fas fa-chevron-down text-brand-400 transition-transform group-open:rotate-180"></i>
+                      </summary>
+                      <p class="text-slate-400 mt-4 leading-relaxed">Devis gratuit après analyse du projet. Des options existent pour tous les budgets.</p>
+                  </details>
+                  <details class="glass-card p-6 group cursor-pointer">
+                      <summary class="font-bold text-lg text-white list-none flex justify-between items-center">
+                          Où êtes-vous situés ?
+                          <i class="fas fa-chevron-down text-brand-400 transition-transform group-open:rotate-180"></i>
+                      </summary>
+                      <p class="text-slate-400 mt-4 leading-relaxed">France (Blois), mais nous travaillons à distance avec des clients partout.</p>
+                  </details>
+                  <details class="glass-card p-6 group cursor-pointer">
+                      <summary class="font-bold text-lg text-white list-none flex justify-between items-center">
+                          Combien de temps dure un projet ?
+                          <i class="fas fa-chevron-down text-brand-400 transition-transform group-open:rotate-180"></i>
+                      </summary>
+                      <p class="text-slate-400 mt-4 leading-relaxed">Quelques jours à plusieurs mois selon la complexité.</p>
+                  </details>
+                  <details class="glass-card p-6 group cursor-pointer">
+                      <summary class="font-bold text-lg text-white list-none flex justify-between items-center">
+                          Proposez-vous un support après livraison ?
+                          <i class="fas fa-chevron-down text-brand-400 transition-transform group-open:rotate-180"></i>
+                      </summary>
+                      <p class="text-slate-400 mt-4 leading-relaxed">Oui, maintenance et support inclus selon la formule choisie.</p>
+                  </details>
+                  <details class="glass-card p-6 group cursor-pointer">
+                      <summary class="font-bold text-lg text-white list-none flex justify-between items-center">
+                          Quels langages / technologies utilisez-vous ?
+                          <i class="fas fa-chevron-down text-brand-400 transition-transform group-open:rotate-180"></i>
+                      </summary>
+                      <p class="text-slate-400 mt-4 leading-relaxed">HTML, CSS, JavaScript, Python, Java, C++, React, Flutter, et bien d'autres selon les besoins.</p>
+                  </details>
+                  <details class="glass-card p-6 group cursor-pointer">
+                      <summary class="font-bold text-lg text-white list-none flex justify-between items-center">
+                          JNM est-elle une entreprise officielle ?
+                          <i class="fas fa-chevron-down text-brand-400 transition-transform group-open:rotate-180"></i>
+                      </summary>
+                      <p class="text-slate-400 mt-4 leading-relaxed">Oui, immatriculée en France (RNE), Code APE 6201Z – Programmation informatique.</p>
+                  </details>
+              </div>
+              <style>
+                  details > summary::-webkit-details-marker { display: none; }
+              </style>
+          </div>
+      </section>
+
+      <!-- Avis Clients -->
+      <section id="avis" class="section-padding relative z-10">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="text-center mb-16">
+                  <h2 class="text-brand-400 font-semibold tracking-wide uppercase text-sm mb-2">Témoignages</h2>
+                  <h3 class="text-3xl md:text-4xl font-bold">Avis Clients</h3>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                  <div class="glass-card p-6 border-l-4 border-l-brand-400">
+                      <p class="italic text-slate-300 mb-4">"JNM a créé le site de mon entreprise en 2 semaines. Travail propre, à l'écoute."</p>
+                      <p class="font-bold text-white text-sm">— Sophie, commerçante</p>
+                  </div>
+                  <div class="glass-card p-6 border-l-4 border-l-purple-400">
+                      <p class="italic text-slate-300 mb-4">"L'équipe a compris mon idée et l'a transformée en application fonctionnelle."</p>
+                      <p class="font-bold text-white text-sm">— Thomas, entrepreneur</p>
+                  </div>
+                  <div class="glass-card p-6 border-l-4 border-l-emerald-400">
+                      <p class="italic text-slate-300 mb-4">"Formation au top, j'ai enfin compris le code sans me prendre la tête."</p>
+                      <p class="font-bold text-white text-sm">— Lucas, 17 ans</p>
+                  </div>
+                  <div class="glass-card p-6 border-l-4 border-l-blue-400">
+                      <p class="italic text-slate-300 mb-4">"Site e-commerce livré dans les temps, support réactif. Je recommande."</p>
+                      <p class="font-bold text-white text-sm">— Karim, gérant de boutique</p>
+                  </div>
+                  <div class="glass-card p-6 border-l-4 border-l-pink-400">
+                      <p class="italic text-slate-300 mb-4">"Grâce à JNM Code Academy, j'ai décroché un stage dans le développement."</p>
+                      <p class="font-bold text-white text-sm">— Aïssata, 19 ans</p>
+                  </div>
+              </div>
+          </div>
+      </section>
+
+      <!-- Mentions Légales, Politique de Confidentialité, CGU -->
+      <section id="legal" class="section-padding relative">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-sm text-slate-400">
+                  <div class="glass-card p-8">
+                      <h4 class="font-bold text-white mb-6 text-xl border-b border-slate-700 pb-2">Mentions Légales</h4>
+                      <ul class="space-y-3">
+                          <li><strong class="text-slate-300">Raison sociale :</strong> JNM</li>
+                          <li><strong class="text-slate-300">Statut juridique :</strong> SAS (en cours d'immatriculation définitive)</li>
+                          <li><strong class="text-slate-300">Siège social :</strong> Blois, France</li>
+                          <li><strong class="text-slate-300">Code APE :</strong> 6201Z – Programmation informatique</li>
+                          <li><strong class="text-slate-300">Directeur de la publication :</strong> J. NM</li>
+                      </ul>
+                      <p class="mt-6 text-xs text-slate-500">L'intégralité des contenus présentés sur ce site (textes, images, logos, codes) est la propriété exclusive de JNM, sauf mention contraire.</p>
+                  </div>
+
+                  <div class="glass-card p-8">
+                      <h4 class="font-bold text-white mb-6 text-xl border-b border-slate-700 pb-2">Politique de Confidentialité</h4>
+                      <ul class="space-y-3">
+                          <li><strong class="text-slate-300">Données collectées :</strong> Nom, Email, Contenu du message, Fichiers partagés.</li>
+                          <li><strong class="text-slate-300">Utilisation :</strong> Répondre à vos demandes, Étudier vos projets, Améliorer nos services.</li>
+                          <li><strong class="text-slate-300">Partage :</strong> Aucune donnée n'est vendue ou partagée avec des tiers sans votre accord explicite.</li>
+                      </ul>
+                      <p class="mt-6 text-xs text-slate-500">Ce site utilise des cookies techniques indispensables à son fonctionnement.</p>
+                  </div>
+
+                  <div class="glass-card p-8">
+                      <h4 class="font-bold text-white mb-6 text-xl border-b border-slate-700 pb-2">Conditions Générales d'Utilisation</h4>
+                      <ul class="space-y-3">
+                          <li><strong class="text-slate-300">Acceptation :</strong> L'utilisation du site implique l'acceptation pleine et entière des conditions.</li>
+                          <li><strong class="text-slate-300">Devis et paiement :</strong> Devis gratuits (valables 30 jours). Un acompte de 30 à 50% peut être demandé.</li>
+                          <li><strong class="text-slate-300">Propriété intellectuelle :</strong> Les codes sources et designs restent la propriété de JNM jusqu'au paiement intégral.</li>
+                      </ul>
+                  </div>
+              </div>
+          </div>
+      </section>
+  
+    <!-- Footer -->
+    <footer class="border-t border-slate-800/60 bg-slate-950/50 backdrop-blur-lg mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="text-center md:text-left">
+                    <a href="#" class="text-2xl font-extrabold tracking-tighter text-white block mb-2">
+                        JNM<span class="text-brand-500">.</span>
+                    </a>
+                    <p class="text-slate-400 text-sm">Entreprise de technologie innovante.</p>
+                    <p class="text-slate-500 text-xs mt-1 italic">"Une seule app pour tout vivre"</p>
+                </div>
+                
+                <div class="flex flex-wrap justify-center gap-6 text-sm text-slate-400">
+                    <a href="#" class="hover:text-white transition-colors">Mentions légales</a>
+                    <a href="#" class="hover:text-white transition-colors">Confidentialité</a>
+                    <a href="#" class="hover:text-white transition-colors">CGU</a>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-800/60 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-500 text-sm">© 2025 JNM - Tous droits réservés.</p>
+                <p class="text-slate-500 text-xs">Siège social : Blois, France | Code APE 6201Z</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            var menu = document.getElementById('mobile-menu');
+            if(menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+            } else {
+                menu.classList.add('hidden');
+            }
+        });
+
+        // Close mobile menu on link click
+        var mobileLinks = document.querySelectorAll('#mobile-menu a');
+        mobileLinks.forEach(function(link) {
+            link.addEventListener('click', function() {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+        
+        // Sticky nav background change on scroll
+        window.addEventListener('scroll', function() {
+            var nav = document.getElementById('navbar');
+            if (window.scrollY > 10) {
+                nav.style.background = 'rgba(15, 23, 42, 0.9)';
+                nav.style.boxShadow = '0 4px 30px rgba(0, 0, 0, 0.5)';
+            } else {
+                nav.style.background = 'rgba(15, 23, 42, 0.6)';
+                nav.style.boxShadow = 'none';
+            }
+        });
+    </script>
+</body>
+</html>

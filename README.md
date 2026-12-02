@@ -6,7 +6,11 @@ J’explore l’intelligence artificielle, les systèmes autonomes, le génie lo
 
 [Visiter le portail](https://joselobinho100.github.io/Joselobinho100/) · [Divisions](#divisions) · [Bibliothèque](docs/README.md) · [Feuille de route](ROADMAP.md) · [Contributions GitHub](https://github.com/joselobinho100#contribution-activity)
 
-## Projet public
+## Projets et identité visuelle
+
+[Consulter les fiches du catalogue](docs/PROJECTS.md) · [Voir les neuf visuels](https://joselobinho100.github.io/Joselobinho100/#identite)
+
+### Projet public
 
 | Projet | Type | Maturité |
 | --- | --- | --- |

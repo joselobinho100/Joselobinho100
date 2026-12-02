@@ -36,3 +36,10 @@ p { color: #bac8de; line-height: 1.6; margin: 0 0 1rem; max-width: 65ch }
 footer .wrap { justify-content: space-between }
 @media (max-width: 640px) { .navlinks { order: 3; width: 100%; margin: 0 } .github { margin-left: auto } .feature { grid-template-columns: 1fr } }
 @media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto } }
+summary { color: #a9ceff; cursor: pointer }
+dt { font-weight: 700; margin-top: .65rem }
+dd { margin: .2rem 0 0; color: #bac8de; line-height: 1.5 }
+.gallery figure { margin: 0; overflow: hidden; border: 1px solid #25385d; border-radius: .85rem; background: #101b32 }
+.gallery figure img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #05070d }
+.gallery figcaption { padding: .8rem 1rem }
+

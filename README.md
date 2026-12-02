@@ -53,7 +53,9 @@ Relevé de l’historique de `main` avant cette mise à jour. Le calendrier GitH
 - **Centre de connaissances** Guides, formations et documentation technique.
 - **Systèmes et sécurité** Isolation, permissions et sécurité des applications.
 
-## Premiers outils et guides
+## Outils et guides
+
+[Universal MCP Bridge](lab/MCP.md) · [JNM File Manager](lab/FILE-MANAGER.md) · [Évaluation reproductible](research/README.md)
 
 [Historique SQLite des agents](lab/README.md) · [Diagnostic de volume](lab/SYSTEM-REPORT.md) · [Guides et exercices](docs/academy/README.md)
 

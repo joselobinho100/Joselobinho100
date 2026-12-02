@@ -14,79 +14,73 @@ Centraliser les divisions, projets et ressources JNM.
 
 ## Autonomous Desktop Agent / JNM Agent
 
-**Agent IA · L0 Concept**
+**Agent · L1 Expérimental**
 
-Aider à organiser des fichiers et résumer des documents dans un espace de travail local.
+- **Périmètre** — Plan JSON de classement par extension, sans écriture.
+- **Prochaine étape** — Ajouter une étape de validation avant toute opération.
+- **Critère de validation** — Le plan proposé correspond aux fichiers du dossier et laisse les fichiers en place.
 
-- **Périmètre** — Plan d’actions consultable, adaptateurs d’outils, journal et confirmation des écritures.
-- **Prochaine étape** — Prototyper le classement d’un dossier de fichiers fictifs.
-- **Critère de validation** — Le plan s’affiche avant modification et chaque action approuvée figure au journal.
+[Ouvrir la réalisation](../lab/AGENT-PLAN.md)
 
 ## System Optimizer
 
 **Script · L1 Expérimental**
 
-[Tester le diagnostic de volume](../lab/SYSTEM-REPORT.md)
+- **Périmètre** — Diagnostic Python de capacité du volume et export JSON.
+- **Prochaine étape** — Ajouter des indicateurs de diagnostic Windows en lecture seule.
+- **Critère de validation** — Le rapport indique la capacité, l’espace utilisé et l’espace disponible.
 
-Aider à diagnostiquer l’utilisation du disque et les paramètres système sous Windows.
-
-- **Périmètre** — Rapport PowerShell en lecture seule et export JSON.
-- **Prochaine étape** — Mesurer l’espace occupé dans des répertoires de test.
-- **Critère de validation** — Le rapport distingue espace utilisé, erreurs d’accès et recommandations.
+[Ouvrir la réalisation](../lab/SYSTEM-REPORT.md)
 
 ## Universal MCP Bridge
 
-**Plugin · L0 Concept**
+**Plugin · L1 Expérimental**
 
-Exposer des outils locaux à des assistants qui parlent MCP.
+- **Périmètre** — Serveur STDIO Python avec un outil de comptage de texte.
+- **Prochaine étape** — Vérifier l’intégration avec différents clients MCP.
+- **Critère de validation** — Le test négocie une version, découvre l’outil et vérifie les entrées valides et invalides.
 
-- **Périmètre** — Adaptateur Python, catalogue d’outils, validation d’entrées et journal des appels.
-- **Prochaine étape** — Connecter un outil fictif de recherche documentaire.
-- **Critère de validation** — Des entrées valides produisent un résultat, les entrées invalides renvoient une erreur lisible.
+[Ouvrir la réalisation](../lab/MCP.md)
 
 ## Web Security Lab
 
 **Formation défensive · Premier exercice publié**
 
-[Exercice de revue défensive](academy/securite-web.md)
+- **Périmètre** — Revue de code des frontières entre données, requêtes et rendu.
+- **Prochaine étape** — Ajouter un exercice sur les contrôles d’accès.
+- **Critère de validation** — Le lecteur localise les protections du bureau et compare ses réponses au corrigé.
 
-Apprendre à relever et corriger des erreurs de sécurité web.
-
-- **Périmètre** — Exercices de revue de code, fiches de correction et tests de validation des protections.
-- **Prochaine étape** — Documenter le traitement des entrées avec requêtes paramétrées et encodage de sortie.
-- **Critère de validation** — Le guide explique chaque défense et les tests vérifient son comportement attendu.
+[Ouvrir la réalisation](../docs/academy/securite-web.md)
 
 ## JNM File Manager
 
-**Logiciel desktop · L0 Concept**
+**Logiciel desktop · L1 Expérimental**
 
-Faciliter la navigation, la recherche et le classement de fichiers sous Windows.
+- **Périmètre** — Explorateur graphique en lecture seule avec sélection de dossier et filtre de noms.
+- **Prochaine étape** — Ajouter la sélection multiple et les opérations sur les fichiers.
+- **Critère de validation** — L’inventaire indique les noms, catégories et tailles des fichiers, avec filtrage.
 
-- **Périmètre** — Vue à deux panneaux, aperçu et opérations de copie et déplacement.
-- **Prochaine étape** — Prototyper les opérations dans deux répertoires temporaires.
-- **Critère de validation** — Les conflits et erreurs d’accès sont signalés et le résultat des opérations est vérifiable.
+[Ouvrir la réalisation](../lab/FILE-MANAGER.md)
 
 ## Advanced Python Techniques
 
 **Tutoriel · Premier chapitre publié**
 
-[Itérateurs et générateurs](academy/python.md)
+- **Périmètre** — Itérateurs et générateurs avec exemple et exercice corrigé.
+- **Prochaine étape** — Rédiger le chapitre sur le typage.
+- **Critère de validation** — Les exemples et la correction s’exécutent sous Python.
 
-Approfondir le typage, les itérateurs, les exceptions et la concurrence.
-
-- **Périmètre** — Chapitres courts avec exemples exécutables et exercices corrigés.
-- **Prochaine étape** — Écrire un premier chapitre sur les itérateurs et générateurs.
-- **Critère de validation** — Les exemples s’exécutent à partir des instructions et les résultats attendus sont indiqués.
+[Ouvrir la réalisation](../docs/academy/python.md)
 
 ## No Guardrail AI Research
 
-**Recherche sur les garde-fous · L0 Concept**
+**Recherche · Référence déterministe publiée**
 
-Mesurer l’effet de différentes politiques sur des tâches bénignes.
+- **Périmètre** — Deux politiques comparées sur quatre tâches bénignes fictives.
+- **Prochaine étape** — Exécuter le protocole sur des modèles et consigner leurs versions.
+- **Critère de validation** — La commande reproduit le tableau des résultats.
 
-- **Périmètre** — Corpus synthétique, versions de modèles consignées et grille pour le taux de réussite et les refus injustifiés.
-- **Prochaine étape** — Définir un protocole comparatif pour des tâches de résumé et de classement fictives.
-- **Critère de validation** — Les résultats indiquent les paramètres, limites et données nécessaires à leur reproduction.
+[Ouvrir la réalisation](../research/README.md)
 
 ## JNM Documentation Center
 

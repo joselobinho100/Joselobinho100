@@ -1,5 +1,10 @@
 # Historique
 
+## Prototypes JNM
+
+- Serveur MCP STDIO et explorateur de fichiers graphique.
+- Catalogue synchronisé avec les outils, exercices et résultats disponibles.
+
 ## Bureau des agents
 
 - Démo interactive, lecture du journal et import JSON local.

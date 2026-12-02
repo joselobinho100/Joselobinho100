@@ -1,0 +1,169 @@
+"use strict";
+
+const states = new Map([
+  ["idle", "Au repos"], ["working", "En cours"], ["waiting", "En attente"],
+  ["done", "Terminé"], ["error", "Erreur"],
+]);
+const demonstration = [
+  {
+    "agent": "Coordination",
+    "state": "working",
+    "message": "Découpe la mission de documentation."
+  },
+  {
+    "agent": "Code",
+    "state": "working",
+    "message": "Prépare la structure du guide."
+  },
+  {
+    "agent": "Relecture",
+    "state": "waiting",
+    "message": "Attend la première version."
+  },
+  {
+    "agent": "Code",
+    "state": "done",
+    "message": "Le guide est prêt à relire."
+  },
+  {
+    "agent": "Relecture",
+    "state": "working",
+    "message": "Vérifie les exemples et les liens."
+  },
+  {
+    "agent": "Relecture",
+    "state": "done",
+    "message": "Les exemples et liens sont validés."
+  },
+  {
+    "agent": "Coordination",
+    "state": "done",
+    "message": "Clôture la mission."
+  }
+];
+const element = (id) => document.getElementById(id);
+let events = demonstration;
+let position = 0;
+let selected = "";
+let timer;
+
+function validate(records) {
+  if (!Array.isArray(records) || records.length < 1 || records.length > 2000) {
+    throw new Error("Le journal doit contenir de 1 à 2 000 événements.");
+  }
+  for (const [index, event] of records.entries()) {
+    if (!event || typeof event.agent !== "string" || !event.agent.trim() ||
+        event.agent.length > 60 || !states.has(event.state) ||
+        typeof event.message !== "string" || event.message.length > 500) {
+      throw new Error("Événement invalide à la ligne du journal " + (index + 1) + ".");
+    }
+  }
+  if (new Set(records.map(({agent}) => agent)).size > 40) {
+    throw new Error("Le bureau accepte jusqu’à 40 agents.");
+  }
+  return records;
+}
+
+function stop() {
+  clearInterval(timer);
+  timer = undefined;
+  element("play").textContent = "Lecture";
+  element("play").setAttribute("aria-pressed", "false");
+}
+
+function updateJournal(latest) {
+  const active = latest.get(selected);
+  element("focus").textContent = selected
+    ? selected + " · " + (active ? states.get(active.state) : "Au repos")
+    : "Sélectionne un poste pour filtrer le journal.";
+  const entries = events.slice(0, position)
+    .filter((event) => !selected || event.agent === selected).reverse().slice(0, 20);
+  element("journal").replaceChildren(...entries.map((event) => {
+    const item = document.createElement("li");
+    item.textContent = event.agent + " · " + event.message;
+    return item;
+  }));
+}
+
+function draw() {
+  const latest = new Map();
+  for (const event of events.slice(0, position)) latest.set(event.agent, event);
+  for (const desk of element("desks").children) {
+    const state = latest.get(desk.dataset.agent)?.state ?? "idle";
+    desk.dataset.state = state;
+    desk.lastElementChild.textContent = states.get(state);
+    desk.setAttribute("aria-pressed", String(selected === desk.dataset.agent));
+  }
+  updateJournal(latest);
+  element("step").textContent = "Événement " + position + " / " + events.length;
+  element("back").disabled = position === 0;
+  element("next").disabled = position === events.length;
+}
+
+function load(records, source) {
+  stop();
+  events = records;
+  selected = "";
+  position = 0;
+  element("source").textContent = source;
+  const desks = [...new Set(events.map(({agent}) => agent))].map((agent) => {
+    const desk = document.createElement("button");
+    desk.type = "button";
+    desk.className = "desk";
+    desk.dataset.agent = agent;
+    const name = document.createElement("strong");
+    name.textContent = agent;
+    desk.append(name, document.createElement("span"));
+    desk.addEventListener("click", () => {
+      selected = selected === agent ? "" : agent;
+      draw();
+    });
+    return desk;
+  });
+  element("desks").replaceChildren(...desks);
+  draw();
+}
+
+function advance() {
+  position = Math.min(events.length, position + 1);
+  if (position === events.length) stop();
+  draw();
+}
+
+element("next").addEventListener("click", advance);
+element("back").addEventListener("click", () => { stop(); position--; draw(); });
+element("restart").addEventListener("click", () => { stop(); position = 0; draw(); });
+element("play").addEventListener("click", () => {
+  if (timer !== undefined) { stop(); return; }
+  if (position === events.length) { position = 0; draw(); }
+  element("play").textContent = "Pause";
+  element("play").setAttribute("aria-pressed", "true");
+  timer = setInterval(advance, 1250);
+});
+
+let importVersion = 0;
+element("import").addEventListener("change", async (event) => {
+  const version = ++importVersion;
+  const file = event.target.files[0];
+  if (!file) return;
+  try {
+    if (file.size > 2000000) throw new Error("Le fichier dépasse 2 Mo.");
+    const records = validate(JSON.parse(await file.text()));
+    if (version !== importVersion) return;
+    load(records, "Journal importé");
+    element("feedback").textContent = records.length + " événements importés.";
+  } catch (error) {
+    if (version === importVersion) {
+      element("feedback").textContent = error instanceof SyntaxError
+        ? "Le fichier ne contient pas de JSON valide." : error.message;
+    }
+  }
+});
+element("demo").addEventListener("click", () => {
+  importVersion++;
+  element("import").value = "";
+  element("feedback").textContent = "";
+  load(demonstration, "Démonstration");
+});
+load(demonstration, "Démonstration");
+

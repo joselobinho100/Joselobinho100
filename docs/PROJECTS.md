@@ -104,3 +104,12 @@ Présenter les visuels de marque et accueillir les futures démonstrations JNM.
 - **Prochaine étape** — Ajouter les démos au fil des publications.
 - **Critère de validation** — Chaque démo publiée est liée à une fiche de projet.
 
+## Bureau des agents JNM
+
+**Application web · L2 Prototype**
+
+- **Périmètre** — Simulation, lecture pas à pas, filtrage par agent et import JSON local.
+- **Prochaine étape** — Écrire un adaptateur d’export pour une source d’événements réelle.
+- **Critère de validation** — Chaque poste affiche le dernier état connu au point sélectionné de la lecture.
+
+[Démo](https://joselobinho100.github.io/Joselobinho100/bureau/) · [Format et sources](../bureau/README.md)

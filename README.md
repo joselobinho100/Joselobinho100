@@ -1,4 +1,4 @@
-![JNM Technology](assets/jnm/banner.jpg)
+<p align="center"><a href="https://joselobinho100.github.io/Joselobinho100/"><img src="assets/jnm/banner.jpg" alt="JNM Technology — Innovate, Build, Explore" width="100%"></a></p>
 
 # José · JNM Technology
 
@@ -6,15 +6,27 @@ J’explore l’intelligence artificielle, les systèmes autonomes, le génie lo
 
 [Visiter le portail](https://joselobinho100.github.io/Joselobinho100/) · [Divisions](#divisions) · [Bibliothèque](docs/README.md) · [Feuille de route](ROADMAP.md) · [Contributions GitHub](https://github.com/joselobinho100#contribution-activity)
 
+## À découvrir
+
+| Projet | Ce que tu peux explorer |
+| --- | --- |
+| **[Portail JNM Technology](https://joselobinho100.github.io/Joselobinho100/)** | Les 12 divisions, le catalogue et les visuels de marque |
+| **[Bureau des agents](https://joselobinho100.github.io/Joselobinho100/bureau/)** | Trois postes de démonstration, un journal filtrable et la lecture d’un export JSON |
+| **[Bibliothèque technique](docs/README.md)** | Les domaines de formation et les critères de maturité des projets |
+
+## Technologies utilisées
+
+**HTML · CSS · JavaScript · JSON · GitHub Pages**
+
+Le bureau utilise les API du navigateur pour lire les fichiers localement et reconstruire l’état des agents à chaque étape.
+
+## Activité GitHub
+
+[Calendrier des contributions](https://github.com/joselobinho100#contribution-activity) · [Historique des commits](https://github.com/joselobinho100/Joselobinho100/commits/main/) · [Voir les dépôts publics](https://github.com/joselobinho100?tab=repositories&type=public)
+
 ## Projets et identité visuelle
 
 [Consulter les fiches du catalogue](docs/PROJECTS.md) · [Voir les neuf visuels](https://joselobinho100.github.io/Joselobinho100/#identite)
-
-### Projet public
-
-| Projet | Type | Maturité |
-| --- | --- | --- |
-| [Portail JNM Technology](https://github.com/joselobinho100/Joselobinho100) | Application web | L2 · Prototype |
 
 ## Divisions
 

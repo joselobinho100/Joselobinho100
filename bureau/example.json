@@ -1,0 +1,37 @@
+[
+  {
+    "agent": "Coordination",
+    "state": "working",
+    "message": "Découpe la mission de documentation."
+  },
+  {
+    "agent": "Code",
+    "state": "working",
+    "message": "Prépare la structure du guide."
+  },
+  {
+    "agent": "Relecture",
+    "state": "waiting",
+    "message": "Attend la première version."
+  },
+  {
+    "agent": "Code",
+    "state": "done",
+    "message": "Le guide est prêt à relire."
+  },
+  {
+    "agent": "Relecture",
+    "state": "working",
+    "message": "Vérifie les exemples et les liens."
+  },
+  {
+    "agent": "Relecture",
+    "state": "done",
+    "message": "Les exemples et liens sont validés."
+  },
+  {
+    "agent": "Coordination",
+    "state": "done",
+    "message": "Clôture la mission."
+  }
+]

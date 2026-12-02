@@ -26,3 +26,9 @@ button:focus-visible, input:focus-visible { outline: 2px solid white; outline-of
 .import { display: grid; gap: .55rem; padding-block: 1rem }
 .import input { width: 100%; font: inherit }
 @media (max-width: 760px) { .layout { grid-template-columns: 1fr } }
+.floor { background-image: repeating-linear-gradient(28deg, transparent 0 23px, #5998ff3b 24px, transparent 25px 48px), repeating-linear-gradient(152deg, transparent 0 23px, #5998ff3b 24px, transparent 25px 48px), radial-gradient(ellipse at top, #214880, #0a162b 75%); background-size: auto }
+.agent-avatar { width: 18px; height: 18px; margin: 0 0 .65rem .5rem; border-radius: 35% 35% 20% 20%; background: var(--signal); box-shadow: 0 7px 0 -3px var(--signal), 0 0 14px var(--signal) }
+.desk[data-state="working"] .agent-avatar { animation: shift .8s ease-in-out infinite alternate }
+@keyframes shift { to { transform: translateX(10px) translateY(-2px) } }
+@media (prefers-reduced-motion: reduce) { .desk[data-state="working"] .agent-avatar { animation: none } }
+

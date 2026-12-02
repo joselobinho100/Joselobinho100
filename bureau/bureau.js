@@ -54,6 +54,7 @@ function validate(records) {
   for (const [index, event] of records.entries()) {
     if (!event || typeof event.agent !== "string" || !event.agent.trim() ||
         event.agent.length > 60 || !states.has(event.state) ||
+        (event.parent != null && (typeof event.parent !== "string" || event.parent.length > 60 || !event.parent.trim() || event.parent === event.agent)) ||
         typeof event.message !== "string" || event.message.length > 500) {
       throw new Error("Événement invalide à la ligne du journal " + (index + 1) + ".");
     }
@@ -91,7 +92,8 @@ function draw() {
   for (const desk of element("desks").children) {
     const state = latest.get(desk.dataset.agent)?.state ?? "idle";
     desk.dataset.state = state;
-    desk.lastElementChild.textContent = states.get(state);
+    const parent = latest.get(desk.dataset.agent)?.parent;
+    desk.lastElementChild.textContent = states.get(state) + (parent ? " · Sous-agent de " + parent : "");
     desk.setAttribute("aria-pressed", String(selected === desk.dataset.agent));
   }
   updateJournal(latest);
@@ -113,7 +115,10 @@ function load(records, source) {
     desk.dataset.agent = agent;
     const name = document.createElement("strong");
     name.textContent = agent;
-    desk.append(name, document.createElement("span"));
+    const avatar = document.createElement("div");
+    avatar.className = "agent-avatar";
+    avatar.setAttribute("aria-hidden", "true");
+    desk.append(avatar, name, document.createElement("span"));
     desk.addEventListener("click", () => {
       selected = selected === agent ? "" : agent;
       draw();
@@ -166,4 +171,3 @@ element("demo").addEventListener("click", () => {
   load(demonstration, "Démonstration");
 });
 load(demonstration, "Démonstration");
-

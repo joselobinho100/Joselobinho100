@@ -1,5 +1,7 @@
 # Bibliothèque technique JNM
 
+[Consulter les premiers guides et exercices](academy/README.md)
+
 | Domaine | Sujets |
 | --- | --- |
 | AI Academy | Modèles, évaluation et RAG |

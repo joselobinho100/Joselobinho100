@@ -14,13 +14,23 @@ J’explore l’intelligence artificielle, les systèmes autonomes, le génie lo
 | **[Bureau des agents](https://joselobinho100.github.io/Joselobinho100/bureau/)** | Trois postes de démonstration, un journal filtrable et la lecture d’un export JSON |
 | **[Bibliothèque technique](docs/README.md)** | Les domaines de formation et les critères de maturité des projets |
 
+[![Portail JNM Technology](assets/jnm/card-portal.svg)](https://joselobinho100.github.io/Joselobinho100/)
+
+[![Bureau des agents](assets/jnm/card-office.svg)](https://joselobinho100.github.io/Joselobinho100/bureau/)
+
+[![Bibliothèque technique](assets/jnm/card-docs.svg)](docs/README.md)
+
 ## Technologies utilisées
 
-**HTML · CSS · JavaScript · JSON · GitHub Pages**
+![HTML, CSS, JavaScript, JSON, Python et GitHub Pages](assets/jnm/tech.svg)
 
 Le bureau utilise les API du navigateur pour lire les fichiers localement et reconstruire l’état des agents à chaque étape.
 
 ## Activité GitHub
+
+![Activité du dépôt JNM, 1 commit le 25 février et 4 le 3 décembre avant cette mise à jour](assets/jnm/activity.svg)
+
+Relevé de l’historique de `main` avant cette mise à jour. Le calendrier GitHub ci-dessous affiche l’activité publique du compte.
 
 [Calendrier des contributions](https://github.com/joselobinho100#contribution-activity) · [Historique des commits](https://github.com/joselobinho100/Joselobinho100/commits/main/) · [Voir les dépôts publics](https://github.com/joselobinho100?tab=repositories&type=public)
 
@@ -43,6 +53,12 @@ Le bureau utilise les API du navigateur pour lire les fichiers localement et rec
 - **Centre de connaissances** Guides, formations et documentation technique.
 - **Systèmes et sécurité** Isolation, permissions et sécurité des applications.
 
+## Premiers outils et guides
+
+[Historique SQLite des agents](lab/README.md) · [Diagnostic de volume](lab/SYSTEM-REPORT.md) · [Guides et exercices](docs/academy/README.md)
+
 ## Participer
+
+[Contacter JNM via les issues publiques](https://github.com/joselobinho100/Joselobinho100/issues/new/choose)
 
 [Contribuer](CONTRIBUTING.md) · [Signaler une vulnérabilité](SECURITY.md) · [Historique](CHANGELOG.md)

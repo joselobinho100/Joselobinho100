@@ -1,0 +1,20 @@
+# Historique local des agents
+
+Python 3.10 ou plus récent. La commande `append` reçoit un événement JSON produit par le client. Le champ `mission` identifie le journal à exporter et `parent` identifie éventuellement l’agent qui a lancé le sous-agent. L’export conserve les 2 000 derniers événements dans l’ordre et peut être importé dans le Bureau JNM.
+
+```bash
+python lab/activity.py append '{"mission":"guide","agent":"assistant","state":"working","message":"Ouverture"}'
+python lab/activity.py export guide > guide.json
+python -m unittest discover -s lab
+```
+
+```mermaid
+flowchart LR
+  A[Agent instrumenté] --> B[Commande append]
+  B --> C[(Historique SQLite local)]
+  C --> D[Export JSON]
+  D --> E[Bureau JNM]
+```
+
+Les clients appellent explicitement la commande. L’intégration automatique nécessite un adaptateur propre à chaque client.
+

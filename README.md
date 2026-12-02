@@ -30,7 +30,7 @@ Le bureau utilise les API du navigateur pour lire les fichiers localement et rec
 
 ![Étoiles, forks et graphique des commits du dépôt JNM](assets/jnm/activity.svg)
 
-Graphique du dépôt vitrine, actualisé par GitHub Actions. Le calendrier GitHub ci-dessous présente les contributions publiques du compte.
+Graphique du dépôt vitrine et calendrier isométrique des 12 dernières semaines, actualisés par GitHub Actions. Le calendrier GitHub ci-dessous présente les contributions publiques du compte.
 
 [Calendrier des contributions](https://github.com/joselobinho100#contribution-activity) · [Historique des commits](https://github.com/joselobinho100/Joselobinho100/commits/main/) · [Voir les dépôts publics](https://github.com/joselobinho100?tab=repositories&type=public)
 

@@ -4,7 +4,7 @@
 
 J’explore l’intelligence artificielle, les systèmes autonomes, le génie logiciel et la cybersécurité défensive. JNM Technology rassemble mes travaux de développement, de documentation et de recherche appliquée.
 
-[Portail source](index.html) · [Divisions](#divisions) · [Bibliothèque](docs/README.md) · [Feuille de route](ROADMAP.md) · [Contributions GitHub](https://github.com/joselobinho100#contribution-activity)
+[Visiter le portail](https://joselobinho100.github.io/Joselobinho100/) · [Divisions](#divisions) · [Bibliothèque](docs/README.md) · [Feuille de route](ROADMAP.md) · [Contributions GitHub](https://github.com/joselobinho100#contribution-activity)
 
 ## Projet public
 

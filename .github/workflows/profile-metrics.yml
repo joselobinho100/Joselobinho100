@@ -1,0 +1,30 @@
+name: Statistiques du profil
+on:
+  push:
+    paths:
+      - .github/workflows/profile-metrics.yml
+      - scripts/profile_metrics.py
+  schedule:
+    - cron: "23 5 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: jnm-profile-metrics
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - run: python3 scripts/profile_metrics.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publier le graphique
+        run: |
+          git add assets/jnm/activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore: refresh JNM metrics'
+          git push origin HEAD:main

@@ -6,7 +6,7 @@ J’explore l’intelligence artificielle, les systèmes autonomes, le génie lo
 
 [Visiter le portail](https://joselobinho100.github.io/Joselobinho100/) · [Divisions](#divisions) · [Bibliothèque](docs/README.md) · [Feuille de route](ROADMAP.md) · [Contributions GitHub](https://github.com/joselobinho100#contribution-activity)
 
-## À découvrir
+## Commencer par une démo
 
 | Projet | Ce que tu peux explorer |
 | --- | --- |
@@ -28,9 +28,9 @@ Le bureau utilise les API du navigateur pour lire les fichiers localement et rec
 
 ## Activité GitHub
 
-![Activité du dépôt JNM, 1 commit le 25 février et 4 le 3 décembre avant cette mise à jour](assets/jnm/activity.svg)
+![Étoiles, forks et graphique des commits du dépôt JNM](assets/jnm/activity.svg)
 
-Relevé de l’historique de `main` avant cette mise à jour. Le calendrier GitHub ci-dessous affiche l’activité publique du compte.
+Graphique du dépôt vitrine, actualisé par GitHub Actions. Le calendrier GitHub ci-dessous présente les contributions publiques du compte.
 
 [Calendrier des contributions](https://github.com/joselobinho100#contribution-activity) · [Historique des commits](https://github.com/joselobinho100/Joselobinho100/commits/main/) · [Voir les dépôts publics](https://github.com/joselobinho100?tab=repositories&type=public)
 
@@ -53,11 +53,21 @@ Relevé de l’historique de `main` avant cette mise à jour. Le calendrier GitH
 - **Centre de connaissances** Guides, formations et documentation technique.
 - **Systèmes et sécurité** Isolation, permissions et sécurité des applications.
 
-## Outils et guides
+## Outils, expériences et guides
 
-[Universal MCP Bridge](lab/MCP.md) · [JNM File Manager](lab/FILE-MANAGER.md) · [Évaluation reproductible](research/README.md)
+| Réalisation | À essayer |
+| --- | --- |
+| [JNM Agent](lab/AGENT-PLAN.md) | Générer un plan de classement local |
+| [System Optimizer](lab/SYSTEM-REPORT.md) | Mesurer la capacité d’un volume |
+| [Universal MCP Bridge](lab/MCP.md) | Appeler un outil via MCP STDIO |
+| [JNM File Manager](lab/FILE-MANAGER.md) | Explorer et filtrer un dossier |
+| [Web Security Lab](docs/academy/securite-web.md) | Faire une revue défensive guidée |
+| [Advanced Python Techniques](docs/academy/python.md) | S’exercer aux générateurs |
+| [Évaluation des garde-fous](research/README.md) | Reproduire une comparaison sur quatre tâches bénignes |
 
-[Historique SQLite des agents](lab/README.md) · [Diagnostic de volume](lab/SYSTEM-REPORT.md) · [Guides et exercices](docs/academy/README.md)
+### Suivi des agents
+
+[Installer le suivi local et exporter un journal](lab/README.md) · [Lire les guides et exercices](docs/academy/README.md)
 
 ## Participer
 

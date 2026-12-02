@@ -1,1 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="160" viewBox="0 0 720 160" role="img"><title>Historique des commits du dépôt avant la mise à jour du profil</title><rect width="720" height="160" rx="15" fill="#101b32"/><text x="30" y="34" fill="#fff" font-family="system-ui,sans-serif" font-size="22">Activité du dépôt JNM</text><text x="30" y="58" fill="#dbeafe" font-family="system-ui,sans-serif" font-size="14">Commits sur main · historique jusqu’au 3 décembre 2026</text><path d="M230 85h75v15h-75zM230 116h300v15H230z" fill="#5594ff"/><text x="30" y="98" fill="#dbeafe" font-family="system-ui,sans-serif" font-size="15">25 févr. 2026</text><text x="30" y="129" fill="#dbeafe" font-family="system-ui,sans-serif" font-size="15">3 déc. 2026</text><text x="315" y="98" fill="#dbeafe" font-family="system-ui,sans-serif" font-size="16">1</text><text x="540" y="129" fill="#dbeafe" font-family="system-ui,sans-serif" font-size="16">4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img">
+<title>Statistiques publiques et activité du dépôt JNM</title>
+<rect width="720" height="300" rx="18" fill="#101b32"/>
+<g font-family="system-ui,sans-serif" fill="#e1edff">
+<text x="26" y="35" font-size="21">Activité du dépôt JNM</text>
+<text x="26" y="73" font-size="14">Étoiles</text>
+<text x="26" y="105" font-size="25" fill="#92c4ff">0</text>
+<text x="253" y="73" font-size="14">Forks</text>
+<text x="253" y="105" font-size="25" fill="#92c4ff">0</text>
+<text x="480" y="73" font-size="14">Commits</text>
+<text x="480" y="105" font-size="25" fill="#92c4ff">9</text>
+<text x="26" y="139" font-size="14">Commits par jour actif · 6 dates récentes au maximum</text>
+<text x="26" y="164" font-size="12">2026-02-25</text>
+<rect x="144" y="153" width="50.0" height="12" rx="4" fill="#5594ff"/>
+<text x="202.0" y="164" font-size="12">1</text>
+<text x="26" y="184" font-size="12">2026-12-03</text>
+<rect x="144" y="173" width="400.0" height="12" rx="4" fill="#5594ff"/>
+<text x="552.0" y="184" font-size="12">8</text>
+</g></svg>

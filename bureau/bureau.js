@@ -140,6 +140,7 @@ element("back").addEventListener("click", () => { stop(); position--; draw(); })
 element("restart").addEventListener("click", () => { stop(); position = 0; draw(); });
 element("play").addEventListener("click", () => {
   if (timer !== undefined) { stop(); return; }
+  if (events.length === 0) return;
   if (position === events.length) { position = 0; draw(); }
   element("play").textContent = "Pause";
   element("play").setAttribute("aria-pressed", "true");
@@ -171,3 +172,34 @@ element("demo").addEventListener("click", () => {
   load(demonstration, "Démonstration");
 });
 load(demonstration, "Démonstration");
+
+if (["localhost", "127.0.0.1"].includes(location.hostname) &&
+    new URLSearchParams(location.search).get("direct") === "1") {
+  let previous;
+  let live = true;
+  element("demo").addEventListener("click", () => { live = false; });
+  element("import").addEventListener("change", () => { live = false; });
+
+  async function refresh() {
+    try {
+      const response = await fetch("live.json", {cache: "no-store"});
+      if (!response.ok) throw new Error("Serveur indisponible");
+      const records = await response.json();
+      if (!live) return;
+      const snapshot = JSON.stringify(records);
+      if (snapshot !== previous) {
+        load(records.length === 0 ? [] : validate(records), "Direct local");
+        position = events.length;
+        draw();
+        previous = snapshot;
+      }
+      element("feedback").textContent = "";
+    } catch {
+      if (live) element("feedback").textContent = "Le journal local est inaccessible ou invalide.";
+    } finally {
+      if (live) setTimeout(refresh, 2000);
+    }
+  }
+
+  refresh();
+}

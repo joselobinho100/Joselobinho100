@@ -24,7 +24,9 @@ Aider à organiser des fichiers et résumer des documents dans un espace de trav
 
 ## System Optimizer
 
-**Script · L0 Concept**
+**Script · L1 Expérimental**
+
+[Tester le diagnostic de volume](../lab/SYSTEM-REPORT.md)
 
 Aider à diagnostiquer l’utilisation du disque et les paramètres système sous Windows.
 
@@ -44,7 +46,9 @@ Exposer des outils locaux à des assistants qui parlent MCP.
 
 ## Web Security Lab
 
-**Formation défensive · L0 Concept**
+**Formation défensive · Premier exercice publié**
+
+[Exercice de revue défensive](academy/securite-web.md)
 
 Apprendre à relever et corriger des erreurs de sécurité web.
 
@@ -64,7 +68,9 @@ Faciliter la navigation, la recherche et le classement de fichiers sous Windows.
 
 ## Advanced Python Techniques
 
-**Tutoriel · L0 Concept**
+**Tutoriel · Premier chapitre publié**
+
+[Itérateurs et générateurs](academy/python.md)
 
 Approfondir le typage, les itérateurs, les exceptions et la concurrence.
 
@@ -113,3 +119,5 @@ Présenter les visuels de marque et accueillir les futures démonstrations JNM.
 - **Critère de validation** — Chaque poste affiche le dernier état connu au point sélectionné de la lecture.
 
 [Démo](https://joselobinho100.github.io/Joselobinho100/bureau/) · [Format et sources](../bureau/README.md)
+
+Le bureau dispose aussi d’un mode direct local pour les agents qui alimentent le [journal SQLite](../lab/README.md).

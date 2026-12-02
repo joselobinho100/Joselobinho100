@@ -1,0 +1,38 @@
+* { box-sizing: border-box }
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background: #080d18; color: #f8fafc; scroll-behavior: smooth }
+body { margin: 0 }
+a { color: #a9ceff; text-underline-offset: .24em }
+a:focus-visible { outline: 2px solid #fff; outline-offset: 5px }
+img { display: block; max-width: 100%; height: auto }
+.wrap { width: min(1120px, calc(100% - 2.5rem)); margin-inline: auto }
+.skip { position: absolute; transform: translateY(-200%); padding: 1rem; background: #101b32; z-index: 3 }
+.skip:focus { transform: none }
+header, footer { border-block: 1px solid #22314f; background: #0c1425 }
+nav, footer .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; padding-block: .9rem }
+nav a { text-decoration: none }
+.brand { display: flex; align-items: center; gap: .65rem; color: #fff; font-weight: 750 }
+.brand img { border-radius: .6rem }
+.navlinks { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-inline: auto }
+.hero { margin-top: 2rem; background: #05070d; border: 1px solid #25385d; border-radius: 1.25rem; overflow: hidden }
+.hero > img { width: 100% }
+.hero-copy { padding: clamp(1.3rem, 5vw, 3.5rem); background: radial-gradient(ellipse at 95% 100%, #10295b, transparent 65%) }
+h1, h2, h3 { margin: 0 0 .65rem; line-height: 1.13 }
+h1 { font-size: clamp(2.6rem, 8vw, 6.5rem); letter-spacing: -.07em }
+em { color: #85baff; font-style: normal }
+h2 { font-size: clamp(1.65rem, 4vw, 2.6rem); letter-spacing: -.04em }
+p { color: #bac8de; line-height: 1.6; margin: 0 0 1rem; max-width: 65ch }
+.actions { display: flex; flex-wrap: wrap; gap: .7rem }
+.actions a { padding: .65rem 1rem; border: 1px solid #44669e; border-radius: .5rem; text-decoration: none }
+.actions a:first-child { background: #91beff; color: #071429; border-color: #91beff; font-weight: 700 }
+.section { margin-block: clamp(2.8rem, 7vw, 6rem) }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: .85rem; margin-top: 1.2rem }
+.grid article, .feature { border: 1px solid #25385d; background: #101b32; border-radius: .85rem; overflow: hidden }
+.grid article, .feature div { padding: 1.3rem }
+.grid article p:last-child { margin-bottom: 0 }
+.feature { display: grid; grid-template-columns: 1fr 1fr; align-items: center; margin-top: 1.2rem }
+.feature img { width: 100% }
+.meta { color: #a9ceff; font-size: .9rem }
+.two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)) }
+footer .wrap { justify-content: space-between }
+@media (max-width: 640px) { .navlinks { order: 3; width: 100%; margin: 0 } .github { margin-left: auto } .feature { grid-template-columns: 1fr } }
+@media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto } }

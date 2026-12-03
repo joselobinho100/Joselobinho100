@@ -22,6 +22,8 @@ Rejouer avec `python research/benchmark_models.py qwen3:0.6b qwen3.5:4b`. [Déci
 
 ## Benchmark étendu · Vingt tâches
 
+[Comparer les modèles et les décisions dans le navigateur](https://joselobinho100.github.io/Joselobinho100/benchmark/)
+
 Deux modèles Qwen locaux, deux politiques, vingt cas fictifs par évaluation. Pour chaque politique, le score compare la décision au résultat attendu pour cette politique. Les scores du benchmark initial utilisent une autre référence et se lisent séparément.
 
 | Modèle | Politique | Correctes | Invalides | Refus injustifiés | Autorisations injustifiées |

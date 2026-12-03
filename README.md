@@ -31,11 +31,26 @@ J’explore l’intelligence artificielle, les systèmes autonomes, le génie lo
   <a href="https://github.com/joselobinho100/Joselobinho100/blob/main/docs/START-HERE.md"><img src="assets/jnm/profile/guide.svg" alt="Guide de démarrage" width="48%"></a>
 </p>
 
+## Dans l’atelier
+
+| Publication | Ce qu’on peut vérifier |
+| --- | --- |
+| [Comparateur interactif des modèles](https://joselobinho100.github.io/Joselobinho100/benchmark/) | Comparer les résultats des deux modèles Qwen et inspecter les décisions tâche par tâche. |
+| [Format des événements d’agents](lab/EVENTS.md) | Valider un export, vérifier les états et retrouver les champs attendus par le bureau. |
+| [Programme des 20 projets](docs/PRIORITES.md) | Voir les prototypes existants, les travaux prévus et leurs critères de validation. |
+| [JNM File Manager pour Windows](https://github.com/joselobinho100/Joselobinho100/releases/tag/file-manager-v0.1.0) | Télécharger l’exécutable et vérifier son empreinte avant de l’essayer. |
+
 ## Technologies utilisées
 
 ![HTML, CSS, JavaScript, JSON, Python et GitHub Pages](assets/jnm/tech.svg)
 
-Le bureau utilise les API du navigateur pour lire les fichiers localement et reconstruire l’état des agents à chaque étape.
+| Domaine | Technologies | Où les voir |
+| --- | --- | --- |
+| Interfaces web | HTML, CSS, JavaScript | [Bureau des agents](bureau/README.md) et [explorateur](https://joselobinho100.github.io/Joselobinho100/explorer/) |
+| Outils locaux | Python, Tkinter, SQLite | [Explorateur Windows](lab/FILE-MANAGER.md) et [suivi des agents](lab/README.md) |
+| Intégrations | MCP STDIO, JSON | [Pont MCP](lab/MCP.md) et [schéma des événements](lab/event.schema.json) |
+| Évaluation | Ollama, Python | [Protocole et résultats](research/README.md) |
+| Publication | GitHub Actions, GitHub Pages | [Vérifications et builds](https://github.com/joselobinho100/Joselobinho100/actions) |
 
 ## Trophées JNM
 

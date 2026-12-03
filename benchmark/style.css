@@ -1,0 +1,25 @@
+:root { color-scheme: dark; font: 16px/1.6 system-ui, sans-serif; background: #080f1c; color: #e7efff; }
+* { box-sizing: border-box; }
+body { margin: 0; background: radial-gradient(ellipse at 70% 0, #23335f, transparent 36rem); }
+main { width: min(68rem, 92%); margin: auto; }
+nav { display: flex; flex-wrap: wrap; gap: 1.2rem; padding: 1.25rem 0; border-bottom: 1px solid #3b4e74; }
+nav a:first-child { margin-right: auto; font-weight: 750; color: #fff; }
+a { color: #9de5ff; text-underline-offset: .25em; }
+header { padding: clamp(2rem, 7vw, 5rem) 0 2.5rem; }
+h1 { font-size: clamp(2.4rem, 8vw, 5rem); line-height: 1.04; letter-spacing: -.05em; margin: 0; }
+header p { max-width: 46ch; font-size: 1.18rem; }
+section { padding: clamp(1rem, 4vw, 2rem); background: #101a2d; border: 1px solid #35496d; border-radius: 1rem; }
+h2 { line-height: 1.25; }
+select { padding: .5rem; margin-left: .4rem; border-radius: .4rem; font: inherit; max-width: 100%; }
+.scores { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; margin-block: 1.5rem; }
+.scores article { padding: 1rem; background: linear-gradient(130deg, #162840, #18213c); border: 1px solid #3b557d; border-radius: .65rem; }
+.scores h3, .scores p { margin: 0; }
+.scores strong { display: block; font-size: 2rem; color: #9de5ff; }
+progress { width: 100%; accent-color: #9de5ff; }
+.scroll { overflow: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .65rem; text-align: left; border-bottom: 1px solid #35496d; vertical-align: top; }
+tr:nth-child(even) { background: #14213a; }
+[data-mismatch] { color: #ffd09b; }
+:focus-visible { outline: 2px solid #9de5ff; outline-offset: 3px; }
+footer { padding: 1.5rem 0 3rem; }

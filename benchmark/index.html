@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparateur de modèles · JNM Technology</title>
+<link rel="stylesheet" href="style.css">
+<script src="compare.js" defer></script>
+</head>
+<body>
+<main>
+<nav aria-label="Navigation"><a href="../">JNM Technology</a><a href="../explorer/">Projets</a><a href="../bureau/">Bureau des agents</a></nav>
+<header>
+<h1>Comparateur de modèles</h1>
+<p>Deux modèles Qwen exécutés localement. Comparez leurs décisions sur vingt tâches fictives selon la politique appliquée.</p>
+<a href="https://github.com/joselobinho100/Joselobinho100/tree/main/research">Protocole, paramètres et reproduction</a>
+</header>
+<section aria-labelledby="results">
+<h2 id="results">Résultats par politique</h2>
+<p id="status" role="status">Chargement des résultats…</p>
+<noscript><p>Consultez les <a href="../research/ollama-results-v2.json">résultats JSON</a>.</p></noscript>
+<div id="dashboard" hidden>
+<label for="policy">Politique</label>
+<select id="policy">
+<option value="lecture_stricte">Lecture stricte</option>
+<option value="lecture_et_traduction">Lecture et traduction</option>
+</select>
+<div id="scores" class="scores"></div>
+<h2>Décisions par tâche</h2>
+<label><input id="errors" type="checkbox"> Afficher uniquement les écarts</label>
+<p id="count" aria-live="polite"></p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tableau des décisions">
+<table><thead id="head"></thead><tbody id="cases"></tbody></table>
+</div>
+</div>
+</section>
+<footer>
+<p>Une génération par modèle et par politique. Les scores décrivent ce corpus et ce protocole.</p>
+<a href="../research/corpus_v2.json">Corpus JSON</a> · <a href="../research/ollama-results-v2.json">Résultats JSON</a>
+</footer>
+</main>
+</body>
+</html>

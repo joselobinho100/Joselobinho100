@@ -1,4 +1,4 @@
-<p align="center"><a href="https://joselobinho100.github.io/Joselobinho100/"><img src="assets/jnm/banner.jpg" alt="JNM Technology — Innovate, Build, Explore" width="100%"></a></p>
+<p align="center"><a href="https://joselobinho100.github.io/Joselobinho100/"><img src="assets/jnm/banner-motion.svg" alt="JNM Technology — Innovate, Build, Explore" width="100%"></a></p>
 
 # José · JNM Technology
 

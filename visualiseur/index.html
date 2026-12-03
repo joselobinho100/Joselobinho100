@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Code Visualizer · JNM</title><link rel="stylesheet" href="../benchmark/style.css"><link rel="stylesheet" href="../communaute/style.css"><link rel="stylesheet" href="style.css"><script defer src="visualizer.js"></script></head>
+<body><main>
+<nav aria-label="Navigation"><a href="../">JNM Technology</a><a href="../catalogue/">Catalogue</a><a href="../communaute/">Communauté</a></nav>
+<header><h1>Code Visualizer</h1><p>Explorez la structure d’un JSON dans un arbre dépliable. Le texte saisi est traité dans votre navigateur.</p></header>
+<section class="workspace" aria-label="Visualiseur JSON">
+<form id="editor"><label for="source"><strong>Source JSON</strong></label>
+<textarea id="source" rows="14" maxlength="50000" spellcheck="false" required></textarea>
+<button type="submit">Visualiser</button> <button type="button" id="sample">Charger un exemple</button></form>
+<div><h2>Arbre et statistiques</h2><p id="summary" role="status"></p><div id="tree"></div></div>
+</section>
+<footer><a href="../bureau/">Essayer le bureau des agents</a></footer>
+</main></body></html>

@@ -158,3 +158,15 @@ Graphique du dépôt vitrine et calendrier isométrique sur 12 semaines jusqu’
 [Contribuer](CONTRIBUTING.md) · [Signaler une vulnérabilité](SECURITY.md) · [Historique](CHANGELOG.md)
 
 [Licence du code et de la documentation technique](LICENSE) · [Benchmark Qwen local](research/README.md#benchmark-sur-deux-modèles-locaux)
+
+## Nouveautés de la plateforme JNM
+
+| Espace | Ce que tu peux ouvrir |
+| --- | --- |
+| [Code Visualizer](https://joselobinho100.github.io/Joselobinho100/visualiseur/) | Transforme un JSON en arbre dépliable et compte les objets, tableaux et valeurs. |
+| [État des pages publiques](https://joselobinho100.github.io/Joselobinho100/communaute/#etat) | Vérifie depuis ton navigateur si le portail, le bureau, le benchmark, le catalogue et le visualiseur répondent. |
+| [Mur des contributeurs](https://joselobinho100.github.io/Joselobinho100/communaute/#contributeurs) | Affiche les contributeurs du dépôt vitrine à partir des données publiques GitHub. |
+| [Tableau GitHub Projects](https://github.com/orgs/JNM-Technology/projects/1) | Accède au suivi de JNM lorsque ton compte dispose de l’accès. |
+| [Modèle de dépôt JNM](templates/project/) | Retrouve la structure de départ, la CI et le workflow de release. |
+
+[Discussions](https://github.com/joselobinho100/Joselobinho100/discussions) · [Flux des publications](https://joselobinho100.github.io/Joselobinho100/feeds/atom.xml)

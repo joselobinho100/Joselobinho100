@@ -1,0 +1,7 @@
+.workspace { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr)); gap:1.5rem; }
+textarea { display:block; width:100%; margin:.5rem 0 1rem; border:1px solid #53688f; border-radius:.55rem; background:#081427; color:#e7efff; padding:.8rem; font: .9rem/1.5 ui-monospace,monospace; }
+.workspace h2 { font-size:1.1rem; margin-top:0; }
+#tree { max-height:32rem; overflow:auto; overflow-wrap:anywhere; }
+#tree details { border-left:1px solid #53688f; padding-left:.65rem; }
+#tree summary { cursor:pointer; color:#9de5ff; }
+#tree p { margin:.25rem 0; }

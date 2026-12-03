@@ -30,7 +30,7 @@ Le bureau utilise les API du navigateur pour lire les fichiers localement et rec
 
 ![Pages vues selon le compteur Komarev](https://komarev.com/ghpvc/?username=joselobinho100&color=2563eb&label=VUES+DU+PROFIL)
 
-Le compteur mesure des chargements. [Voir les trophées GitHub du compte](https://github.com/joselobinho100?tab=achievements).
+Le compteur mesure des chargements du badge.
 
 ![Étoiles, forks et graphique des commits du dépôt JNM](assets/jnm/activity.svg)
 

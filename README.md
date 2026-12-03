@@ -188,3 +188,9 @@ L’état des pages est vérifié à la demande depuis le navigateur. Le mur ré
 Le catalogue rassemble **44 fiches dans les 12 divisions**. Il inclut les 20 priorités, les démos déjà ouvertes et les chantiers complémentaires. Chaque fiche présente un objectif et un critère de validation. Les projets à construire sont signalés au niveau L0.
 
 [Parcourir et filtrer le catalogue complet](https://joselobinho100.github.io/Joselobinho100/catalogue/) · [Voir la taxonomie JNM](docs/TAXONOMIE.md)
+
+### Calcul local et suivi des chantiers
+
+[Essayer le calcul WebAssembly](https://joselobinho100.github.io/Joselobinho100/calcul/) · [Voir l’état des chantiers](docs/ETAT-DES-CHANTIERS.md)
+
+La démo exécute la même opération en JavaScript et en WebAssembly puis compare les résultats sur 100 000 entiers.

@@ -471,14 +471,14 @@
     "rank": null,
     "title": "JNM Browser Compute Lab",
     "division": "Laboratoire expérimental",
-    "state": "À construire",
+    "state": "Démo WebAssembly publique",
     "next": "Comparer des opérations numériques locales en JavaScript et WASM.",
     "acceptance": "Calculs et écarts de temps sont documentés sur des entrées identiques.",
     "group": "Security & Research",
-    "level": 0,
-    "track": "Chantier de division",
-    "collection": "Chantiers complémentaires",
-    "url": null
+    "level": 2,
+    "track": "Démonstration",
+    "collection": "Démos et services",
+    "url": "../calcul/"
   },
   {
     "rank": null,

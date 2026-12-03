@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Calcul local WebAssembly · JNM</title><link rel="stylesheet" href="../benchmark/style.css"><link rel="stylesheet" href="../communaute/style.css"><script src="compute.js" defer></script></head>
+<body><main><nav aria-label="Navigation"><a href="../">JNM Technology</a><a href="../catalogue/">Catalogue</a></nav>
+<header><h1>Calcul local WebAssembly</h1><p>Comptez les bits à 1 avec JavaScript et WebAssembly sur un entier puis sur un lot reproductible.</p></header>
+<section><h2>Comparaison des résultats</h2><form id="compute"><label for="value">Entier non signé sur 32 bits</label><p><input id="value" type="number" min="0" max="4294967295" step="1" value="65535" required></p><button id="run" disabled>Exécuter la comparaison</button></form>
+<p id="status" role="status">Chargement du module…</p>
+<table id="results" hidden><thead><tr><th>Implémentation</th><th>Bits à 1</th><th>Somme du lot</th><th>Temps du lot</th></tr></thead><tbody id="metrics"></tbody></table>
+<p>Le lot contient 100 000 entiers déterministes. Les durées incluent les appels de fonctions et varient selon le navigateur et la machine.</p></section>
+<footer><a href="popcount.wat">Source WebAssembly (WAT)</a></footer></main></body></html>

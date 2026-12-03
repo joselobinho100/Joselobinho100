@@ -1,0 +1,3373 @@
+{
+  "date": "2026-12-03",
+  "repositories": [
+    {
+      "name": "huggingface/pytorch-image-models",
+      "url": "https://github.com/huggingface/pytorch-image-models",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T00:11:23Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/atif-scan",
+      "url": "https://github.com/huggingface/atif-scan",
+      "lang": "Python",
+      "license": "MIT",
+      "push": "2026-11-26T00:24:35Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/safeagents",
+      "url": "https://github.com/huggingface/safeagents",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T17:35:05Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/pybot",
+      "url": "https://github.com/huggingface/pybot",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-11-16T11:07:29Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/agents-course",
+      "url": "https://github.com/huggingface/agents-course",
+      "lang": "MDX",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T00:56:11Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/diffusers",
+      "url": "https://github.com/huggingface/diffusers",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T06:28:50Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/trl",
+      "url": "https://github.com/huggingface/trl",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T23:34:16Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T01:55:30Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/smolagents",
+      "url": "https://github.com/huggingface/smolagents",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T10:39:11Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T21:43:44Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/tokenizers",
+      "url": "https://github.com/huggingface/tokenizers",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T17:47:46Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/optimum-nvidia",
+      "url": "https://github.com/huggingface/optimum-nvidia",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-09-24T12:17:04Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/aisheets",
+      "url": "https://github.com/huggingface/aisheets",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "push": "2026-09-23T12:47:05Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/nanotron",
+      "url": "https://github.com/huggingface/nanotron",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-10-08T08:18:54Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/chat-ui",
+      "url": "https://github.com/huggingface/chat-ui",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T20:18:30Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/parler-tts",
+      "url": "https://github.com/huggingface/parler-tts",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2024-12-10T08:28:12Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/kernels",
+      "url": "https://github.com/huggingface/kernels",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T20:43:25Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/transformers.js",
+      "url": "https://github.com/huggingface/transformers.js",
+      "lang": "JavaScript",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T20:26:45Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/datasets",
+      "url": "https://github.com/huggingface/datasets",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T16:41:11Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/sentence-transformers",
+      "url": "https://github.com/huggingface/sentence-transformers",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T16:29:48Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/nfsserve",
+      "url": "https://github.com/huggingface/nfsserve",
+      "lang": "Rust",
+      "license": "BSD-3-Clause",
+      "push": "2026-10-20T10:23:33Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/candle",
+      "url": "https://github.com/huggingface/candle",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T12:47:21Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/lerobot",
+      "url": "https://github.com/huggingface/lerobot",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T02:07:45Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/gym-pusht",
+      "url": "https://github.com/huggingface/gym-pusht",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-10-12T11:19:20Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/nanoVLM",
+      "url": "https://github.com/huggingface/nanoVLM",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2025-10-27T13:16:05Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/huggingface_hub",
+      "url": "https://github.com/huggingface/huggingface_hub",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T22:27:29Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/skills",
+      "url": "https://github.com/huggingface/skills",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T11:39:32Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/legion",
+      "url": "https://github.com/huggingface/legion",
+      "lang": "Python",
+      "license": null,
+      "push": "2026-12-02T17:12:50Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/msgboard",
+      "url": "https://github.com/huggingface/msgboard",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T16:34:01Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/peft",
+      "url": "https://github.com/huggingface/peft",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T04:48:19Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/accelerate",
+      "url": "https://github.com/huggingface/accelerate",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-11-30T07:54:21Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/alignment-handbook",
+      "url": "https://github.com/huggingface/alignment-handbook",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-09-23T14:09:25Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/dataspeech",
+      "url": "https://github.com/huggingface/dataspeech",
+      "lang": "Python",
+      "license": "MIT",
+      "push": "2024-09-03T14:42:35Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/distil-whisper",
+      "url": "https://github.com/huggingface/distil-whisper",
+      "lang": "Python",
+      "license": "MIT",
+      "push": "2025-01-08T10:09:47Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/lighteval",
+      "url": "https://github.com/huggingface/lighteval",
+      "lang": "Python",
+      "license": "MIT",
+      "push": "2026-11-18T00:35:15Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/text-embeddings-inference",
+      "url": "https://github.com/huggingface/text-embeddings-inference",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T10:20:24Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/agent-manager",
+      "url": "https://github.com/huggingface/agent-manager",
+      "lang": "JavaScript",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T15:49:29Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/grout",
+      "url": "https://github.com/huggingface/grout",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-10-07T21:42:44Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/carbon",
+      "url": "https://github.com/huggingface/carbon",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-11-01T06:34:32Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/Math-Verify",
+      "url": "https://github.com/huggingface/Math-Verify",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-01-10T01:49:27Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/open-r1",
+      "url": "https://github.com/huggingface/open-r1",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-10-26T12:18:39Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/paperswithcode",
+      "url": "https://github.com/huggingface/paperswithcode",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T17:11:22Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/cadgenbench",
+      "url": "https://github.com/huggingface/cadgenbench",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-10-22T13:59:49Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/huggingface.js",
+      "url": "https://github.com/huggingface/huggingface.js",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "push": "2026-12-02T11:30:06Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/optimum-onnx",
+      "url": "https://github.com/huggingface/optimum-onnx",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-10-06T09:38:27Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/blog",
+      "url": "https://github.com/huggingface/blog",
+      "lang": "Jupyter Notebook",
+      "license": null,
+      "push": "2026-12-02T21:52:37Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/open-tts-leaderboard",
+      "url": "https://github.com/huggingface/open-tts-leaderboard",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-11-28T14:45:26Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/datatrove",
+      "url": "https://github.com/huggingface/datatrove",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T09:59:09Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "huggingface/Repo2RLEnv",
+      "url": "https://github.com/huggingface/Repo2RLEnv",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-11-30T10:03:57Z",
+      "group": "IA et agents"
+    },
+    {
+      "name": "modelcontextprotocol/servers",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "lang": "TypeScript",
+      "license": null,
+      "push": "2026-11-30T11:38:29Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/ext-apps",
+      "url": "https://github.com/modelcontextprotocol/ext-apps",
+      "lang": "TypeScript",
+      "license": null,
+      "push": "2026-11-30T13:35:33Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/modelcontextprotocol",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+      "lang": "TypeScript",
+      "license": null,
+      "push": "2026-12-03T01:48:49Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/ext-skills",
+      "url": "https://github.com/modelcontextprotocol/ext-skills",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T22:52:11Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/typescript-sdk",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "lang": "TypeScript",
+      "license": null,
+      "push": "2026-11-30T13:52:16Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/java-sdk",
+      "url": "https://github.com/modelcontextprotocol/java-sdk",
+      "lang": "Java",
+      "license": "MIT",
+      "push": "2026-12-01T05:45:13Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/inspector",
+      "url": "https://github.com/modelcontextprotocol/inspector",
+      "lang": "TypeScript",
+      "license": null,
+      "push": "2026-12-01T04:04:01Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/registry",
+      "url": "https://github.com/modelcontextprotocol/registry",
+      "lang": "Go",
+      "license": null,
+      "push": "2026-12-01T22:19:44Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/python-sdk",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "lang": "Python",
+      "license": "MIT",
+      "push": "2026-12-01T16:52:41Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/csharp-sdk",
+      "url": "https://github.com/modelcontextprotocol/csharp-sdk",
+      "lang": "C#",
+      "license": null,
+      "push": "2026-12-02T04:32:19Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/php-sdk",
+      "url": "https://github.com/modelcontextprotocol/php-sdk",
+      "lang": "PHP",
+      "license": null,
+      "push": "2026-11-27T14:01:53Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/go-sdk",
+      "url": "https://github.com/modelcontextprotocol/go-sdk",
+      "lang": "Go",
+      "license": null,
+      "push": "2026-12-01T10:54:11Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/rust-sdk",
+      "url": "https://github.com/modelcontextprotocol/rust-sdk",
+      "lang": "Rust",
+      "license": null,
+      "push": "2026-12-03T00:30:25Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/mcpb",
+      "url": "https://github.com/modelcontextprotocol/mcpb",
+      "lang": "TypeScript",
+      "license": null,
+      "push": "2026-05-26T14:13:36Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/ext-events",
+      "url": "https://github.com/modelcontextprotocol/ext-events",
+      "lang": "MDX",
+      "license": "Apache-2.0",
+      "push": "2026-11-20T19:30:26Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/conformance",
+      "url": "https://github.com/modelcontextprotocol/conformance",
+      "lang": "TypeScript",
+      "license": null,
+      "push": "2026-11-30T06:08:56Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/quickstart-resources",
+      "url": "https://github.com/modelcontextprotocol/quickstart-resources",
+      "lang": "TypeScript",
+      "license": null,
+      "push": "2026-12-03T01:07:34Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/kotlin-sdk",
+      "url": "https://github.com/modelcontextprotocol/kotlin-sdk",
+      "lang": "Kotlin",
+      "license": null,
+      "push": "2026-11-30T15:32:19Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/.github",
+      "url": "https://github.com/modelcontextprotocol/.github",
+      "lang": null,
+      "license": null,
+      "push": "2026-11-30T07:39:46Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/experimental-ext-tool-annotations",
+      "url": "https://github.com/modelcontextprotocol/experimental-ext-tool-annotations",
+      "lang": "MDX",
+      "license": null,
+      "push": "2026-08-20T17:15:32Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/experimental-ext-variants",
+      "url": "https://github.com/modelcontextprotocol/experimental-ext-variants",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-09-20T10:18:26Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/experimental-ext-file-uploads",
+      "url": "https://github.com/modelcontextprotocol/experimental-ext-file-uploads",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-11-09T16:52:38Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/progressive-disclosure-wg",
+      "url": "https://github.com/modelcontextprotocol/progressive-disclosure-wg",
+      "lang": "JavaScript",
+      "license": null,
+      "push": "2026-11-09T18:33:55Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/core-primitives-wg",
+      "url": "https://github.com/modelcontextprotocol/core-primitives-wg",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-11-09T19:30:40Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/experimental-ext-filesystems",
+      "url": "https://github.com/modelcontextprotocol/experimental-ext-filesystems",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-11-11T20:18:20Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/agents-ig",
+      "url": "https://github.com/modelcontextprotocol/agents-ig",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-11-20T19:48:27Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/experimental-ext-interceptors",
+      "url": "https://github.com/modelcontextprotocol/experimental-ext-interceptors",
+      "lang": "C#",
+      "license": "Apache-2.0",
+      "push": "2026-11-24T17:10:50Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/swift-sdk",
+      "url": "https://github.com/modelcontextprotocol/swift-sdk",
+      "lang": "Swift",
+      "license": null,
+      "push": "2026-12-03T01:35:09Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/ruby-sdk",
+      "url": "https://github.com/modelcontextprotocol/ruby-sdk",
+      "lang": "Ruby",
+      "license": null,
+      "push": "2026-12-03T02:03:18Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/ext-tasks",
+      "url": "https://github.com/modelcontextprotocol/ext-tasks",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "push": "2026-11-04T22:43:48Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/actions",
+      "url": "https://github.com/modelcontextprotocol/actions",
+      "lang": "JavaScript",
+      "license": "MIT",
+      "push": "2026-11-04T23:26:52Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/ext-server-card",
+      "url": "https://github.com/modelcontextprotocol/ext-server-card",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "push": "2026-11-19T00:11:33Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/ext-auth",
+      "url": "https://github.com/modelcontextprotocol/ext-auth",
+      "lang": "MDX",
+      "license": "MIT",
+      "push": "2026-12-01T09:34:46Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/php-sdk-server",
+      "url": "https://github.com/modelcontextprotocol/php-sdk-server",
+      "lang": "PHP",
+      "license": null,
+      "push": "2026-11-27T22:37:08Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/php-sdk-client",
+      "url": "https://github.com/modelcontextprotocol/php-sdk-client",
+      "lang": "PHP",
+      "license": null,
+      "push": "2026-11-27T22:37:07Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/php-sdk-schema",
+      "url": "https://github.com/modelcontextprotocol/php-sdk-schema",
+      "lang": "PHP",
+      "license": null,
+      "push": "2026-11-27T22:37:07Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/access",
+      "url": "https://github.com/modelcontextprotocol/access",
+      "lang": "TypeScript",
+      "license": null,
+      "push": "2026-12-02T19:29:36Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/governance-wg",
+      "url": "https://github.com/modelcontextprotocol/governance-wg",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-10-19T23:03:37Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/transports-wg",
+      "url": "https://github.com/modelcontextprotocol/transports-wg",
+      "lang": "TypeScript",
+      "license": null,
+      "push": "2026-12-01T16:54:37Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/dns",
+      "url": "https://github.com/modelcontextprotocol/dns",
+      "lang": "TypeScript",
+      "license": null,
+      "push": "2026-09-16T10:36:03Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/financial-services-interest-group",
+      "url": "https://github.com/modelcontextprotocol/financial-services-interest-group",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-11-22T09:44:39Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/static",
+      "url": "https://github.com/modelcontextprotocol/static",
+      "lang": "HTML",
+      "license": null,
+      "push": "2026-11-30T07:36:42Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/example-remote-client",
+      "url": "https://github.com/modelcontextprotocol/example-remote-client",
+      "lang": "TypeScript",
+      "license": null,
+      "push": "2026-11-30T07:35:05Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "modelcontextprotocol/example-remote-server",
+      "url": "https://github.com/modelcontextprotocol/example-remote-server",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "push": "2026-12-02T17:45:31Z",
+      "group": "Interopérabilité et agents"
+    },
+    {
+      "name": "rust-lang/rust-analyzer",
+      "url": "https://github.com/rust-lang/rust-analyzer",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T00:56:38Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/rust",
+      "url": "https://github.com/rust-lang/rust",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T02:17:02Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/rustup",
+      "url": "https://github.com/rust-lang/rustup",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T20:07:15Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/compiler-team",
+      "url": "https://github.com/rust-lang/compiler-team",
+      "lang": "HTML",
+      "license": "Apache-2.0",
+      "push": "2026-10-09T17:10:51Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/nomicon",
+      "url": "https://github.com/rust-lang/nomicon",
+      "lang": "CSS",
+      "license": "Apache-2.0",
+      "push": "2026-10-17T09:18:09Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/cargo",
+      "url": "https://github.com/rust-lang/cargo",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T23:10:59Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/rust-clippy",
+      "url": "https://github.com/rust-lang/rust-clippy",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T18:47:32Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/crates.io",
+      "url": "https://github.com/rust-lang/crates.io",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T22:19:27Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/crates.io-index",
+      "url": "https://github.com/rust-lang/crates.io-index",
+      "lang": "Tcl",
+      "license": null,
+      "push": "2026-12-03T02:23:32Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/rustlings",
+      "url": "https://github.com/rust-lang/rustlings",
+      "lang": "Rust",
+      "license": "MIT",
+      "push": "2026-12-01T10:22:16Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/regex",
+      "url": "https://github.com/rust-lang/regex",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-18T21:15:37Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/log",
+      "url": "https://github.com/rust-lang/log",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-30T07:17:04Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/futures-rs",
+      "url": "https://github.com/rust-lang/futures-rs",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T11:11:18Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/mdBook",
+      "url": "https://github.com/rust-lang/mdBook",
+      "lang": "Rust",
+      "license": "MPL-2.0",
+      "push": "2026-12-02T23:28:52Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/rfcs",
+      "url": "https://github.com/rust-lang/rfcs",
+      "lang": "Markdown",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T05:23:44Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/book",
+      "url": "https://github.com/rust-lang/book",
+      "lang": "Rust",
+      "license": null,
+      "push": "2026-11-25T19:57:24Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/this-week-in-rust",
+      "url": "https://github.com/rust-lang/this-week-in-rust",
+      "lang": "Python",
+      "license": null,
+      "push": "2026-12-02T20:16:13Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/miri",
+      "url": "https://github.com/rust-lang/miri",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T21:16:18Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/rust.vim",
+      "url": "https://github.com/rust-lang/rust.vim",
+      "lang": "Vim Script",
+      "license": "Apache-2.0",
+      "push": "2026-10-27T11:59:02Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/rust-by-example",
+      "url": "https://github.com/rust-lang/rust-by-example",
+      "lang": "Handlebars",
+      "license": "Apache-2.0",
+      "push": "2026-09-29T13:34:34Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/rustc-perf",
+      "url": "https://github.com/rust-lang/rustc-perf",
+      "lang": "Rust",
+      "license": null,
+      "push": "2026-12-03T00:54:44Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/bors",
+      "url": "https://github.com/rust-lang/bors",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T23:30:01Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/cc-rs",
+      "url": "https://github.com/rust-lang/cc-rs",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T11:07:31Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/triagebot",
+      "url": "https://github.com/rust-lang/triagebot",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T10:19:24Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/simpleinfra",
+      "url": "https://github.com/rust-lang/simpleinfra",
+      "lang": "HCL",
+      "license": "MIT",
+      "push": "2026-12-02T18:28:07Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/crates-build-env",
+      "url": "https://github.com/rust-lang/crates-build-env",
+      "lang": "Dockerfile",
+      "license": "MIT",
+      "push": "2026-11-09T14:48:59Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/rustwide",
+      "url": "https://github.com/rust-lang/rustwide",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-19T14:56:24Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/stacker",
+      "url": "https://github.com/rust-lang/stacker",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-27T23:00:57Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/rust-forge",
+      "url": "https://github.com/rust-lang/rust-forge",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T15:23:40Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/compiler-builtins",
+      "url": "https://github.com/rust-lang/compiler-builtins",
+      "lang": "Rust",
+      "license": null,
+      "push": "2026-11-30T04:20:31Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/rustc-demangle",
+      "url": "https://github.com/rust-lang/rustc-demangle",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-30T08:02:52Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/pkg-config-rs",
+      "url": "https://github.com/rust-lang/pkg-config-rs",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-10T09:49:21Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/reference",
+      "url": "https://github.com/rust-lang/reference",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T21:39:53Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/www.rust-lang.org",
+      "url": "https://github.com/rust-lang/www.rust-lang.org",
+      "lang": "Fluent",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T20:51:38Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/docs.rs",
+      "url": "https://github.com/rust-lang/docs.rs",
+      "lang": "Rust",
+      "license": "MIT",
+      "push": "2026-12-02T08:06:45Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/rustc-dev-guide",
+      "url": "https://github.com/rust-lang/rustc-dev-guide",
+      "lang": "HTML",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T06:59:05Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/flate2-rs",
+      "url": "https://github.com/rust-lang/flate2-rs",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-21T23:11:46Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/rustc-hash",
+      "url": "https://github.com/rust-lang/rustc-hash",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-26T07:31:30Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/rustfmt",
+      "url": "https://github.com/rust-lang/rustfmt",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T01:38:58Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/cmake-rs",
+      "url": "https://github.com/rust-lang/cmake-rs",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-23T17:08:33Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/socket2",
+      "url": "https://github.com/rust-lang/socket2",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-23T11:55:24Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/git2-rs",
+      "url": "https://github.com/rust-lang/git2-rs",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-30T05:08:15Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/glob",
+      "url": "https://github.com/rust-lang/glob",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-10-08T15:24:14Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "rust-lang/ssh2-rs",
+      "url": "https://github.com/rust-lang/ssh2-rs",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-10T13:57:02Z",
+      "group": "Langages et compilateurs"
+    },
+    {
+      "name": "bytecodealliance/wit-bindgen",
+      "url": "https://github.com/bytecodealliance/wit-bindgen",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T23:38:01Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/wasmtime",
+      "url": "https://github.com/bytecodealliance/wasmtime",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T23:26:46Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/componentize-py",
+      "url": "https://github.com/bytecodealliance/componentize-py",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-30T17:31:35Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/wasm-tools",
+      "url": "https://github.com/bytecodealliance/wasm-tools",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T23:18:21Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/rustix",
+      "url": "https://github.com/bytecodealliance/rustix",
+      "lang": "Rust",
+      "license": null,
+      "push": "2026-11-30T22:50:23Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/weval",
+      "url": "https://github.com/bytecodealliance/weval",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T17:55:45Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/waffle",
+      "url": "https://github.com/bytecodealliance/waffle",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-18T00:21:31Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/jco",
+      "url": "https://github.com/bytecodealliance/jco",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T14:42:59Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/ComponentizeJS",
+      "url": "https://github.com/bytecodealliance/ComponentizeJS",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T13:36:05Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/regalloc2",
+      "url": "https://github.com/bytecodealliance/regalloc2",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T00:45:41Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/wit-deps",
+      "url": "https://github.com/bytecodealliance/wit-deps",
+      "lang": "Rust",
+      "license": null,
+      "push": "2026-07-29T13:32:48Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/cargo-component",
+      "url": "https://github.com/bytecodealliance/cargo-component",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2025-07-14T15:28:17Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/wasm-pkg-tools",
+      "url": "https://github.com/bytecodealliance/wasm-pkg-tools",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-26T22:13:41Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/starlingmonkey-ng",
+      "url": "https://github.com/bytecodealliance/starlingmonkey-ng",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-23T14:05:24Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/wizer",
+      "url": "https://github.com/bytecodealliance/wizer",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-03-10T15:04:26Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/StarlingMonkey",
+      "url": "https://github.com/bytecodealliance/StarlingMonkey",
+      "lang": "C",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T15:18:16Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/javy",
+      "url": "https://github.com/bytecodealliance/javy",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T02:19:17Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/componentize-go",
+      "url": "https://github.com/bytecodealliance/componentize-go",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-23T18:25:32Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/wasmtime-go",
+      "url": "https://github.com/bytecodealliance/wasmtime-go",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-11-20T17:01:07Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/wac",
+      "url": "https://github.com/bytecodealliance/wac",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-09-30T16:57:58Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/actions",
+      "url": "https://github.com/bytecodealliance/actions",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "push": "2026-06-19T19:34:26Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/wasm-component-ld",
+      "url": "https://github.com/bytecodealliance/wasm-component-ld",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-18T00:00:45Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/endive",
+      "url": "https://github.com/bytecodealliance/endive",
+      "lang": "Java",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T20:49:33Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/nightmonkey",
+      "url": "https://github.com/bytecodealliance/nightmonkey",
+      "lang": "JavaScript",
+      "license": "Apache-2.0",
+      "push": "2026-11-24T18:31:49Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/wasmtime-rb",
+      "url": "https://github.com/bytecodealliance/wasmtime-rb",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T21:15:12Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/wrpc",
+      "url": "https://github.com/bytecodealliance/wrpc",
+      "lang": "Rust",
+      "license": null,
+      "push": "2026-12-02T00:54:25Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/governance",
+      "url": "https://github.com/bytecodealliance/governance",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-11-04T20:01:04Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/wasi.dev",
+      "url": "https://github.com/bytecodealliance/wasi.dev",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "push": "2026-08-26T18:18:54Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/go-modules",
+      "url": "https://github.com/bytecodealliance/go-modules",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-01-28T15:03:32Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/component-docs",
+      "url": "https://github.com/bytecodealliance/component-docs",
+      "lang": "Rust",
+      "license": null,
+      "push": "2026-12-02T16:20:04Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/wasmtime-wasi-nn",
+      "url": "https://github.com/bytecodealliance/wasmtime-wasi-nn",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-24T01:16:14Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/sightglass",
+      "url": "https://github.com/bytecodealliance/sightglass",
+      "lang": "WebAssembly",
+      "license": "Apache-2.0",
+      "push": "2026-10-26T20:46:29Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/are-we-fast-yet",
+      "url": "https://github.com/bytecodealliance/are-we-fast-yet",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T00:48:07Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/approved-contributors",
+      "url": "https://github.com/bytecodealliance/approved-contributors",
+      "lang": "JavaScript",
+      "license": null,
+      "push": "2026-12-02T21:16:39Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/wasmtime-dotnet",
+      "url": "https://github.com/bytecodealliance/wasmtime-dotnet",
+      "lang": "C#",
+      "license": "Apache-2.0",
+      "push": "2026-11-06T14:41:52Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/target-lexicon",
+      "url": "https://github.com/bytecodealliance/target-lexicon",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-11-13T16:51:42Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/wstd",
+      "url": "https://github.com/bytecodealliance/wstd",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T18:01:54Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/wasi-rs",
+      "url": "https://github.com/bytecodealliance/wasi-rs",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-10-27T22:05:20Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/wasmtime-py",
+      "url": "https://github.com/bytecodealliance/wasmtime-py",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-11-20T16:39:46Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/cranelift-jit-demo",
+      "url": "https://github.com/bytecodealliance/cranelift-jit-demo",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-09-22T02:10:39Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/componentize-dotnet",
+      "url": "https://github.com/bytecodealliance/componentize-dotnet",
+      "lang": "C#",
+      "license": "Apache-2.0",
+      "push": "2026-06-12T23:25:45Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/go-wasi",
+      "url": "https://github.com/bytecodealliance/go-wasi",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T15:35:30Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/zulip-archive",
+      "url": "https://github.com/bytecodealliance/zulip-archive",
+      "lang": "HTML",
+      "license": "Apache-2.0",
+      "push": "2026-11-19T20:08:15Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/meetings",
+      "url": "https://github.com/bytecodealliance/meetings",
+      "lang": "Python",
+      "license": null,
+      "push": "2026-12-02T17:25:31Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/rfcs",
+      "url": "https://github.com/bytecodealliance/rfcs",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-05-20T20:42:06Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "bytecodealliance/bytecodealliance.org",
+      "url": "https://github.com/bytecodealliance/bytecodealliance.org",
+      "lang": "CSS",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T20:44:50Z",
+      "group": "WebAssembly"
+    },
+    {
+      "name": "duckdb/duckdb",
+      "url": "https://github.com/duckdb/duckdb",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-12-03T00:05:42Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-rs",
+      "url": "https://github.com/duckdb/duckdb-rs",
+      "lang": "Rust",
+      "license": "MIT",
+      "push": "2026-12-02T11:42:55Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/ducklake",
+      "url": "https://github.com/duckdb/ducklake",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-11-27T19:14:02Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/pg_duckdb",
+      "url": "https://github.com/duckdb/pg_duckdb",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-11-30T16:14:24Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-quack",
+      "url": "https://github.com/duckdb/duckdb-quack",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-12-02T10:02:38Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-python",
+      "url": "https://github.com/duckdb/duckdb-python",
+      "lang": "Python",
+      "license": "MIT",
+      "push": "2026-12-02T15:25:31Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-aws",
+      "url": "https://github.com/duckdb/duckdb-aws",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-11-23T20:08:02Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-skills",
+      "url": "https://github.com/duckdb/duckdb-skills",
+      "lang": "Shell",
+      "license": "MIT",
+      "push": "2026-11-17T10:58:37Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-wasm",
+      "url": "https://github.com/duckdb/duckdb-wasm",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "push": "2026-12-01T15:13:54Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-docker",
+      "url": "https://github.com/duckdb/duckdb-docker",
+      "lang": "Shell",
+      "license": null,
+      "push": "2026-10-19T10:52:25Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-node-neo",
+      "url": "https://github.com/duckdb/duckdb-node-neo",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "push": "2026-11-30T20:15:24Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/community-extensions",
+      "url": "https://github.com/duckdb/community-extensions",
+      "lang": "Python",
+      "license": null,
+      "push": "2026-12-01T17:51:15Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-vss",
+      "url": "https://github.com/duckdb/duckdb-vss",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-11-25T10:02:53Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/unity_catalog",
+      "url": "https://github.com/duckdb/unity_catalog",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-11-30T12:14:50Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-postgres",
+      "url": "https://github.com/duckdb/duckdb-postgres",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-11-29T20:23:19Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-spatial",
+      "url": "https://github.com/duckdb/duckdb-spatial",
+      "lang": "C",
+      "license": "MIT",
+      "push": "2026-11-25T09:59:44Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/dbt-duckdb",
+      "url": "https://github.com/duckdb/dbt-duckdb",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T01:37:25Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-web",
+      "url": "https://github.com/duckdb/duckdb-web",
+      "lang": "HTML",
+      "license": "MIT",
+      "push": "2026-12-03T01:07:33Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-httpfs",
+      "url": "https://github.com/duckdb/duckdb-httpfs",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-12-02T13:02:04Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-iceberg",
+      "url": "https://github.com/duckdb/duckdb-iceberg",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-12-02T14:48:21Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-swift",
+      "url": "https://github.com/duckdb/duckdb-swift",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-09-28T13:36:11Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/extension-template",
+      "url": "https://github.com/duckdb/extension-template",
+      "lang": "Python",
+      "license": "MIT",
+      "push": "2026-11-25T11:32:25Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-delta",
+      "url": "https://github.com/duckdb/duckdb-delta",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-11-30T09:25:43Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-fts",
+      "url": "https://github.com/duckdb/duckdb-fts",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-12-01T13:59:51Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/database-connector",
+      "url": "https://github.com/duckdb/database-connector",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-11-27T09:19:58Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-sqlite",
+      "url": "https://github.com/duckdb/duckdb-sqlite",
+      "lang": "C",
+      "license": "MIT",
+      "push": "2026-11-24T11:46:02Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-r",
+      "url": "https://github.com/duckdb/duckdb-r",
+      "lang": "R",
+      "license": null,
+      "push": "2026-12-03T01:57:15Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/extension-template-rs",
+      "url": "https://github.com/duckdb/extension-template-rs",
+      "lang": "Rust",
+      "license": null,
+      "push": "2026-11-24T10:29:30Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-aws-glue",
+      "url": "https://github.com/duckdb/duckdb-aws-glue",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-12-02T04:26:29Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/extension-ci-tools",
+      "url": "https://github.com/duckdb/extension-ci-tools",
+      "lang": "Python",
+      "license": null,
+      "push": "2026-11-27T12:14:17Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-legacy-parser",
+      "url": "https://github.com/duckdb/duckdb-legacy-parser",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-11-25T10:27:27Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-workflow-trigger",
+      "url": "https://github.com/duckdb/duckdb-workflow-trigger",
+      "lang": "Python",
+      "license": null,
+      "push": "2026-11-12T12:51:30Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-excel",
+      "url": "https://github.com/duckdb/duckdb-excel",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-11-25T11:32:52Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/ducklake-web",
+      "url": "https://github.com/duckdb/ducklake-web",
+      "lang": "SCSS",
+      "license": "MIT",
+      "push": "2026-12-02T02:17:09Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-avro",
+      "url": "https://github.com/duckdb/duckdb-avro",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-11-25T15:07:44Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-azure",
+      "url": "https://github.com/duckdb/duckdb-azure",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-12-02T12:00:46Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-sqlsmith",
+      "url": "https://github.com/duckdb/duckdb-sqlsmith",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-11-25T11:34:01Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-encodings",
+      "url": "https://github.com/duckdb/duckdb-encodings",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-11-25T14:42:01Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-mysql",
+      "url": "https://github.com/duckdb/duckdb-mysql",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-11-29T16:08:12Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/DuckDB.jl",
+      "url": "https://github.com/duckdb/DuckDB.jl",
+      "lang": "Julia",
+      "license": "MIT",
+      "push": "2026-11-25T13:10:45Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-java",
+      "url": "https://github.com/duckdb/duckdb-java",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-12-02T15:40:20Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-go-bindings",
+      "url": "https://github.com/duckdb/duckdb-go-bindings",
+      "lang": "C",
+      "license": "MIT",
+      "push": "2026-11-25T09:42:13Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-odbc",
+      "url": "https://github.com/duckdb/duckdb-odbc",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-12-02T15:43:20Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-python-extensions",
+      "url": "https://github.com/duckdb/duckdb-python-extensions",
+      "lang": "Python",
+      "license": "MIT",
+      "push": "2026-11-17T15:17:42Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-nanoarrow",
+      "url": "https://github.com/duckdb/duckdb-nanoarrow",
+      "lang": "C++",
+      "license": "MIT",
+      "push": "2026-12-02T16:51:48Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-install-scripts",
+      "url": "https://github.com/duckdb/duckdb-install-scripts",
+      "lang": "Shell",
+      "license": null,
+      "push": "2026-11-16T11:51:40Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-fuzzer",
+      "url": "https://github.com/duckdb/duckdb-fuzzer",
+      "lang": null,
+      "license": null,
+      "push": "2026-11-09T11:50:33Z",
+      "group": "Données"
+    },
+    {
+      "name": "duckdb/duckdb-python-cli",
+      "url": "https://github.com/duckdb/duckdb-python-cli",
+      "lang": "Python",
+      "license": null,
+      "push": "2026-11-17T15:17:58Z",
+      "group": "Données"
+    },
+    {
+      "name": "KhronosGroup/SPIRV-Cross",
+      "url": "https://github.com/KhronosGroup/SPIRV-Cross",
+      "lang": "GLSL",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T11:31:09Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/Vulkan-Samples",
+      "url": "https://github.com/KhronosGroup/Vulkan-Samples",
+      "lang": "C++",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T20:40:20Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/glslang",
+      "url": "https://github.com/KhronosGroup/glslang",
+      "lang": "C++",
+      "license": null,
+      "push": "2026-12-01T23:45:13Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/ANARI-SDK",
+      "url": "https://github.com/KhronosGroup/ANARI-SDK",
+      "lang": "C++",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T22:16:01Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/MoltenVK",
+      "url": "https://github.com/KhronosGroup/MoltenVK",
+      "lang": "Objective-C++",
+      "license": "Apache-2.0",
+      "push": "2026-10-13T17:33:45Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/SPIRV-Tools",
+      "url": "https://github.com/KhronosGroup/SPIRV-Tools",
+      "lang": "C++",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T02:11:28Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/OpenXR-SDK-Source",
+      "url": "https://github.com/KhronosGroup/OpenXR-SDK-Source",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-11-18T19:48:35Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/SPIRV-Headers",
+      "url": "https://github.com/KhronosGroup/SPIRV-Headers",
+      "lang": "C++",
+      "license": null,
+      "push": "2026-12-02T16:45:51Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/KTX-Software",
+      "url": "https://github.com/KhronosGroup/KTX-Software",
+      "lang": "C++",
+      "license": null,
+      "push": "2026-12-02T13:34:27Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/Vulkan-Hpp",
+      "url": "https://github.com/KhronosGroup/Vulkan-Hpp",
+      "lang": "C++",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T11:06:23Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/Vulkan-Headers",
+      "url": "https://github.com/KhronosGroup/Vulkan-Headers",
+      "lang": "C++",
+      "license": null,
+      "push": "2026-11-20T01:24:01Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/Vulkan-Profiles",
+      "url": "https://github.com/KhronosGroup/Vulkan-Profiles",
+      "lang": "Python",
+      "license": null,
+      "push": "2026-12-02T22:28:41Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/Vulkan-Tutorial",
+      "url": "https://github.com/KhronosGroup/Vulkan-Tutorial",
+      "lang": "C++",
+      "license": "CC-BY-SA-4.0",
+      "push": "2026-12-01T20:41:23Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/GLSL",
+      "url": "https://github.com/KhronosGroup/GLSL",
+      "lang": "JavaScript",
+      "license": null,
+      "push": "2026-11-23T10:46:23Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/glTF-Sample-Assets",
+      "url": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+      "lang": "TypeScript",
+      "license": null,
+      "push": "2026-11-29T18:39:26Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/glTF-Sample-Viewer",
+      "url": "https://github.com/KhronosGroup/glTF-Sample-Viewer",
+      "lang": "JavaScript",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T20:44:31Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/OpenCL-Docs",
+      "url": "https://github.com/KhronosGroup/OpenCL-Docs",
+      "lang": "Python",
+      "license": null,
+      "push": "2026-12-02T13:52:53Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/Vulkan-ValidationLayers",
+      "url": "https://github.com/KhronosGroup/Vulkan-ValidationLayers",
+      "lang": "C++",
+      "license": null,
+      "push": "2026-12-02T23:42:08Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/OpenGL-Registry",
+      "url": "https://github.com/KhronosGroup/OpenGL-Registry",
+      "lang": "C",
+      "license": null,
+      "push": "2026-10-06T16:42:18Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/SYCL-Docs",
+      "url": "https://github.com/KhronosGroup/SYCL-Docs",
+      "lang": "JavaScript",
+      "license": null,
+      "push": "2026-11-20T13:17:09Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/OpenGL-Refpages",
+      "url": "https://github.com/KhronosGroup/OpenGL-Refpages",
+      "lang": "HTML",
+      "license": null,
+      "push": "2026-10-06T18:04:45Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/glTF",
+      "url": "https://github.com/KhronosGroup/glTF",
+      "lang": "HTML",
+      "license": null,
+      "push": "2026-12-02T16:30:26Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/Vulkan-Chrome-Video",
+      "url": "https://github.com/KhronosGroup/Vulkan-Chrome-Video",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-11-17T20:12:41Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/Vulkan-Loader",
+      "url": "https://github.com/KhronosGroup/Vulkan-Loader",
+      "lang": "C",
+      "license": null,
+      "push": "2026-11-30T18:32:46Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/glTF-Blender-IO",
+      "url": "https://github.com/KhronosGroup/glTF-Blender-IO",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-11-26T16:40:23Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/UnityGLTF",
+      "url": "https://github.com/KhronosGroup/UnityGLTF",
+      "lang": "C#",
+      "license": "MIT",
+      "push": "2026-11-27T16:29:04Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/Khronosdotorg",
+      "url": "https://github.com/KhronosGroup/Khronosdotorg",
+      "lang": "HTML",
+      "license": null,
+      "push": "2026-09-17T16:38:28Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/glTF-Validator",
+      "url": "https://github.com/KhronosGroup/glTF-Validator",
+      "lang": "Dart",
+      "license": "Apache-2.0",
+      "push": "2026-11-24T13:35:54Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/WebGL",
+      "url": "https://github.com/KhronosGroup/WebGL",
+      "lang": "HTML",
+      "license": "MIT",
+      "push": "2026-11-05T22:53:11Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/Vulkan-Guide",
+      "url": "https://github.com/KhronosGroup/Vulkan-Guide",
+      "lang": "Makefile",
+      "license": "CC-BY-4.0",
+      "push": "2026-11-25T19:46:40Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/glTF-Asset-Generator",
+      "url": "https://github.com/KhronosGroup/glTF-Asset-Generator",
+      "lang": "C#",
+      "license": "MIT",
+      "push": "2026-07-17T15:11:25Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/glTF-Tutorials",
+      "url": "https://github.com/KhronosGroup/glTF-Tutorials",
+      "lang": "Python",
+      "license": "CC-BY-4.0",
+      "push": "2026-09-18T22:59:52Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/SPIRV-Guide",
+      "url": "https://github.com/KhronosGroup/SPIRV-Guide",
+      "lang": "GLSL",
+      "license": "CC-BY-4.0",
+      "push": "2026-09-27T18:48:40Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/SPIRV-Visualizer",
+      "url": "https://github.com/KhronosGroup/SPIRV-Visualizer",
+      "lang": "JavaScript",
+      "license": "Apache-2.0",
+      "push": "2026-11-19T19:41:56Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/Vulkan-Docs",
+      "url": "https://github.com/KhronosGroup/Vulkan-Docs",
+      "lang": "JavaScript",
+      "license": null,
+      "push": "2026-11-25T16:29:44Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/OpenCL-SDK",
+      "url": "https://github.com/KhronosGroup/OpenCL-SDK",
+      "lang": "C++",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T19:47:11Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/OpenXR-SDK",
+      "url": "https://github.com/KhronosGroup/OpenXR-SDK",
+      "lang": "C",
+      "license": "Apache-2.0",
+      "push": "2026-10-16T17:02:10Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/OpenCL-Guide",
+      "url": "https://github.com/KhronosGroup/OpenCL-Guide",
+      "lang": "CMake",
+      "license": "CC-BY-4.0",
+      "push": "2026-08-11T21:23:03Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/OpenCL-ICD-Loader",
+      "url": "https://github.com/KhronosGroup/OpenCL-ICD-Loader",
+      "lang": "C",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T15:19:03Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/SPIRV-Reflect",
+      "url": "https://github.com/KhronosGroup/SPIRV-Reflect",
+      "lang": "C",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T19:53:37Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/SPIRV-LLVM-Translator",
+      "url": "https://github.com/KhronosGroup/SPIRV-LLVM-Translator",
+      "lang": "LLVM",
+      "license": null,
+      "push": "2026-12-02T13:45:52Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/OpenCL-CLHPP",
+      "url": "https://github.com/KhronosGroup/OpenCL-CLHPP",
+      "lang": "C++",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T20:23:25Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/OpenCL-Headers",
+      "url": "https://github.com/KhronosGroup/OpenCL-Headers",
+      "lang": "C",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T15:25:31Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/OpenCL-CTS",
+      "url": "https://github.com/KhronosGroup/OpenCL-CTS",
+      "lang": "C++",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T16:57:34Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/VulkanSC-Docs",
+      "url": "https://github.com/KhronosGroup/VulkanSC-Docs",
+      "lang": "JavaScript",
+      "license": null,
+      "push": "2026-07-24T01:16:01Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/Vulkan-Tools",
+      "url": "https://github.com/KhronosGroup/Vulkan-Tools",
+      "lang": "C++",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T22:59:26Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/glTF-IBL-Sampler",
+      "url": "https://github.com/KhronosGroup/glTF-IBL-Sampler",
+      "lang": "C++",
+      "license": "Apache-2.0",
+      "push": "2026-10-06T19:22:28Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/3D-Formats-Guidelines",
+      "url": "https://github.com/KhronosGroup/3D-Formats-Guidelines",
+      "lang": null,
+      "license": null,
+      "push": "2026-10-06T19:05:09Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/Vulkan-Video-Samples",
+      "url": "https://github.com/KhronosGroup/Vulkan-Video-Samples",
+      "lang": "C++",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T21:35:44Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "KhronosGroup/glTF-Sample-Environments",
+      "url": "https://github.com/KhronosGroup/glTF-Sample-Environments",
+      "lang": "Batchfile",
+      "license": null,
+      "push": "2026-10-06T19:28:51Z",
+      "group": "Création et 3D"
+    },
+    {
+      "name": "d3/d3",
+      "url": "https://github.com/d3/d3",
+      "lang": "Shell",
+      "license": "ISC",
+      "push": "2026-11-23T23:23:19Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-contour",
+      "url": "https://github.com/d3/d3-contour",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T05:17:49Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-scale",
+      "url": "https://github.com/d3/d3-scale",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-09T20:32:32Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-scale-chromatic",
+      "url": "https://github.com/d3/d3-scale-chromatic",
+      "lang": "JavaScript",
+      "license": null,
+      "push": "2026-11-03T06:43:48Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-hierarchy",
+      "url": "https://github.com/d3/d3-hierarchy",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T06:13:47Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-geo-projection",
+      "url": "https://github.com/d3/d3-geo-projection",
+      "lang": "JavaScript",
+      "license": null,
+      "push": "2026-11-27T23:56:38Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-shape",
+      "url": "https://github.com/d3/d3-shape",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T04:27:24Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-force",
+      "url": "https://github.com/d3/d3-force",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-21T12:35:24Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-interpolate",
+      "url": "https://github.com/d3/d3-interpolate",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T05:26:26Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-ease",
+      "url": "https://github.com/d3/d3-ease",
+      "lang": "JavaScript",
+      "license": "BSD-3-Clause",
+      "push": "2026-11-03T04:50:46Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-time",
+      "url": "https://github.com/d3/d3-time",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T06:22:02Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-zoom",
+      "url": "https://github.com/d3/d3-zoom",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T07:40:46Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-transition",
+      "url": "https://github.com/d3/d3-transition",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T07:23:28Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-timer",
+      "url": "https://github.com/d3/d3-timer",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T04:34:41Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-time-format",
+      "url": "https://github.com/d3/d3-time-format",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T06:27:18Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-selection",
+      "url": "https://github.com/d3/d3-selection",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T07:08:02Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-random",
+      "url": "https://github.com/d3/d3-random",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T03:53:55Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-quadtree",
+      "url": "https://github.com/d3/d3-quadtree",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T04:15:13Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-polygon",
+      "url": "https://github.com/d3/d3-polygon",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-12-01T14:01:10Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-path",
+      "url": "https://github.com/d3/d3-path",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T03:44:42Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-geo",
+      "url": "https://github.com/d3/d3-geo",
+      "lang": "JavaScript",
+      "license": null,
+      "push": "2026-12-02T15:54:30Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-format",
+      "url": "https://github.com/d3/d3-format",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-09T15:59:51Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-fetch",
+      "url": "https://github.com/d3/d3-fetch",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T04:45:22Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-dsv",
+      "url": "https://github.com/d3/d3-dsv",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T05:49:21Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-drag",
+      "url": "https://github.com/d3/d3-drag",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T07:32:13Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-dispatch",
+      "url": "https://github.com/d3/d3-dispatch",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T04:54:36Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-delaunay",
+      "url": "https://github.com/d3/d3-delaunay",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-04T19:21:54Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-color",
+      "url": "https://github.com/d3/d3-color",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T04:59:42Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-chord",
+      "url": "https://github.com/d3/d3-chord",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T08:20:58Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-brush",
+      "url": "https://github.com/d3/d3-brush",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T07:28:44Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-axis",
+      "url": "https://github.com/d3/d3-axis",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-03T08:17:13Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-array",
+      "url": "https://github.com/d3/d3-array",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2026-11-09T20:11:35Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-geo-polygon",
+      "url": "https://github.com/d3/d3-geo-polygon",
+      "lang": "JavaScript",
+      "license": null,
+      "push": "2026-11-27T17:20:00Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/versor",
+      "url": "https://github.com/d3/versor",
+      "lang": "TypeScript",
+      "license": "ISC",
+      "push": "2026-11-26T19:50:12Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-sankey",
+      "url": "https://github.com/d3/d3-sankey",
+      "lang": "JavaScript",
+      "license": "BSD-3-Clause",
+      "push": "2023-11-13T19:08:44Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-queue",
+      "url": "https://github.com/d3/d3-queue",
+      "lang": "JavaScript",
+      "license": null,
+      "push": "2020-06-01T16:11:51Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-request",
+      "url": "https://github.com/d3/d3-request",
+      "lang": "JavaScript",
+      "license": "BSD-3-Clause",
+      "push": "2018-02-01T11:03:54Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-hexbin",
+      "url": "https://github.com/d3/d3-hexbin",
+      "lang": "JavaScript",
+      "license": "BSD-3-Clause",
+      "push": "2023-06-18T08:16:55Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-tile",
+      "url": "https://github.com/d3/d3-tile",
+      "lang": "JavaScript",
+      "license": "BSD-3-Clause",
+      "push": "2022-07-20T12:08:48Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-require",
+      "url": "https://github.com/d3/d3-require",
+      "lang": "JavaScript",
+      "license": "ISC",
+      "push": "2023-07-19T16:41:25Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-hcg",
+      "url": "https://github.com/d3/d3-hcg",
+      "lang": "JavaScript",
+      "license": "BSD-3-Clause",
+      "push": "2019-11-02T08:23:44Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-hsv",
+      "url": "https://github.com/d3/d3-hsv",
+      "lang": "JavaScript",
+      "license": "BSD-3-Clause",
+      "push": "2020-07-10T15:03:16Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-3.x-api-reference",
+      "url": "https://github.com/d3/d3-3.x-api-reference",
+      "lang": null,
+      "license": null,
+      "push": "2018-08-25T22:22:18Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-cam16",
+      "url": "https://github.com/d3/d3-cam16",
+      "lang": "JavaScript",
+      "license": "BSD-3-Clause",
+      "push": "2023-04-23T15:54:23Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "d3/d3-bundler",
+      "url": "https://github.com/d3/d3-bundler",
+      "lang": "JavaScript",
+      "license": null,
+      "push": "2016-01-12T20:22:01Z",
+      "group": "Interface et visualisation"
+    },
+    {
+      "name": "open-telemetry/weaver",
+      "url": "https://github.com/open-telemetry/weaver",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T23:01:51Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-go",
+      "url": "https://github.com/open-telemetry/opentelemetry-go",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T22:28:31Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-ruby-contrib",
+      "url": "https://github.com/open-telemetry/opentelemetry-ruby-contrib",
+      "lang": "Ruby",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T02:18:25Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-ebpf-instrumentation",
+      "url": "https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation",
+      "lang": "C",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T00:30:57Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-go-contrib",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-contrib",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T22:55:56Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/otel-arrow",
+      "url": "https://github.com/open-telemetry/otel-arrow",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T01:55:30Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-demo",
+      "url": "https://github.com/open-telemetry/opentelemetry-demo",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T14:37:26Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-collector",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T17:33:28Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-weaver-examples",
+      "url": "https://github.com/open-telemetry/opentelemetry-weaver-examples",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T02:41:25Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-specification",
+      "url": "https://github.com/open-telemetry/opentelemetry-specification",
+      "lang": "Makefile",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T16:35:12Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-dotnet",
+      "url": "https://github.com/open-telemetry/opentelemetry-dotnet",
+      "lang": "C#",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T22:00:57Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/semantic-conventions-genai",
+      "url": "https://github.com/open-telemetry/semantic-conventions-genai",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T18:27:30Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-js",
+      "url": "https://github.com/open-telemetry/opentelemetry-js",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T20:09:03Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-kotlin",
+      "url": "https://github.com/open-telemetry/opentelemetry-kotlin",
+      "lang": "Kotlin",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T16:48:34Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/sig-end-user",
+      "url": "https://github.com/open-telemetry/sig-end-user",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T16:48:02Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-ebpf-profiler",
+      "url": "https://github.com/open-telemetry/opentelemetry-ebpf-profiler",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T22:22:29Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-java-contrib",
+      "url": "https://github.com/open-telemetry/opentelemetry-java-contrib",
+      "lang": "Java",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T00:08:38Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-collector-contrib",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T01:43:27Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/community",
+      "url": "https://github.com/open-telemetry/community",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T17:13:26Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-cpp",
+      "url": "https://github.com/open-telemetry/opentelemetry-cpp",
+      "lang": "C++",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T08:38:01Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-java",
+      "url": "https://github.com/open-telemetry/opentelemetry-java",
+      "lang": "Java",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T04:35:09Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-browser",
+      "url": "https://github.com/open-telemetry/opentelemetry-browser",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T19:30:34Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-go-compile-contrib",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-contrib",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T21:35:03Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/semantic-conventions",
+      "url": "https://github.com/open-telemetry/semantic-conventions",
+      "lang": "Jinja",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T03:00:51Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-proto",
+      "url": "https://github.com/open-telemetry/opentelemetry-proto",
+      "lang": "Makefile",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T14:01:37Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-go-build-tools",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-build-tools",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T23:32:18Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-dotnet-contrib",
+      "url": "https://github.com/open-telemetry/opentelemetry-dotnet-contrib",
+      "lang": "C#",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T20:50:24Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry.io",
+      "url": "https://github.com/open-telemetry/opentelemetry.io",
+      "lang": "JavaScript",
+      "license": "CC-BY-4.0",
+      "push": "2026-12-03T01:24:14Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-android",
+      "url": "https://github.com/open-telemetry/opentelemetry-android",
+      "lang": "Kotlin",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T12:13:42Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/sig-contributor-experience",
+      "url": "https://github.com/open-telemetry/sig-contributor-experience",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-11-30T10:04:05Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-python-contrib",
+      "url": "https://github.com/open-telemetry/opentelemetry-python-contrib",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T16:32:12Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-python",
+      "url": "https://github.com/open-telemetry/opentelemetry-python",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T02:13:39Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-java-instrumentation",
+      "url": "https://github.com/open-telemetry/opentelemetry-java-instrumentation",
+      "lang": "Java",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T02:10:12Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-erlang-contrib",
+      "url": "https://github.com/open-telemetry/opentelemetry-erlang-contrib",
+      "lang": "Elixir",
+      "license": "Apache-2.0",
+      "push": "2026-11-30T05:35:10Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-collector-releases",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T02:16:53Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-js-contrib",
+      "url": "https://github.com/open-telemetry/opentelemetry-js-contrib",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T21:51:26Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-zig",
+      "url": "https://github.com/open-telemetry/opentelemetry-zig",
+      "lang": "Zig",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T19:01:17Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T11:33:18Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-rust",
+      "url": "https://github.com/open-telemetry/opentelemetry-rust",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T07:56:15Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-python-genai",
+      "url": "https://github.com/open-telemetry/opentelemetry-python-genai",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T02:01:08Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/semantic-conventions-conformance",
+      "url": "https://github.com/open-telemetry/semantic-conventions-conformance",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T18:25:51Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-operator",
+      "url": "https://github.com/open-telemetry/opentelemetry-operator",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T04:35:46Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-lambda",
+      "url": "https://github.com/open-telemetry/opentelemetry-lambda",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T19:58:41Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-packaging",
+      "url": "https://github.com/open-telemetry/opentelemetry-packaging",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T01:16:56Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-helm-charts",
+      "url": "https://github.com/open-telemetry/opentelemetry-helm-charts",
+      "lang": "Go Template",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T22:05:49Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opentelemetry-injector",
+      "url": "https://github.com/open-telemetry/opentelemetry-injector",
+      "lang": "Zig",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T17:42:34Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "open-telemetry/opamp-go",
+      "url": "https://github.com/open-telemetry/opamp-go",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T21:17:37Z",
+      "group": "Observabilité"
+    },
+    {
+      "name": "ossf/oss-crs",
+      "url": "https://github.com/ossf/oss-crs",
+      "lang": "Python",
+      "license": "MIT",
+      "push": "2026-12-03T01:58:50Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/scorecard-action",
+      "url": "https://github.com/ossf/scorecard-action",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-11-28T21:14:12Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/package-analysis",
+      "url": "https://github.com/ossf/package-analysis",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-11-27T22:43:21Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/malicious-packages",
+      "url": "https://github.com/ossf/malicious-packages",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-03T00:42:15Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/scorecard",
+      "url": "https://github.com/ossf/scorecard",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-11-27T23:06:36Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/scorecard-infra",
+      "url": "https://github.com/ossf/scorecard-infra",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T14:55:29Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/cve-bin-tool",
+      "url": "https://github.com/ossf/cve-bin-tool",
+      "lang": "Python",
+      "license": "GPL-3.0",
+      "push": "2026-12-02T08:50:45Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/best-practices-badge",
+      "url": "https://github.com/ossf/best-practices-badge",
+      "lang": "Ruby",
+      "license": "MIT",
+      "push": "2026-12-02T06:32:40Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/criticality_score",
+      "url": "https://github.com/ossf/criticality_score",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-08-27T01:38:25Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/ai-ml-security",
+      "url": "https://github.com/ossf/ai-ml-security",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-10-04T13:05:01Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/model-signing-spec",
+      "url": "https://github.com/ossf/model-signing-spec",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-09-18T14:53:02Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/global-cybersecurity-skills-framework",
+      "url": "https://github.com/ossf/global-cybersecurity-skills-framework",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2025-08-13T18:08:15Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/python-secure-coding-guide",
+      "url": "https://github.com/ossf/python-secure-coding-guide",
+      "lang": "Python",
+      "license": null,
+      "push": "2026-12-02T15:30:26Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/security-baseline",
+      "url": "https://github.com/ossf/security-baseline",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T19:34:13Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/wg-security-tooling",
+      "url": "https://github.com/ossf/wg-security-tooling",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2025-07-06T17:28:00Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/tac",
+      "url": "https://github.com/ossf/tac",
+      "lang": null,
+      "license": null,
+      "push": "2026-12-02T16:04:45Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/wg-securing-software-repos",
+      "url": "https://github.com/ossf/wg-securing-software-repos",
+      "lang": null,
+      "license": null,
+      "push": "2026-11-24T11:39:35Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/alpha-omega",
+      "url": "https://github.com/ossf/alpha-omega",
+      "lang": "Open Policy Agent",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T20:57:08Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/wg-vulnerability-disclosures",
+      "url": "https://github.com/ossf/wg-vulnerability-disclosures",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-02-04T16:32:52Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/wg-supply-chain-integrity",
+      "url": "https://github.com/ossf/wg-supply-chain-integrity",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-11-05T00:36:54Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/wg-globalcyberpolicy",
+      "url": "https://github.com/ossf/wg-globalcyberpolicy",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-12-01T16:07:23Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/security-reviews",
+      "url": "https://github.com/ossf/security-reviews",
+      "lang": "Python",
+      "license": null,
+      "push": "2024-02-29T14:23:47Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/allstar",
+      "url": "https://github.com/ossf/allstar",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T16:58:33Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/wg-best-practices-os-developers",
+      "url": "https://github.com/ossf/wg-best-practices-os-developers",
+      "lang": "JavaScript",
+      "license": "Apache-2.0",
+      "push": "2026-11-25T23:04:21Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/fuzz-introspector",
+      "url": "https://github.com/ossf/fuzz-introspector",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-11-23T21:30:40Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/osv-schema",
+      "url": "https://github.com/ossf/osv-schema",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-12-02T23:26:55Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/s2c2f",
+      "url": "https://github.com/ossf/s2c2f",
+      "lang": null,
+      "license": null,
+      "push": "2025-05-26T18:06:05Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/scorecard-monitor",
+      "url": "https://github.com/ossf/scorecard-monitor",
+      "lang": "JavaScript",
+      "license": "Apache-2.0",
+      "push": "2026-07-25T00:24:33Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/pvtr-github-repo-scanner",
+      "url": "https://github.com/ossf/pvtr-github-repo-scanner",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-11-24T20:14:12Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/wg-bear",
+      "url": "https://github.com/ossf/wg-bear",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-05-18T14:48:44Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/orbit-launchpad",
+      "url": "https://github.com/ossf/orbit-launchpad",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-08-20T17:04:43Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/security-insights",
+      "url": "https://github.com/ossf/security-insights",
+      "lang": "JavaScript",
+      "license": null,
+      "push": "2026-12-02T07:17:03Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/glossary",
+      "url": "https://github.com/ossf/glossary",
+      "lang": "JavaScript",
+      "license": "Apache-2.0",
+      "push": "2026-11-30T08:43:38Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/ossf-landscape",
+      "url": "https://github.com/ossf/ossf-landscape",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-12-01T23:44:52Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/si-tooling",
+      "url": "https://github.com/ossf/si-tooling",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "push": "2026-11-30T20:34:32Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/toolbelt",
+      "url": "https://github.com/ossf/toolbelt",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-03-17T17:37:05Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/scorecard-visualizer",
+      "url": "https://github.com/ossf/scorecard-visualizer",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "push": "2026-11-15T19:47:38Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/SIRT",
+      "url": "https://github.com/ossf/SIRT",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-09-13T07:49:03Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/wg-metrics-and-metadata",
+      "url": "https://github.com/ossf/wg-metrics-and-metadata",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2024-04-23T19:11:44Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/scorecard-webapp",
+      "url": "https://github.com/ossf/scorecard-webapp",
+      "lang": "HTML",
+      "license": "Apache-2.0",
+      "push": "2026-11-26T18:52:58Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/community",
+      "url": "https://github.com/ossf/community",
+      "lang": "SCSS",
+      "license": "CC-BY-4.0",
+      "push": "2026-12-02T06:40:35Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/wg-orbit",
+      "url": "https://github.com/ossf/wg-orbit",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-09-29T13:32:04Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/secure-sw-dev-fundamentals",
+      "url": "https://github.com/ossf/secure-sw-dev-fundamentals",
+      "lang": "CSS",
+      "license": "CC-BY-4.0",
+      "push": "2026-08-21T18:33:39Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/project-template",
+      "url": "https://github.com/ossf/project-template",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2026-06-05T12:27:07Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/OpenVEX",
+      "url": "https://github.com/ossf/OpenVEX",
+      "lang": null,
+      "license": "Apache-2.0",
+      "push": "2024-01-02T23:41:49Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/wg-sbom-vex",
+      "url": "https://github.com/ossf/wg-sbom-vex",
+      "lang": null,
+      "license": null,
+      "push": "2026-10-21T02:03:16Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/oss-crs-actions",
+      "url": "https://github.com/ossf/oss-crs-actions",
+      "lang": "Shell",
+      "license": "Apache-2.0",
+      "push": "2026-12-01T19:20:48Z",
+      "group": "Qualité logicielle"
+    },
+    {
+      "name": "ossf/security-assessments",
+      "url": "https://github.com/ossf/security-assessments",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "push": "2026-10-14T18:34:34Z",
+      "group": "Qualité logicielle"
+    }
+  ]
+}

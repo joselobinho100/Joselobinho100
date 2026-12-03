@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Vérificateur SHA-256 · JNM</title><link rel="stylesheet" href="../benchmark/style.css"><link rel="stylesheet" href="../communaute/style.css"><script defer src="integrite.js"></script></head><body><main>
+<nav aria-label="Navigation"><a href="../">JNM Technology</a><a href="../catalogue/">Projets JNM</a><a href="../veille/">Veille</a><a href="../integrite/">Intégrité</a></nav>
+<header><h1>Vérifier une archive</h1><p>Comparez l’empreinte SHA‑256 d’un fichier avec celle publiée dans sa release. Le fichier est lu localement dans votre navigateur.</p><a href="https://github.com/joselobinho100/Joselobinho100/releases">Ouvrir les versions JNM</a></header>
+<section aria-labelledby="verify"><h2 id="verify">Contrôle SHA‑256</h2>
+<form id="checker"><p><label>Fichier à vérifier <input id="file" type="file" required></label></p>
+<p><label>Empreinte attendue <input id="expected" required size="35" spellcheck="false" placeholder="64 caractères hexadécimaux"></label></p>
+<button id="submit" type="submit">Comparer les empreintes</button></form>
+<p id="status" role="status"></p><p style="overflow-wrap:anywhere"><output id="actual"></output></p>
+<p>Une égalité confirme que le fichier correspond à l’empreinte saisie. Obtenez l’empreinte depuis la publication de confiance.</p></section>
+<footer><a href="https://github.com/joselobinho100/Joselobinho100/blob/main/docs/WINDOWS.md">Instructions Windows</a></footer></main></body></html>

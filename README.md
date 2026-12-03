@@ -200,3 +200,14 @@ La démo exécute la même opération en JavaScript et en WebAssembly puis compa
 [![Historique des pages JNM — voir les relevés HTTP](assets/jnm/profile/availability.svg)](https://joselobinho100.github.io/Joselobinho100/disponibilite/)
 
 Consulte les relevés par page sur 7 ou 28 jours, avec le code HTTP et la durée de chaque sonde. [Vérifier les pages maintenant](https://joselobinho100.github.io/Joselobinho100/communaute/#etat) · [Voir l’état des chantiers](docs/ETAT-DES-CHANTIERS.md)
+
+### Veille technologique et intégrité des versions
+
+<p>
+  <a href="https://joselobinho100.github.io/Joselobinho100/veille/"><img src="assets/jnm/profile/veille.svg" width="48%" alt="Veille technologique, 421 dépôts de neuf organisations"></a>
+  <a href="https://joselobinho100.github.io/Joselobinho100/integrite/"><img src="assets/jnm/profile/integrite.svg" width="48%" alt="Vérificateur d’archives SHA-256 dans le navigateur"></a>
+</p>
+
+**Veille GitHub** · Recherche par nom, domaine, langage ou licence. [Lire la méthode et les pistes d’intégration](docs/VEILLE.md)
+
+**Vérification des versions** · Comparer une archive téléchargée avec l’empreinte de sa release. [Voir les versions Windows](https://github.com/joselobinho100/Joselobinho100/releases)

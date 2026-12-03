@@ -25,3 +25,5 @@ Lancer `python lab/local_office.py guide`, puis ouvrir l’adresse affichée. Le
 ## Inventaire de fichiers
 
 `python lab/file_inventory.py . --query guide` liste les fichiers du dossier et propose une catégorie selon l’extension. Le prototype fonctionne en lecture seule.
+
+[Suivre les transitions d’une session Codex](CODEX.md).

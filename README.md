@@ -69,6 +69,8 @@ Graphique du dépôt vitrine et calendrier isométrique des 12 dernières semain
 
 ### Suivi des agents
 
+[Connecter une session Codex locale](lab/CODEX.md)
+
 [Installer le suivi local et exporter un journal](lab/README.md) · [Lire les guides et exercices](docs/academy/README.md)
 
 ## Participer

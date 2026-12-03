@@ -26,3 +26,36 @@ summary { cursor: pointer; color: #a9ceff }
   .certificate p, .certificate a, .certificate .level { color: #192f54 }
   .wrap { width: 100% }
 }
+/* Volumes, reflets et socles construits en CSS. */
+.gallery-hero { position: relative; display: grid; grid-template-columns: 1.65fr 1fr; align-items: center; gap: 1rem; padding: clamp(1.25rem, 5vw, 3.25rem); margin-bottom: 1.35rem; min-height: 270px; overflow: hidden; border: 1px solid #2c4975; border-radius: 1.25rem; background: radial-gradient(ellipse at 82% 55%, #294777, transparent 53%), linear-gradient(119deg, #0d1d39, #080e1b 65%); }
+.gallery-hero h1 { font-size: clamp(2.4rem, 6vw, 5rem); max-width: 11ch; }
+.gallery-count { color: #b6d2fb; margin: .8rem 0 0; font-size: .95rem; }
+.hero-display { --hi: #fff3cc; --mid: #d3a250; --dark: #60431e; --shape: polygon(50% 0, 94% 24%, 94% 73%, 50% 100%, 6% 73%, 6% 24%); display: grid; place-items: center; min-height: 182px; }
+.hero-display .trophy-object { transform: scale(1.45) rotate(-8deg); }
+.collection h2 { margin-bottom: 1rem; }
+.collection .grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 1rem; }
+.collection .award { --hi: #e8f4ff; --mid: #87a7d2; --dark: #23395a; --shape: circle(49%); padding: 0 1.1rem 1.1rem; display: flex; flex-direction: column; min-width: 0; border-top: 1px solid #334d72 !important; background: linear-gradient(162deg, #162441, #0e1728 77%); box-shadow: 0 14px 28px #04081266; overflow: hidden; }
+.collection .award.or { --hi: #fff2c6; --mid: #d3a24e; --dark: #5e3a15; }
+.collection .award.bronze { --hi: #ffe0c4; --mid: #bf7654; --dark: #613324; }
+#produits .award { --shape: polygon(50% 0, 88% 11%, 96% 28%, 86% 74%, 50% 100%, 14% 74%, 4% 28%, 12% 11%); }
+#agents .award { --shape: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%); }
+#recherche .award { --shape: polygon(50% 0, 92% 20%, 100% 59%, 50% 100%, 0 59%, 8% 20%); }
+#qualite .award { --shape: circle(48%); }
+#organisation .award { --shape: polygon(50% 0, 97% 36%, 80% 93%, 20% 93%, 3% 36%); }
+#documentation .award { --shape: polygon(9% 0, 86% 0, 100% 15%, 100% 85%, 86% 100%, 9% 100%, 0 87%, 0 13%); }
+.trophy-stage { display: grid; place-items: center; height: 156px; margin: 0 -1.1rem .85rem; position: relative; isolation: isolate; overflow: hidden; background: radial-gradient(ellipse at 50% 75%, color-mix(in srgb, var(--mid) 36%, #101a2d), #0a111f 74%); }
+.trophy-stage::after { content: ""; z-index: -1; position: absolute; bottom: 11px; left: 18%; width: 64%; height: 26px; border-radius: 50%; background: #02060e; filter: blur(7px); }
+.trophy-object { position: relative; width: 122px; height: 125px; filter: drop-shadow(8px 12px 6px #03070fa0); transition: transform .24s ease; }
+.award:hover .trophy-object, .award:focus-within .trophy-object { transform: translateY(-4px) rotate(-5deg); }
+.trophy-shape { position: absolute; z-index: 2; inset: 3px 21px auto; height: 80px; display: grid; place-items: center; transform: skewY(-6deg); clip-path: var(--shape); background: conic-gradient(from 25deg, var(--dark), var(--mid) 17%, var(--hi) 25%, var(--dark) 39%, var(--mid) 59%, var(--hi) 72%, var(--mid) 84%, var(--dark)); }
+.trophy-shape::before { content: ""; position: absolute; inset: 5px; clip-path: var(--shape); background: radial-gradient(ellipse at 25% 12%, var(--hi), transparent 62%), repeating-linear-gradient(5deg, #ffffff16 0 1px, transparent 1px 3px), linear-gradient(142deg, var(--mid), var(--dark)); }
+.trophy-shape span { z-index: 1; color: var(--hi); font: 800 2.45rem/1 system-ui; text-shadow: 1px 2px var(--dark), 2px 3px 5px #03070f; }
+.trophy-neck { position: absolute; top: 66px; left: 51px; width: 20px; height: 37px; background: linear-gradient(90deg, var(--dark), var(--hi) 42%, var(--mid) 57%, var(--dark)); transform: skewY(-6deg); }
+.trophy-plinth { position: absolute; inset: auto 12px 4px; height: 25px; border-radius: 50% / 25%; background: linear-gradient(#8097ba, #24334d 23%, #0d1729 25%, #2b3c58 82%, #080f1c); border: 1px solid #8599b8; }
+.award .award-links { margin-top: auto; padding-top: .35rem; }
+.certificate { position: relative; isolation: isolate; background: radial-gradient(ellipse at top right, #28436a, transparent 58%), #101b32; outline: 1px solid #28436a; outline-offset: -9px; }
+.certificate .certificate-seal { display: grid; place-items: center; width: 4.4rem; aspect-ratio: 1; margin-bottom: 1rem; border: 4px double currentColor; border-radius: 50%; color: var(--medal, #92bdff); font-size: 2rem; background: #172844; box-shadow: 0 0 0 5px #0f182877; }
+.certificate .certificate-id { font: .85rem ui-monospace, monospace; color: #b6d2fb; }
+@media (max-width: 520px) { .gallery-hero { grid-template-columns: 1fr; } .hero-display { min-height: 148px; } .hero-display .trophy-object { transform: scale(1.15); } }
+@media (prefers-reduced-motion: reduce) { .trophy-object { transition: none } }
+@media print { .certificate { background: white; } .certificate .certificate-seal { background: white; color: #223f71; box-shadow: none; } .certificate .certificate-id { color: #192f54; } }

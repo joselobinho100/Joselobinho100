@@ -1,0 +1,9 @@
+.desk { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr)); gap:1.2rem; padding-bottom:3rem; }
+.desk section { margin:0; }
+.desk textarea { width:100%; min-height:12rem; margin:.4rem 0 1rem; padding:1rem; resize:vertical; border:1px solid #53688f; border-radius:.6rem; font:inherit; background:#0a1427; }
+.buttons { display:flex; flex-wrap:wrap; gap:.5rem; }
+.launcher { list-style:none; padding:0; display:grid; gap:.55rem; }
+.launcher a { display:grid; gap:.2rem; padding:.75rem; background:linear-gradient(110deg,#1d3552,#17233e); border:1px solid #435d89; border-radius:.6rem; text-decoration:none; transition:transform .2s ease, border-color .2s ease; }
+.launcher a:hover,.launcher a:focus-visible { transform:translateX(.25rem); border-color:#9de5ff; }
+.launcher span { color:#ccd9f1; }
+@media(prefers-reduced-motion:reduce){.launcher a{transition:none}.launcher a:hover,.launcher a:focus-visible{transform:none}}

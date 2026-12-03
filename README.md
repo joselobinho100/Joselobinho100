@@ -159,14 +159,26 @@ Graphique du dépôt vitrine et calendrier isométrique sur 12 semaines jusqu’
 
 [Licence du code et de la documentation technique](LICENSE) · [Benchmark Qwen local](research/README.md#benchmark-sur-deux-modèles-locaux)
 
-## Nouveautés de la plateforme JNM
+## Démos dans le navigateur
 
-| Espace | Ce que tu peux ouvrir |
-| --- | --- |
-| [Code Visualizer](https://joselobinho100.github.io/Joselobinho100/visualiseur/) | Transforme un JSON en arbre dépliable et compte les objets, tableaux et valeurs. |
-| [État des pages publiques](https://joselobinho100.github.io/Joselobinho100/communaute/#etat) | Vérifie depuis ton navigateur si le portail, le bureau, le benchmark, le catalogue et le visualiseur répondent. |
-| [Mur des contributeurs](https://joselobinho100.github.io/Joselobinho100/communaute/#contributeurs) | Affiche les contributeurs du dépôt vitrine à partir des données publiques GitHub. |
-| [Tableau GitHub Projects](https://github.com/orgs/JNM-Technology/projects/1) | Accède au suivi de JNM lorsque ton compte dispose de l’accès. |
-| [Modèle de dépôt JNM](templates/project/) | Retrouve la structure de départ, la CI et le workflow de release. |
+<p><a href="https://joselobinho100.github.io/Joselobinho100/atelier/"><img width="48%" src="assets/jnm/profile/lab-web.svg" alt="Bureau web JNM"></a> <a href="https://joselobinho100.github.io/Joselobinho100/visualiseur/"><img width="48%" src="assets/jnm/profile/lab-json.svg" alt="Code Visualizer JSON"></a></p>
 
-[Discussions](https://github.com/joselobinho100/Joselobinho100/discussions) · [Flux des publications](https://joselobinho100.github.io/Joselobinho100/feeds/atom.xml)
+- **Bureau web** — Écrire une note conservée localement, l’exporter et lancer les outils JNM depuis le même espace.
+- **Code Visualizer** — Coller un JSON, déplier ses objets et vérifier le nombre de tableaux et de valeurs.
+
+## Services et communauté
+
+<p><a href="https://joselobinho100.github.io/Joselobinho100/communaute/#etat"><img width="48%" src="assets/jnm/profile/lab-status.svg" alt="État des pages publiques"></a> <a href="https://joselobinho100.github.io/Joselobinho100/communaute/#contributeurs"><img width="48%" src="assets/jnm/profile/lab-community.svg" alt="Mur des contributeurs"></a></p>
+
+L’état des pages est vérifié à la demande depuis le navigateur. Le mur récupère les comptes contributeurs du dépôt vitrine depuis GitHub.
+
+<details>
+<summary>Participer aux projets JNM</summary>
+
+- [Proposer une idée ou demander de l’aide](https://github.com/joselobinho100/Joselobinho100/discussions)
+- [Consulter les jalons des 20 projets](https://joselobinho100.github.io/Joselobinho100/catalogue/)
+- [Ouvrir le tableau GitHub Projects](https://github.com/orgs/JNM-Technology/projects/1)
+- [Démarrer un dépôt avec le modèle JNM](templates/project/)
+- [S’abonner au flux de publications](https://joselobinho100.github.io/Joselobinho100/feeds/atom.xml)
+
+</details>

@@ -1,5 +1,7 @@
 # Bibliothèque technique JNM
 
+[Guide pour explorer les projets](START-HERE.md)
+
 [Consulter les premiers guides et exercices](academy/README.md)
 
 | Domaine | Sujets |

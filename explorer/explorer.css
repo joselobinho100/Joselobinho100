@@ -1,0 +1,9 @@
+.project-hero { position: relative; margin-top: 2rem; min-height: 23rem; display: grid; align-items: end; padding: clamp(1.3rem, 5vw, 3.4rem); border: 1px solid #2c4975; border-radius: 1.3rem; overflow: hidden; background: linear-gradient(90deg, #060c19 15%, #081224d4 45%, #08122446), url("../assets/jnm/orbit.jpg") center / cover; }
+.project-hero h1 { font-size: clamp(2.6rem, 7vw, 5.4rem); max-width: 13ch; }
+.project-hero p { color: #dce8ff; }
+.project-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1rem; }
+.project-grid .project-card { display: flex; flex-direction: column; min-width: 0; background: linear-gradient(150deg, #172b4c, #101b32 62%); border-color: #314c76; transition: transform .18s ease, box-shadow .18s ease; }
+.project-card:hover, .project-card:focus-within { transform: translateY(-3px); box-shadow: 0 15px 32px #0006; }
+.project-card ul { margin: auto 0 0; padding-left: 1.2rem; }
+.project-card li + li { margin-top: .35rem; }
+@media (prefers-reduced-motion: reduce) { .project-grid .project-card { transition: none } .project-card:hover, .project-card:focus-within { transform: none } }

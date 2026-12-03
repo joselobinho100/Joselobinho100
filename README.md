@@ -6,6 +6,12 @@ J’explore l’intelligence artificielle, les systèmes autonomes, le génie lo
 
 [Visiter le portail](https://joselobinho100.github.io/Joselobinho100/) · [Divisions](#divisions) · [Bibliothèque](docs/README.md) · [Feuille de route](ROADMAP.md) · [Contributions GitHub](https://github.com/joselobinho100#contribution-activity)
 
+## Explorer JNM
+
+[![Index visuel des réalisations](assets/jnm/card-explorer.svg)](https://joselobinho100.github.io/Joselobinho100/explorer/)
+
+[Guide de démarrage](docs/START-HERE.md) · [Versions Windows](https://github.com/joselobinho100/Joselobinho100/releases) · [Vérifications GitHub Actions](https://github.com/joselobinho100/Joselobinho100/actions) · [Organisation JNM](https://github.com/JNM-Technology)
+
 ## Commencer par une démo
 
 | Projet | Ce que tu peux explorer |

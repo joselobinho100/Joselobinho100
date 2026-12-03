@@ -36,3 +36,5 @@ python lab/local_office.py guide
 ```
 
 Le lanceur préserve les entrées et sorties du processus dans le terminal. SQLite reçoit uniquement des messages fixes sur son démarrage et sa fin. Utiliser `--parent Coordination` pour identifier l’agent parent. L’instrumentation suit le cycle du processus, avec les états de fin, d’interruption et d’erreur.
+
+[Contrat JSON et exemples pour les événements d’agents](EVENTS.md).

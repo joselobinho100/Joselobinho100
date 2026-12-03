@@ -8,6 +8,8 @@ J’explore l’intelligence artificielle, les systèmes autonomes, le génie lo
 
 ## Explorer JNM
 
+[20 projets prioritaires de JNM](docs/PRIORITES.md) · [Benchmark étendu](research/README.md#benchmark-étendu--vingt-tâches)
+
 [![Index visuel des réalisations](assets/jnm/card-explorer.svg)](https://joselobinho100.github.io/Joselobinho100/explorer/)
 
 [Guide de démarrage](docs/START-HERE.md) · [Versions Windows](https://github.com/joselobinho100/Joselobinho100/releases) · [Vérifications GitHub Actions](https://github.com/joselobinho100/Joselobinho100/actions) · [Organisation JNM](https://github.com/JNM-Technology)

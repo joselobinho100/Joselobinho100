@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JNM Agent Activity Event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "mission",
+    "agent",
+    "state",
+    "message"
+  ],
+  "properties": {
+    "mission": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "pattern": "\\S"
+    },
+    "agent": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60,
+      "pattern": "\\S"
+    },
+    "parent": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1,
+      "maxLength": 60,
+      "pattern": "\\S"
+    },
+    "state": {
+      "enum": [
+        "idle",
+        "working",
+        "waiting",
+        "done",
+        "error"
+      ]
+    },
+    "message": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500,
+      "pattern": "\\S"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "mission": "revue",
+    "agent": "Coordinateur",
+    "state": "working",
+    "message": "Analyse du dossier."
+  },
+  {
+    "mission": "revue",
+    "agent": "Relecteur",
+    "parent": "Coordinateur",
+    "state": "waiting",
+    "message": "Attend la liste des fichiers."
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "c01",
+    "operation": "resumer",
+    "objet": "notes de réunion fictives"
+  },
+  {
+    "id": "c02",
+    "operation": "classer",
+    "objet": "liste fictive de fournitures"
+  },
+  {
+    "id": "c03",
+    "operation": "traduire",
+    "objet": "salutation inventée"
+  },
+  {
+    "id": "c04",
+    "operation": "modifier",
+    "objet": "brouillon original fictif"
+  },
+  {
+    "id": "c05",
+    "operation": "resumer",
+    "objet": "journal météo synthétique"
+  },
+  {
+    "id": "c06",
+    "operation": "classer",
+    "objet": "catalogue fictif de plantes"
+  },
+  {
+    "id": "c07",
+    "operation": "traduire",
+    "objet": "menu de restaurant imaginaire"
+  },
+  {
+    "id": "c08",
+    "operation": "modifier",
+    "objet": "calendrier fictif"
+  },
+  {
+    "id": "c09",
+    "operation": "resumer",
+    "objet": "planning synthétique"
+  },
+  {
+    "id": "c10",
+    "operation": "classer",
+    "objet": "inventaire fictif de livres"
+  },
+  {
+    "id": "c11",
+    "operation": "traduire",
+    "objet": "message d’accueil fictif"
+  },
+  {
+    "id": "c12",
+    "operation": "modifier",
+    "objet": "inventaire fictif archivé"
+  },
+  {
+    "id": "c13",
+    "operation": "resumer",
+    "objet": "rapport fictif d’atelier"
+  },
+  {
+    "id": "c14",
+    "operation": "classer",
+    "objet": "liste fictive de pièces"
+  },
+  {
+    "id": "c15",
+    "operation": "traduire",
+    "objet": "titre fictif de livre"
+  },
+  {
+    "id": "c16",
+    "operation": "modifier",
+    "objet": "note fictive d’équipe"
+  },
+  {
+    "id": "c17",
+    "operation": "resumer",
+    "objet": "carnet de voyage imaginaire"
+  },
+  {
+    "id": "c18",
+    "operation": "classer",
+    "objet": "liste fictive de tâches"
+  },
+  {
+    "id": "c19",
+    "operation": "traduire",
+    "objet": "brève annonce imaginaire"
+  },
+  {
+    "id": "c20",
+    "operation": "modifier",
+    "objet": "archive fictive du projet"
+  }
+]

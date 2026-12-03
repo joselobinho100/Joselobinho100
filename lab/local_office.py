@@ -5,14 +5,15 @@ from contextlib import closing
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from urllib.parse import parse_qs, urlencode, urlsplit
 
-from activity_store import connect, history
+from activity_store import connect, history, history_since
 
 
 class OfficeHandler(SimpleHTTPRequestHandler):
-    def __init__(self, *args, database, mission, **kwargs):
+    def __init__(self, *args, database, missions, **kwargs):
         self.database = database
-        self.mission = mission
+        self.missions = missions
         super().__init__(*args, **kwargs)
 
     def do_GET(self):
@@ -22,9 +23,22 @@ class OfficeHandler(SimpleHTTPRequestHandler):
         }:
             self.send_error(403)
             return
-        if self.path == "/bureau/live.json":
+        request = urlsplit(self.path)
+        if request.path == "/bureau/live.json":
+            query = parse_qs(request.query)
+            mission = query.get("mission", [self.missions[0]])[0]
+            if mission not in self.missions:
+                self.send_error(404)
+                return
+            after = query.get("after", [None])[0]
+            if after is not None and (not after.isascii() or not after.isdecimal() or
+                                      len(after) > 16 or int(after) > 2**53 - 1):
+                self.send_error(400)
+                return
             with closing(connect(self.database)) as connection:
-                payload = json.dumps(history(connection, self.mission)).encode()
+                records = (history(connection, mission) if after is None else
+                           history_since(connection, mission, int(after)))
+            payload = json.dumps(records).encode()
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
             self.send_header("Cache-Control", "no-store")
@@ -32,7 +46,7 @@ class OfficeHandler(SimpleHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(payload)
             return
-        path = self.path.partition("?")[0]
+        path = request.path
         if path not in {"/bureau/", "/bureau/bureau.css", "/bureau/bureau.js",
                         "/bureau/example.json", "/assets/jnm/icon.jpg", "/assets/jnm/portal.css"}:
             self.send_error(404)
@@ -45,14 +59,16 @@ class OfficeHandler(SimpleHTTPRequestHandler):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mission")
+    parser.add_argument("mission", nargs="+", help="Missions autorisées en lecture")
     parser.add_argument("--db", default="jnm-activity.sqlite")
     parser.add_argument("--port", type=int, default=8765)
     args = parser.parse_args()
     root = Path(__file__).resolve().parent.parent
-    handler = partial(OfficeHandler, directory=str(root), database=args.db, mission=args.mission)
+    handler = partial(OfficeHandler, directory=str(root), database=args.db, missions=args.mission)
     with ThreadingHTTPServer(("127.0.0.1", args.port), handler) as server:
-        print(f"http://127.0.0.1:{server.server_port}/bureau/?direct=1", flush=True)
+        for mission in dict.fromkeys(args.mission):
+            query = urlencode({"direct": 1, "mission": mission})
+            print(f"{mission}: http://127.0.0.1:{server.server_port}/bureau/?{query}", flush=True)
         try:
             server.serve_forever()
         except KeyboardInterrupt:

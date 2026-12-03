@@ -4,7 +4,7 @@ L’ordre privilégie les outils qui débloquent les autres projets, puis la pub
 
 | Priorité | Projet | Division | État | Périmètre du prochain jalon | Critère de validation |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | **Agent Office** | Systèmes autonomes | Prototype | Temps réel multi-missions et reprise après déconnexion | Deux sessions indépendantes conservent leurs événements et reprennent à la dernière séquence. |
+| 1 | **Agent Office** | Systèmes autonomes | Prototype | Suivi local multi-missions et reprise livrés, prochaine étape améliorer la vue simultanée | Deux onglets sur deux missions reprennent à la dernière séquence après une coupure. |
 | 2 | **JNM Desktop Agent** | Systèmes autonomes | Planificateur publié | Plan approuvable, aperçu des conflits et exécution dans un dossier de test | Le même plan peut être relu, approuvé et exécuté sans modifier un fichier imprévu. |
 | 3 | **JNM Model Bench** | Intelligence artificielle | Benchmark 20 cas publié | Corpus versionné, résultats comparables et empreintes des modèles | Publier décisions et scores sur 20 tâches pour deux modèles locaux. |
 | 4 | **JNM MCP Universe** | Écosystème d’agents | Un serveur publié | Serveur STDIO avec contrats de paramètres et tests de compatibilité | Un client tiers découvre et appelle deux outils aux schémas distincts. |

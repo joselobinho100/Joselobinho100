@@ -50,3 +50,10 @@ def history(connection, mission, limit=2000):
     """, (mission, limit))
     return [dict(row) for row in rows]
 
+def history_since(connection, mission, after, limit=2000):
+    """Return a mission's next events, preserving SQLite sequence order."""
+    rows = connection.execute("""
+        SELECT * FROM events WHERE mission = ? AND sequence > ?
+        ORDER BY sequence LIMIT ?
+    """, (mission, after, limit))
+    return [dict(row) for row in rows]

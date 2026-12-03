@@ -185,27 +185,49 @@ load(demonstration, "Démonstration");
 
 if (["localhost", "127.0.0.1"].includes(location.hostname) &&
     new URLSearchParams(location.search).get("direct") === "1") {
-  let previous;
+  const mission = new URLSearchParams(location.search).get("mission");
+  let cursor;
   let live = true;
+  let disconnected = false;
   element("demo").addEventListener("click", () => { live = false; });
   element("import").addEventListener("change", () => { live = false; });
 
   async function refresh() {
     try {
-      const response = await fetch("live.json", {cache: "no-store"});
+      const url = new URL("live.json", location.href);
+      if (mission) url.searchParams.set("mission", mission);
+      if (cursor !== undefined) url.searchParams.set("after", cursor);
+      const response = await fetch(url, {cache: "no-store", signal: AbortSignal.timeout(6000)});
       if (!response.ok) throw new Error("Serveur indisponible");
       const records = await response.json();
       if (!live) return;
-      const snapshot = JSON.stringify(records);
-      if (snapshot !== previous) {
-        load(records.length === 0 ? [] : validate(records), "Direct local");
+
+      let nextCursor = cursor ?? 0;
+      for (const record of records) {
+        if (!Number.isSafeInteger(record.sequence) || record.sequence <= nextCursor) {
+          throw new Error("Séquence du journal invalide");
+        }
+        nextCursor = record.sequence;
+      }
+      if (cursor === undefined || records.length > 0) {
+        const previous = cursor === undefined ? [] : events;
+        const batch = records.length ? validate(records) : [];
+        const activeDesk = selected;
+        load([...previous, ...batch].slice(-2000), mission ? "Direct · " + mission : "Direct local");
+        selected = events.some(({agent}) => agent === activeDesk) ? activeDesk : "";
         position = events.length;
         draw();
-        previous = snapshot;
       }
-      element("feedback").textContent = "";
+      cursor = nextCursor;
+      if (disconnected || records.length || !element("feedback").textContent) {
+        element("feedback").textContent = (disconnected ? "Connexion rétablie" : "Connecté") +
+          " · Séquence " + cursor;
+      }
+      disconnected = false;
     } catch {
-      if (live) element("feedback").textContent = "Le journal local est inaccessible ou invalide.";
+      disconnected = true;
+      if (live) element("feedback").textContent =
+        "Connexion au journal interrompue. Le bureau réessaie automatiquement.";
     } finally {
       if (live) setTimeout(refresh, 2000);
     }

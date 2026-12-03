@@ -211,3 +211,9 @@ Consulte les relevés par page sur 7 ou 28 jours, avec le code HTTP et la durée
 **Veille GitHub** · Recherche par nom, domaine, langage ou licence. [Lire la méthode et les pistes d’intégration](docs/VEILLE.md)
 
 **Vérification des versions** · Comparer une archive téléchargée avec l’empreinte de sa release. [Voir les versions Windows](https://github.com/joselobinho100/Joselobinho100/releases)
+
+### Bureau des agents · Reprise du direct local
+
+Deux onglets peuvent suivre deux missions du même journal SQLite. Après une coupure, chaque onglet reprend à sa dernière séquence et récupère les événements de sa mission.
+
+[Configurer deux missions locales](bureau/README.md#direct-local-et-reprise) · [Ouvrir la simulation publique](https://joselobinho100.github.io/Joselobinho100/bureau/)

@@ -18,9 +18,9 @@ flowchart LR
 
 Les clients appellent explicitement la commande. L’intégration automatique nécessite un adaptateur propre à chaque client.
 
-## Suivre une mission en direct sur le PC
+## Suivre des missions en direct sur le PC
 
-Lancer `python lab/local_office.py guide`, puis ouvrir l’adresse affichée. Le bureau relit le journal toutes les deux secondes. Quand un agent ajoute un événement avec `append`, son état apparaît au prochain rafraîchissement. Les données restent accessibles uniquement via le serveur local.
+Lancer `python lab/local_office.py guide`, puis ouvrir l’adresse affichée. Le bureau lit les nouvelles séquences toutes les deux secondes et conserve le dernier événement reçu pendant une coupure. Pour suivre deux missions, lancer `python lab/local_office.py guide autre-mission` et ouvrir les deux URL affichées. Quand un agent ajoute un événement avec `append`, son état apparaît au prochain rafraîchissement. Les données restent accessibles uniquement via le serveur local.
 
 ## Inventaire de fichiers
 

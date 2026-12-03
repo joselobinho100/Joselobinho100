@@ -30,7 +30,7 @@ Pour une première contribution, privilégier la correction documentée d’un l
 
 | Lot | État |
 | --- | --- |
-| Catalogue | Vingt projets JNM, avec niveaux de maturité et preuves disponibles |
+| Catalogue | 44 fiches réparties dans les douze divisions, dont vingt priorités, avec niveaux et preuves disponibles |
 | Organisation | Tableau GitHub et douze dépôts de division existants. Configuration à contrôler pour les règles communes et les catégories Discussions |
 | CI et releases | Vérifications du dépôt principal et distributions Windows existantes. Modèle réutilisable disponible pour les futurs dépôts |
 | Recherche | Comparateur public, protocole, rapport et citation |

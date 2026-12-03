@@ -14,9 +14,10 @@ async function start() {
   const projects = await response.json();
   const group = byId("group");
   const division = byId("division");
+  const collection = byId("collection");
   const level = byId("level");
   const query = byId("query");
-  for (const [select, key] of [[group, "group"], [division, "division"]]) {
+  for (const [select, key] of [[group, "group"], [division, "division"], [collection, "collection"]]) {
     const values = [...new Set(projects.map((project) => project[key]))].sort();
     for (const value of values) select.add(new Option(value, value));
   }
@@ -27,6 +28,7 @@ async function start() {
       const searchable = normalize([project.title, project.division, project.next, project.track].join(" "));
       return (!group.value || group.value === project.group) &&
         (!division.value || division.value === project.division) &&
+        (!collection.value || collection.value === project.collection) &&
         (!level.value || Number(level.value) === project.level) &&
         words.every((word) => searchable.includes(word));
     });
@@ -50,7 +52,7 @@ async function start() {
   }
 
   query.addEventListener("input", render);
-  for (const select of [group, division, level]) select.addEventListener("change", render);
+  for (const select of [group, division, level, collection]) select.addEventListener("change", render);
   render();
 }
 

@@ -4,7 +4,7 @@ const byId = (id) => document.getElementById(id);
 const pages = [
   ["Portail", "../"], ["Bureau des agents", "../bureau/"],
   ["Comparateur", "../benchmark/"], ["Catalogue", "../catalogue/"],
-  ["Code Visualizer", "../visualiseur/"],
+  ["Code Visualizer", "../visualiseur/"], ["Bureau web", "../atelier/"],
 ];
 
 async function probePages() {

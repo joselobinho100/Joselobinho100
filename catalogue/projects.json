@@ -9,7 +9,8 @@
     "group": "Engineering",
     "level": 2,
     "track": "Projet phare",
-    "url": "../bureau/"
+    "url": "../bureau/",
+    "collection": "Priorités"
   },
   {
     "rank": 2,
@@ -21,7 +22,8 @@
     "group": "Engineering",
     "level": 1,
     "track": "Chantier de division",
-    "url": "https://github.com/joselobinho100/Joselobinho100/blob/main/lab/AGENT-PLAN.md"
+    "url": "https://github.com/joselobinho100/Joselobinho100/blob/main/lab/AGENT-PLAN.md",
+    "collection": "Priorités"
   },
   {
     "rank": 3,
@@ -33,7 +35,8 @@
     "group": "Intelligence",
     "level": 1,
     "track": "Projet phare",
-    "url": "../benchmark/"
+    "url": "../benchmark/",
+    "collection": "Priorités"
   },
   {
     "rank": 4,
@@ -45,7 +48,8 @@
     "group": "Engineering",
     "level": 1,
     "track": "Chantier de division",
-    "url": "https://github.com/joselobinho100/Joselobinho100/blob/main/lab/MCP.md"
+    "url": "https://github.com/joselobinho100/Joselobinho100/blob/main/lab/MCP.md",
+    "collection": "Priorités"
   },
   {
     "rank": 5,
@@ -57,7 +61,8 @@
     "group": "Engineering",
     "level": 1,
     "track": "Chantier de division",
-    "url": "https://github.com/joselobinho100/Joselobinho100/releases/tag/file-manager-v0.1.0"
+    "url": "https://github.com/joselobinho100/Joselobinho100/releases/tag/file-manager-v0.1.0",
+    "collection": "Priorités"
   },
   {
     "rank": 6,
@@ -69,7 +74,8 @@
     "group": "Engineering",
     "level": 0,
     "track": "Chantier de division",
-    "url": null
+    "url": null,
+    "collection": "Priorités"
   },
   {
     "rank": 7,
@@ -81,7 +87,8 @@
     "group": "Intelligence",
     "level": 0,
     "track": "Chantier de division",
-    "url": null
+    "url": null,
+    "collection": "Priorités"
   },
   {
     "rank": 8,
@@ -93,7 +100,8 @@
     "group": "Engineering",
     "level": 1,
     "track": "Chantier de division",
-    "url": "https://github.com/joselobinho100/Joselobinho100/releases"
+    "url": "https://github.com/joselobinho100/Joselobinho100/releases",
+    "collection": "Priorités"
   },
   {
     "rank": 9,
@@ -105,7 +113,8 @@
     "group": "Engineering",
     "level": 1,
     "track": "Chantier de division",
-    "url": "https://github.com/joselobinho100/Joselobinho100/blob/main/lab/SYSTEM-REPORT.md"
+    "url": "https://github.com/joselobinho100/Joselobinho100/blob/main/lab/SYSTEM-REPORT.md",
+    "collection": "Priorités"
   },
   {
     "rank": 10,
@@ -117,7 +126,8 @@
     "group": "Knowledge",
     "level": 1,
     "track": "Chantier de division",
-    "url": "https://github.com/joselobinho100/Joselobinho100/tree/main/docs/academy"
+    "url": "https://github.com/joselobinho100/Joselobinho100/tree/main/docs/academy",
+    "collection": "Priorités"
   },
   {
     "rank": 11,
@@ -129,7 +139,8 @@
     "group": "Engineering",
     "level": 1,
     "track": "Chantier de division",
-    "url": "https://github.com/joselobinho100/Joselobinho100/blob/main/lab/CODEX.md"
+    "url": "https://github.com/joselobinho100/Joselobinho100/blob/main/lab/CODEX.md",
+    "collection": "Priorités"
   },
   {
     "rank": 12,
@@ -141,7 +152,8 @@
     "group": "Intelligence",
     "level": 0,
     "track": "Chantier de division",
-    "url": null
+    "url": null,
+    "collection": "Priorités"
   },
   {
     "rank": 13,
@@ -153,7 +165,8 @@
     "group": "Engineering",
     "level": 0,
     "track": "Chantier de division",
-    "url": null
+    "url": null,
+    "collection": "Priorités"
   },
   {
     "rank": 14,
@@ -165,7 +178,8 @@
     "group": "Engineering",
     "level": 0,
     "track": "Chantier de division",
-    "url": null
+    "url": null,
+    "collection": "Priorités"
   },
   {
     "rank": 15,
@@ -177,7 +191,8 @@
     "group": "Security & Research",
     "level": 1,
     "track": "Chantier de division",
-    "url": "https://github.com/joselobinho100/Joselobinho100/blob/main/docs/academy/securite-web.md"
+    "url": "https://github.com/joselobinho100/Joselobinho100/blob/main/docs/academy/securite-web.md",
+    "collection": "Priorités"
   },
   {
     "rank": 16,
@@ -189,7 +204,8 @@
     "group": "Intelligence",
     "level": 1,
     "track": "Chantier de division",
-    "url": "../assets/jnm/activity.svg"
+    "url": "../assets/jnm/activity.svg",
+    "collection": "Priorités"
   },
   {
     "rank": 17,
@@ -201,7 +217,8 @@
     "group": "Intelligence",
     "level": 1,
     "track": "Chantier de division",
-    "url": "../#identite"
+    "url": "../#identite",
+    "collection": "Priorités"
   },
   {
     "rank": 18,
@@ -213,7 +230,8 @@
     "group": "Engineering",
     "level": 0,
     "track": "Chantier de division",
-    "url": null
+    "url": null,
+    "collection": "Priorités"
   },
   {
     "rank": 19,
@@ -225,7 +243,8 @@
     "group": "Engineering",
     "level": 0,
     "track": "Chantier de division",
-    "url": null
+    "url": null,
+    "collection": "Priorités"
   },
   {
     "rank": 20,
@@ -237,6 +256,319 @@
     "group": "Knowledge",
     "level": 0,
     "track": "Chantier de division",
+    "url": null,
+    "collection": "Priorités"
+  },
+  {
+    "rank": null,
+    "title": "JNM RAG Evaluator",
+    "division": "Intelligence artificielle",
+    "state": "À construire",
+    "next": "Mesurer la qualité des passages récupérés sur un corpus public.",
+    "acceptance": "Chaque question possède une réponse de référence et des passages attendus.",
+    "group": "Intelligence",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM Vision Baseline",
+    "division": "Intelligence artificielle",
+    "state": "À construire",
+    "next": "Comparer deux modèles de classification sur un jeu public.",
+    "acceptance": "Le rapport consigne jeu, version des modèles, exactitude et temps d’inférence.",
+    "group": "Intelligence",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM Mission Replay",
+    "division": "Systèmes autonomes",
+    "state": "À construire",
+    "next": "Rejouer les événements d’une mission avec pause et sauts.",
+    "acceptance": "Deux relectures du même journal aboutissent au même état final.",
+    "group": "Engineering",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM Agent Simulator",
+    "division": "Systèmes autonomes",
+    "state": "À construire",
+    "next": "Générer des missions fictives pour tester le bureau.",
+    "acceptance": "Une graine reproduit les mêmes événements et timestamps relatifs.",
+    "group": "Engineering",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM MCP Contract Inspector",
+    "division": "Écosystème d’agents",
+    "state": "À construire",
+    "next": "Vérifier hors ligne un schéma d’outil et ses exemples.",
+    "acceptance": "Le rapport détaille les erreurs de forme et les champs manquants.",
+    "group": "Engineering",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM Connector Registry",
+    "division": "Écosystème d’agents",
+    "state": "À construire",
+    "next": "Indexer les connecteurs documentés et leurs permissions.",
+    "acceptance": "Une fiche permet de retrouver version, protocole, source et permissions.",
+    "group": "Engineering",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM Bureau web",
+    "division": "Génie logiciel",
+    "state": "Disponible",
+    "next": "Explorer des outils et conserver un brouillon local.",
+    "acceptance": "Le brouillon est restauré après rechargement et exportable en TXT.",
+    "group": "Engineering",
+    "level": 2,
+    "track": "Démonstration",
+    "collection": "Démos et services",
+    "url": "../atelier/"
+  },
+  {
+    "rank": null,
+    "title": "JNM Code Visualizer",
+    "division": "Génie logiciel",
+    "state": "Disponible",
+    "next": "Inspecter la structure et les types d’un fichier JSON.",
+    "acceptance": "Un exemple valide produit un arbre et une saisie invalide affiche un message.",
+    "group": "Engineering",
+    "level": 2,
+    "track": "Démonstration",
+    "collection": "Démos et services",
+    "url": "../visualiseur/"
+  },
+  {
+    "rank": null,
+    "title": "JNM Local Scheduler",
+    "division": "Automatisation",
+    "state": "À construire",
+    "next": "Planifier des tâches de démonstration et afficher les prochaines échéances.",
+    "acceptance": "Une échéance manquée est distinguée d’une échéance exécutée.",
+    "group": "Engineering",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM Log Normalizer",
+    "division": "Automatisation",
+    "state": "À construire",
+    "next": "Convertir des journaux synthétiques en un format commun.",
+    "acceptance": "Les lignes rejetées sont isolées avec leur numéro et leur motif.",
+    "group": "Engineering",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM État des pages",
+    "division": "Infrastructure",
+    "state": "Disponible",
+    "next": "Vérifier les pages publiques depuis le navigateur.",
+    "acceptance": "Les erreurs HTTP et les erreurs réseau ont des états distincts.",
+    "group": "Engineering",
+    "level": 2,
+    "track": "Démonstration",
+    "collection": "Démos et services",
+    "url": "../communaute/#etat"
+  },
+  {
+    "rank": null,
+    "title": "JNM Backup Verifier",
+    "division": "Infrastructure",
+    "state": "À construire",
+    "next": "Contrôler l’intégrité d’une archive de test depuis un manifeste.",
+    "acceptance": "Une archive altérée provoque un résultat négatif et nomme l’entrée concernée.",
+    "group": "Engineering",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM Secure Configuration Review",
+    "division": "Cyber Lab",
+    "state": "À construire",
+    "next": "Vérifier des configurations fictives contre des règles défensives.",
+    "acceptance": "Le rapport rattache chaque constat à une règle et une correction documentée.",
+    "group": "Security & Research",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM Dependency Review Guide",
+    "division": "Cyber Lab",
+    "state": "À construire",
+    "next": "Apprendre à examiner l’origine et les mises à jour d’une dépendance.",
+    "acceptance": "L’exercice indique comment vérifier trois dépendances fictives et documenter le résultat.",
+    "group": "Security & Research",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM Permission Viewer",
+    "division": "Systèmes et sécurité",
+    "state": "À construire",
+    "next": "Lire un manifeste d’autorisations de démonstration.",
+    "acceptance": "Le lecteur affiche le périmètre et signale les droits hérités.",
+    "group": "Security & Research",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM Secrets Hygiene Guide",
+    "division": "Systèmes et sécurité",
+    "state": "À construire",
+    "next": "Documenter détection défensive et rotation des secrets exposés.",
+    "acceptance": "La procédure est validée avec des valeurs factices et une rotation simulée.",
+    "group": "Security & Research",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM Browser Compute Lab",
+    "division": "Laboratoire expérimental",
+    "state": "À construire",
+    "next": "Comparer des opérations numériques locales en JavaScript et WASM.",
+    "acceptance": "Calculs et écarts de temps sont documentés sur des entrées identiques.",
+    "group": "Security & Research",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM Offline Test Bench",
+    "division": "Laboratoire expérimental",
+    "state": "À construire",
+    "next": "Tester des démos statiques sur réseau lent ou déconnecté.",
+    "acceptance": "Un rapport distingue les fonctions disponibles hors ligne et leurs dépendances.",
+    "group": "Security & Research",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM Motion Kit",
+    "division": "Studio de création IA",
+    "state": "À construire",
+    "next": "Créer des transitions documentées pour les cartes et démos.",
+    "acceptance": "Chaque animation offre une variante adaptée à la réduction des mouvements.",
+    "group": "Intelligence",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM 3D Asset Viewer",
+    "division": "Studio de création IA",
+    "state": "À construire",
+    "next": "Afficher un objet 3D d’exemple et ses métadonnées.",
+    "acceptance": "Une scène de test s’affiche et la navigation est utilisable au clavier.",
+    "group": "Intelligence",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM CSV Explorer",
+    "division": "Intelligence numérique",
+    "state": "À construire",
+    "next": "Repérer les colonnes, types et valeurs manquantes d’un CSV fictif.",
+    "acceptance": "Le résumé correspond aux statistiques d’une fixture connue.",
+    "group": "Intelligence",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM Benchmark Dashboard",
+    "division": "Intelligence numérique",
+    "state": "À construire",
+    "next": "Comparer des séries d’essais et exporter leurs scores.",
+    "acceptance": "Un export CSV conserve les paramètres, scores et identifiants des essais.",
+    "group": "Intelligence",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
+    "url": null
+  },
+  {
+    "rank": null,
+    "title": "JNM Mur des contributeurs",
+    "division": "Centre de connaissances",
+    "state": "Disponible",
+    "next": "Présenter les contributeurs du dépôt vitrine.",
+    "acceptance": "Les comptes humains de la réponse publique GitHub sont affichés.",
+    "group": "Knowledge",
+    "level": 2,
+    "track": "Démonstration",
+    "collection": "Démos et services",
+    "url": "../communaute/#contributeurs"
+  },
+  {
+    "rank": null,
+    "title": "JNM Release Handbook",
+    "division": "Centre de connaissances",
+    "state": "À construire",
+    "next": "Décrire le passage d’un tag à une distribution vérifiable.",
+    "acceptance": "Un lecteur reproduit l’archive et contrôle son empreinte dans un dépôt de test.",
+    "group": "Knowledge",
+    "level": 0,
+    "track": "Chantier de division",
+    "collection": "Chantiers complémentaires",
     "url": null
   }
 ]

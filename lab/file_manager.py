@@ -1,4 +1,5 @@
 """Interface graphique de l'inventaire de fichiers JNM."""
+import sys
 import tkinter as tk
 from pathlib import Path
 from tkinter import filedialog, ttk
@@ -6,8 +7,10 @@ from tkinter import filedialog, ttk
 from file_inventory import inventory
 
 
-def main():
+def main(self_test=False):
     root = tk.Tk()
+    if self_test:
+        root.withdraw()
     root.title("JNM File Manager")
     root.geometry("720x470")
     controls = ttk.Frame(root, padding=12)
@@ -46,9 +49,12 @@ def main():
     table.pack(fill="both", expand=True, padx=12)
     ttk.Label(root, textvariable=status, padding=12).pack(anchor="w")
     refresh()
+    if self_test:
+        root.update_idletasks()
+        root.destroy()
+        return
     root.mainloop()
 
 
 if __name__ == "__main__":
-    main()
-
+    main(self_test=sys.argv[1:] == ["--self-test"])

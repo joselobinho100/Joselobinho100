@@ -1,4 +1,17 @@
-# Aperçu Windows JNM 0.1.0
+# Outils Windows JNM
+
+## JNM File Manager autonome
+
+Télécharger `JNM-File-Manager.exe` et `SHA256.txt` depuis [la version 0.1.0](https://github.com/joselobinho100/Joselobinho100/releases/tag/file-manager-v0.1.0). Cet aperçu Windows x64 inclut Python et Tk. L’exécutable est non signé.
+
+```powershell
+Get-FileHash -Algorithm SHA256 .\JNM-File-Manager.exe
+Get-Content .\SHA256.txt
+```
+
+Une fois les empreintes comparées, ouvrir l’explorateur par double-clic.
+
+## Archive des outils Python 0.1.0
 
 Télécharger `JNM-Tools-Windows.zip` et `SHA256.txt` depuis [GitHub Releases](https://github.com/joselobinho100/Joselobinho100/releases/tag/windows-preview-v0.1.0). L’archive contient les scripts, les tests et la documentation. Python 3.10+ avec Tk est nécessaire pour l’explorateur graphique.
 

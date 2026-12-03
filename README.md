@@ -55,7 +55,7 @@ Graphique du dépôt vitrine et calendrier isométrique des 12 dernières semain
 
 ## Outils, expériences et guides
 
-[Version Windows et empreinte SHA-256](https://github.com/joselobinho100/Joselobinho100/releases/tag/windows-preview-v0.1.0) · [Instructions Windows](docs/WINDOWS.md)
+[JNM File Manager autonome pour Windows](https://github.com/joselobinho100/Joselobinho100/releases/tag/file-manager-v0.1.0) · [Archive Windows des outils Python](https://github.com/joselobinho100/Joselobinho100/releases/tag/windows-preview-v0.1.0) · [Instructions Windows](docs/WINDOWS.md)
 
 | Réalisation | À essayer |
 | --- | --- |

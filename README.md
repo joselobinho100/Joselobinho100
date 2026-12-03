@@ -12,19 +12,22 @@ J’explore l’intelligence artificielle, les systèmes autonomes, le génie lo
 
 [Guide de démarrage](docs/START-HERE.md) · [Versions Windows](https://github.com/joselobinho100/Joselobinho100/releases) · [Vérifications GitHub Actions](https://github.com/joselobinho100/Joselobinho100/actions) · [Organisation JNM](https://github.com/JNM-Technology)
 
-## Commencer par une démo
+## Projets à essayer
 
-| Projet | Ce que tu peux explorer |
-| --- | --- |
-| **[Portail JNM Technology](https://joselobinho100.github.io/Joselobinho100/)** | Les 12 divisions, le catalogue et les visuels de marque |
-| **[Bureau des agents](https://joselobinho100.github.io/Joselobinho100/bureau/)** | Trois postes de démonstration, un journal filtrable et la lecture d’un export JSON |
-| **[Bibliothèque technique](docs/README.md)** | Les domaines de formation et les critères de maturité des projets |
+<p align="center">
+  <a href="https://joselobinho100.github.io/Joselobinho100/bureau/"><img src="assets/jnm/profile/bureau.svg" alt="Bureau des agents" width="48%"></a>
+  <a href="https://github.com/joselobinho100/Joselobinho100/releases/tag/file-manager-v0.1.0"><img src="assets/jnm/profile/windows.svg" alt="JNM File Manager" width="48%"></a>
+</p>
 
-[![Portail JNM Technology](assets/jnm/card-portal.svg)](https://joselobinho100.github.io/Joselobinho100/)
+<p align="center">
+  <a href="https://github.com/joselobinho100/Joselobinho100/blob/main/lab/MCP.md"><img src="assets/jnm/profile/mcp.svg" alt="Universal MCP Bridge" width="48%"></a>
+  <a href="https://github.com/joselobinho100/Joselobinho100/tree/main/research"><img src="assets/jnm/profile/benchmark.svg" alt="Benchmark Qwen" width="48%"></a>
+</p>
 
-[![Bureau des agents](assets/jnm/card-office.svg)](https://joselobinho100.github.io/Joselobinho100/bureau/)
-
-[![Bibliothèque technique](assets/jnm/card-docs.svg)](docs/README.md)
+<p align="center">
+  <a href="https://github.com/joselobinho100/Joselobinho100/tree/main/docs/academy"><img src="assets/jnm/profile/academy.svg" alt="Académies JNM" width="48%"></a>
+  <a href="https://github.com/joselobinho100/Joselobinho100/blob/main/docs/START-HERE.md"><img src="assets/jnm/profile/guide.svg" alt="Guide de démarrage" width="48%"></a>
+</p>
 
 ## Technologies utilisées
 
@@ -48,7 +51,7 @@ Le compteur mesure des chargements du badge.
 
 ![Étoiles, forks et graphique des commits du dépôt JNM](assets/jnm/activity.svg)
 
-Graphique du dépôt vitrine et calendrier isométrique des 12 dernières semaines, actualisés par GitHub Actions. Le calendrier GitHub ci-dessous présente les contributions publiques du compte.
+Graphique du dépôt vitrine et calendrier isométrique sur 12 semaines jusqu’à la dernière activité enregistrée, actualisés par GitHub Actions. Le calendrier GitHub ci-dessous présente les contributions publiques du compte.
 
 [Calendrier des contributions](https://github.com/joselobinho100#contribution-activity) · [Historique des commits](https://github.com/joselobinho100/Joselobinho100/commits/main/) · [Voir les dépôts publics](https://github.com/joselobinho100?tab=repositories&type=public)
 
@@ -60,18 +63,35 @@ Graphique du dépôt vitrine et calendrier isométrique des 12 dernières semain
 
 [Organisation JNM Technology](https://github.com/JNM-Technology) · [Dépôts des divisions](https://github.com/orgs/JNM-Technology/repositories) · [Feuille de route GitHub Projects](https://github.com/orgs/JNM-Technology/projects/1)
 
-- **[Intelligence artificielle](https://github.com/JNM-Technology/artificial-intelligence)** Modèles, RAG, inférence et multimodalité.
-- **[Systèmes autonomes](https://github.com/JNM-Technology/autonomous-systems)** Agents, orchestration, mémoire et utilisation d’outils.
-- **[Écosystème d’agents](https://github.com/JNM-Technology/agent-ecosystem)** Skills, plugins, serveurs MCP et connecteurs.
-- **[Génie logiciel](https://github.com/JNM-Technology/software-engineering)** Applications web et desktop, bibliothèques et outils.
-- **[Cyber Lab](https://github.com/JNM-Technology/cyber-lab)** Audits défensifs, revue de code et gestion des vulnérabilités.
-- **[Automatisation](https://github.com/JNM-Technology/automation)** Scripts, workflows et intégrations.
-- **[Infrastructure](https://github.com/JNM-Technology/infrastructure)** API, bases de données, cloud et DevOps.
-- **[Laboratoire expérimental](https://github.com/JNM-Technology/experimental-lab)** Prototypes et études de faisabilité, dont robotique et XR.
-- **[Studio de création IA](https://github.com/JNM-Technology/ai-creation-studio)** Image, vidéo, audio et 3D.
-- **[Intelligence numérique](https://github.com/JNM-Technology/digital-intelligence)** Science des données, visualisation et simulations, dont fintech.
-- **[Centre de connaissances](https://github.com/JNM-Technology/knowledge-center)** Guides, formations et documentation technique.
-- **[Systèmes et sécurité](https://github.com/JNM-Technology/systems-security)** Isolation, permissions et sécurité des applications.
+<p align="center">
+  <a href="https://github.com/JNM-Technology/artificial-intelligence"><img src="assets/jnm/profile/division-1.svg" alt="Intelligence artificielle" width="48%"></a>
+  <a href="https://github.com/JNM-Technology/autonomous-systems"><img src="assets/jnm/profile/division-2.svg" alt="Systèmes autonomes" width="48%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JNM-Technology/agent-ecosystem"><img src="assets/jnm/profile/division-3.svg" alt="Écosystème d’agents" width="48%"></a>
+  <a href="https://github.com/JNM-Technology/software-engineering"><img src="assets/jnm/profile/division-4.svg" alt="Génie logiciel" width="48%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JNM-Technology/cyber-lab"><img src="assets/jnm/profile/division-5.svg" alt="Cyber Lab" width="48%"></a>
+  <a href="https://github.com/JNM-Technology/automation"><img src="assets/jnm/profile/division-6.svg" alt="Automatisation" width="48%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JNM-Technology/infrastructure"><img src="assets/jnm/profile/division-7.svg" alt="Infrastructure" width="48%"></a>
+  <a href="https://github.com/JNM-Technology/experimental-lab"><img src="assets/jnm/profile/division-8.svg" alt="Laboratoire expérimental" width="48%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JNM-Technology/ai-creation-studio"><img src="assets/jnm/profile/division-9.svg" alt="Studio de création IA" width="48%"></a>
+  <a href="https://github.com/JNM-Technology/digital-intelligence"><img src="assets/jnm/profile/division-10.svg" alt="Intelligence numérique" width="48%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JNM-Technology/knowledge-center"><img src="assets/jnm/profile/division-11.svg" alt="Centre de connaissances" width="48%"></a>
+  <a href="https://github.com/JNM-Technology/systems-security"><img src="assets/jnm/profile/division-12.svg" alt="Systèmes et sécurité" width="48%"></a>
+</p>
 
 ## Outils, expériences et guides
 

@@ -46,7 +46,7 @@ def isometric(days, today):
 
 
 def render(stats, days, today=None):
-    today = today or date.today()
+    today = today or (date.fromisoformat(max(days)) if days else date.today())
     points = sorted(days.items())[-6:]
     peak = max((value for _, value in points), default=1)
     labels = [("Étoiles", stats["stargazers_count"]), ("Forks", stats["forks_count"]),
@@ -69,7 +69,7 @@ def render(stats, days, today=None):
         panel.append(f'<text x="26" y="{y}" font-size="12">{day}</text>')
         panel.append(f'<rect x="144" y="{y-11}" width="{width:.1f}" height="12" rx="4" fill="#5594ff"/>')
         panel.append(f'<text x="{152+width:.1f}" y="{y}" font-size="12">{count}</text>')
-    panel.append('<text x="26" y="306" font-size="17">Calendrier isométrique · 12 semaines</text>')
+    panel.append('<text x="26" y="306" font-size="17">Calendrier isométrique · 12 semaines jusqu’au dernier commit</text>')
     panel.extend(isometric(days, today))
     panel.append('<text x="335" y="379" font-size="13">Une case par jour</text>')
     panel.append('<text x="335" y="401" font-size="13">La hauteur représente les commits</text>')

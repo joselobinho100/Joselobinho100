@@ -1,0 +1,28 @@
+.collection-nav { display: flex; flex-wrap: wrap; gap: .55rem; margin-block: 1.25rem }
+.collection-nav a { padding: .45rem .75rem; border: 1px solid #34598d; border-radius: .5rem; text-decoration: none }
+summary { cursor: pointer; color: #a9ceff }
+.collection { scroll-margin-top: 1.5rem }
+.award { --medal: #c8d9ef; position: relative; border-top: 3px solid var(--medal) !important }
+.award.or, .certificate.or { --medal: #ffd58a }
+.award.argent, .certificate.argent { --medal: #b6d2fb }
+.award.bronze { --medal: #f0ad8e }
+.medal { color: var(--medal); display: inline-grid; place-items: center; width: 3rem; height: 3rem; margin-block-end: .6rem; border: 1px solid currentColor; border-radius: 50%; font-size: 1.45rem }
+#agents .medal { border-radius: 25% }
+#documentation .medal, #qualite .medal { border-radius: .5rem }
+#organisation .medal { border-style: double; border-width: 4px }
+#produits .medal { transform: rotate(12deg) }
+#recherche .medal { box-shadow: 0 0 1.4rem #a586ff55 }
+.level { font-weight: 700; color: var(--medal, #a9ceff); margin-bottom: .35rem; font-size: .85rem }
+.award-links { display: flex; flex-wrap: wrap; gap: .45rem 1rem; font-size: .9rem }
+.certificate { padding: clamp(1.3rem, 6vw, 4rem); background: #101b32; border: 2px solid var(--medal, #70a9ff); border-radius: 1rem; overflow-wrap: anywhere }
+.certificate h1 { font-size: clamp(2.1rem, 6vw, 4rem) }
+.certificate dt { font-weight: bold; margin-top: 1rem }
+.certificate dd { margin-left: 0 }
+.cert-actions { margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 1rem }
+@media print {
+  :root, body, .certificate { color: #101827; background: white; color-scheme: light }
+  header, .cert-actions, .print-hint { display: none }
+  .certificate { border: 2px solid #34598d; break-inside: avoid }
+  .certificate p, .certificate a, .certificate .level { color: #192f54 }
+  .wrap { width: 100% }
+}

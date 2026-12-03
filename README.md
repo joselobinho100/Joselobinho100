@@ -28,9 +28,11 @@ Le bureau utilise les API du navigateur pour lire les fichiers localement et rec
 
 ## Trophées JNM
 
-[![Version Windows](assets/jnm/trophy-windows.svg)](https://github.com/joselobinho100/Joselobinho100/releases/tag/file-manager-v0.1.0) [![Benchmark local](assets/jnm/trophy-research.svg)](https://github.com/joselobinho100/Joselobinho100/tree/main/research) [![Bureau des agents](assets/jnm/trophy-office.svg)](https://joselobinho100.github.io/Joselobinho100/bureau/)
+[![Windows autonome](assets/jnm/trophy-windows.svg)](https://github.com/joselobinho100/Joselobinho100/releases/tag/file-manager-v0.1.0) [![Codex connecté](assets/jnm/trophy-codex.svg)](https://github.com/joselobinho100/Joselobinho100/commit/4139427c7b92189e3fce9a5f423b215be3d2a4f1) [![Serveur MCP testé](assets/jnm/trophy-mcp.svg)](https://github.com/joselobinho100/Joselobinho100/blob/main/lab/test_mcp_bridge.py)
 
-Chaque carte renvoie vers la réalisation publiée.
+[![Benchmark Qwen](assets/jnm/trophy-research.svg)](https://github.com/joselobinho100/Joselobinho100/blob/main/research/ollama-results.json) [![Douze divisions ouvertes](assets/jnm/trophy-divisions.svg)](https://github.com/orgs/JNM-Technology/repositories) [![Bureau des agents](assets/jnm/trophy-office.svg)](https://joselobinho100.github.io/Joselobinho100/bureau/)
+
+[Ouvrir les six collections et les attestations](https://joselobinho100.github.io/Joselobinho100/trophees/)
 
 ## Activité GitHub
 

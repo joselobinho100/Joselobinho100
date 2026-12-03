@@ -27,3 +27,12 @@ Lancer `python lab/local_office.py guide`, puis ouvrir l’adresse affichée. Le
 `python lab/file_inventory.py . --query guide` liste les fichiers du dossier et propose une catégorie selon l’extension. Le prototype fonctionne en lecture seule.
 
 [Suivre les transitions d’une session Codex](CODEX.md).
+
+## Suivre d’autres agents en ligne de commande
+
+```powershell
+python lab/agent_runner.py --mission guide --agent "Qwen local" -- ollama run qwen3.5:4b "Reponds en un mot : bonjour"
+python lab/local_office.py guide
+```
+
+Le lanceur préserve les entrées et sorties du processus dans le terminal. SQLite reçoit uniquement des messages fixes sur son démarrage et sa fin. Utiliser `--parent Coordination` pour identifier l’agent parent. L’instrumentation suit le cycle du processus, avec les états de fin, d’interruption et d’erreur.

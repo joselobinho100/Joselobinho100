@@ -78,3 +78,5 @@ Graphique du dépôt vitrine et calendrier isométrique des 12 dernières semain
 [Contacter JNM via les issues publiques](https://github.com/joselobinho100/Joselobinho100/issues/new/choose)
 
 [Contribuer](CONTRIBUTING.md) · [Signaler une vulnérabilité](SECURITY.md) · [Historique](CHANGELOG.md)
+
+[Licence du code et de la documentation technique](LICENSE) · [Benchmark Qwen local](research/README.md#benchmark-sur-deux-modèles-locaux)

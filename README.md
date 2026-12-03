@@ -55,6 +55,8 @@ Graphique du dépôt vitrine et calendrier isométrique des 12 dernières semain
 
 ## Outils, expériences et guides
 
+[Version Windows et empreinte SHA-256](https://github.com/joselobinho100/Joselobinho100/releases/tag/windows-preview-v0.1.0) · [Instructions Windows](docs/WINDOWS.md)
+
 | Réalisation | À essayer |
 | --- | --- |
 | [JNM Agent](lab/AGENT-PLAN.md) | Générer un plan de classement local |

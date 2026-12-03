@@ -1,0 +1,41 @@
+name: Distribution Windows
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/windows-preview.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: jnm-windows-preview-v0-1-0
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: windows-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python -m unittest discover -s lab
+      - name: Préparer et vérifier l’archive
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Path package/assets/jnm -Force | Out-Null
+          Copy-Item lab,bureau,research,docs -Destination package -Recurse
+          Copy-Item assets/jnm/icon.jpg,assets/jnm/portal.css -Destination package/assets/jnm
+          Compress-Archive -Path package/* -DestinationPath JNM-Tools-Windows.zip
+          $digest = (Get-FileHash JNM-Tools-Windows.zip -Algorithm SHA256).Hash.ToLowerInvariant()
+          "$digest  JNM-Tools-Windows.zip" | Set-Content SHA256.txt -Encoding ascii
+          Expand-Archive JNM-Tools-Windows.zip -DestinationPath verified
+          python -m unittest discover -s verified/lab
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+      - name: Publier la version
+        shell: pwsh
+        run: |
+          $tag = 'windows-preview-v0.1.0'
+          gh release view $tag *> $null
+          if ($LASTEXITCODE -eq 0) { exit 0 }
+          gh release create $tag JNM-Tools-Windows.zip SHA256.txt --target $env:GITHUB_SHA --prerelease --title "JNM Tools pour Windows 0.1.0" --notes "Aperçu expérimental des outils Python JNM. Prérequis et lancement dans docs/WINDOWS.md. L’empreinte SHA-256 est fournie à côté de l’archive."
+          exit $LASTEXITCODE

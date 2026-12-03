@@ -26,6 +26,12 @@ J’explore l’intelligence artificielle, les systèmes autonomes, le génie lo
 
 Le bureau utilise les API du navigateur pour lire les fichiers localement et reconstruire l’état des agents à chaque étape.
 
+## Trophées JNM
+
+[![Version Windows](assets/jnm/trophy-windows.svg)](https://github.com/joselobinho100/Joselobinho100/releases/tag/file-manager-v0.1.0) [![Benchmark local](assets/jnm/trophy-research.svg)](https://github.com/joselobinho100/Joselobinho100/tree/main/research) [![Bureau des agents](assets/jnm/trophy-office.svg)](https://joselobinho100.github.io/Joselobinho100/bureau/)
+
+Chaque carte renvoie vers la réalisation publiée.
+
 ## Activité GitHub
 
 ![Pages vues selon le compteur Komarev](https://komarev.com/ghpvc/?username=joselobinho100&color=2563eb&label=VUES+DU+PROFIL)
@@ -78,6 +84,10 @@ Graphique du dépôt vitrine et calendrier isométrique des 12 dernières semain
 [Connecter une session Codex locale](lab/CODEX.md)
 
 [Installer le suivi local et exporter un journal](lab/README.md) · [Lire les guides et exercices](docs/academy/README.md)
+
+## Communauté et contact
+
+[Organisation JNM](https://github.com/JNM-Technology) · [Discussions GitHub](https://github.com/joselobinho100/Joselobinho100/discussions) · [Portail JNM](https://joselobinho100.github.io/Joselobinho100/)
 
 ## Participer
 

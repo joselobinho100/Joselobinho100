@@ -13,4 +13,4 @@
 | I · Communauté | Discussions, issues et mur des contributeurs | Structurer les Discussions et créer des tâches guidées pour une première contribution |
 | J · Démonstrations | Bureau, visualiseur, comparateur et [calcul WebAssembly](https://joselobinho100.github.io/Joselobinho100/calcul/) | Enregistrer des démonstrations et porter d’autres outils web selon leurs besoins |
 | K · Recherche | Rapport Qwen, données, citation et matrice initiale | Étendre les évaluations et affiner la compatibilité par version |
-| L · Services | Sondes ponctuelles et flux Atom | Historique de disponibilité et choix du compte de financement |
+| L · Services | Sondes ponctuelles, historique des réponses HTTP et flux Atom | Choisir le compte de financement et étendre les sondes aux futurs services |

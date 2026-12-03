@@ -1,0 +1,27 @@
+name: Historique des pages JNM
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/check_pages.py', '.github/workflows/pages-monitor.yml']
+permissions:
+  contents: write
+concurrency:
+  group: jnm-pages-monitor
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - run: python3 scripts/check_pages.py
+      - name: Publier le relevé
+        run: |
+          git add disponibilite/history.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore: record public pages status'
+          git pull --rebase origin main
+          git push origin HEAD:main

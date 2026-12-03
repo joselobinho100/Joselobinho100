@@ -1,0 +1,7 @@
+.services { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap:1rem; margin-top:1rem }
+.services article { border:1px solid #435b80; border-radius:.7rem; background:linear-gradient(145deg,#172e4d,#101a2d); padding:1rem }
+.services h3 { margin:.1rem 0 }
+.services strong { font-size:1.55rem; color:#9de5ff }
+.services details { margin-top:.8rem }
+.services summary { cursor:pointer }
+.services ul { padding-inline-start:1.15rem }

@@ -194,3 +194,9 @@ Le catalogue rassemble **44 fiches dans les 12 divisions**. Il inclut les 20 pri
 [Essayer le calcul WebAssembly](https://joselobinho100.github.io/Joselobinho100/calcul/) · [Voir l’état des chantiers](docs/ETAT-DES-CHANTIERS.md)
 
 La démo exécute la même opération en JavaScript et en WebAssembly puis compare les résultats sur 100 000 entiers.
+
+### Historique des services publics
+
+[![Historique des pages JNM — voir les relevés HTTP](assets/jnm/profile/availability.svg)](https://joselobinho100.github.io/Joselobinho100/disponibilite/)
+
+Consulte les relevés par page sur 7 ou 28 jours, avec le code HTTP et la durée de chaque sonde. [Vérifier les pages maintenant](https://joselobinho100.github.io/Joselobinho100/communaute/#etat) · [Voir l’état des chantiers](docs/ETAT-DES-CHANTIERS.md)

@@ -28,6 +28,10 @@ Le bureau utilise les API du navigateur pour lire les fichiers localement et rec
 
 ## Activité GitHub
 
+![Pages vues selon le compteur Komarev](https://komarev.com/ghpvc/?username=joselobinho100&color=2563eb&label=VUES+DU+PROFIL)
+
+Le compteur mesure des chargements. [Voir les trophées GitHub du compte](https://github.com/joselobinho100?tab=achievements).
+
 ![Étoiles, forks et graphique des commits du dépôt JNM](assets/jnm/activity.svg)
 
 Graphique du dépôt vitrine et calendrier isométrique des 12 dernières semaines, actualisés par GitHub Actions. Le calendrier GitHub ci-dessous présente les contributions publiques du compte.
@@ -40,18 +44,20 @@ Graphique du dépôt vitrine et calendrier isométrique des 12 dernières semain
 
 ## Divisions
 
-- **Intelligence artificielle** Modèles, RAG, inférence et multimodalité.
-- **Systèmes autonomes** Agents, orchestration, mémoire et utilisation d’outils.
-- **Écosystème d’agents** Skills, plugins, serveurs MCP et connecteurs.
-- **Génie logiciel** Applications web et desktop, bibliothèques et outils.
-- **Cyber Lab** Audits défensifs, revue de code et gestion des vulnérabilités.
-- **Automatisation** Scripts, workflows et intégrations.
-- **Infrastructure** API, bases de données, cloud et DevOps.
-- **Laboratoire expérimental** Prototypes et études de faisabilité, dont robotique et XR.
-- **Studio de création IA** Image, vidéo, audio et 3D.
-- **Intelligence numérique** Science des données, visualisation et simulations, dont fintech.
-- **Centre de connaissances** Guides, formations et documentation technique.
-- **Systèmes et sécurité** Isolation, permissions et sécurité des applications.
+[Organisation JNM Technology](https://github.com/JNM-Technology) · [Dépôts des divisions](https://github.com/orgs/JNM-Technology/repositories) · [Feuille de route GitHub Projects](https://github.com/orgs/JNM-Technology/projects/1)
+
+- **[Intelligence artificielle](https://github.com/JNM-Technology/artificial-intelligence)** Modèles, RAG, inférence et multimodalité.
+- **[Systèmes autonomes](https://github.com/JNM-Technology/autonomous-systems)** Agents, orchestration, mémoire et utilisation d’outils.
+- **[Écosystème d’agents](https://github.com/JNM-Technology/agent-ecosystem)** Skills, plugins, serveurs MCP et connecteurs.
+- **[Génie logiciel](https://github.com/JNM-Technology/software-engineering)** Applications web et desktop, bibliothèques et outils.
+- **[Cyber Lab](https://github.com/JNM-Technology/cyber-lab)** Audits défensifs, revue de code et gestion des vulnérabilités.
+- **[Automatisation](https://github.com/JNM-Technology/automation)** Scripts, workflows et intégrations.
+- **[Infrastructure](https://github.com/JNM-Technology/infrastructure)** API, bases de données, cloud et DevOps.
+- **[Laboratoire expérimental](https://github.com/JNM-Technology/experimental-lab)** Prototypes et études de faisabilité, dont robotique et XR.
+- **[Studio de création IA](https://github.com/JNM-Technology/ai-creation-studio)** Image, vidéo, audio et 3D.
+- **[Intelligence numérique](https://github.com/JNM-Technology/digital-intelligence)** Science des données, visualisation et simulations, dont fintech.
+- **[Centre de connaissances](https://github.com/JNM-Technology/knowledge-center)** Guides, formations et documentation technique.
+- **[Systèmes et sécurité](https://github.com/JNM-Technology/systems-security)** Isolation, permissions et sécurité des applications.
 
 ## Outils, expériences et guides
 

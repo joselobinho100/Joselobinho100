@@ -1,0 +1,8 @@
+.filters,.projects { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap:1rem; }
+.filters label { display:grid; gap:.3rem; }
+.filters input,.filters select { padding:.55rem; margin:0; border:1px solid #53688f; border-radius:.4rem; font:inherit; width:100%; }
+.projects article { padding:1rem; border:1px solid #394f78; border-radius:.75rem; background:linear-gradient(140deg,#172748,#111b31); }
+.projects h3 { margin:.3rem 0; line-height:1.25; }
+.projects p { margin:.65rem 0; }
+.projects summary { cursor:pointer; }
+.projects .meta { color:#9de5ff; font-size:.88rem; }

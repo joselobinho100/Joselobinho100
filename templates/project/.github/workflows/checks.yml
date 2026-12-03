@@ -1,0 +1,18 @@
+name: Vérifications
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Vérifier Python et JavaScript
+        run: |
+          python3 -m unittest discover -s tests
+          if [ -f package.json ]; then
+            npm ci
+            npm test
+          else
+            find src -type f -name '*.js' -exec node --check {} +
+          fi

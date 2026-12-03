@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Pour citer le benchmark local JNM, utilisez les métadonnées suivantes."
+title: "JNM Technology — Évaluation locale des décisions de deux modèles Qwen"
+authors:
+  - name: JNM Technology
+type: software
+repository-code: "https://github.com/joselobinho100/Joselobinho100"
+url: "https://joselobinho100.github.io/Joselobinho100/benchmark/"

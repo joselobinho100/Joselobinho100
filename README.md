@@ -20,7 +20,9 @@ J’explore l’intelligence artificielle, les systèmes autonomes, le génie lo
 | Qwen3 0.6B | 11/20 | 17/20 |
 | Qwen3.5 4B | 20/20 | 20/20 |
 
-[Examiner les décisions](https://joselobinho100.github.io/Joselobinho100/benchmark/) · [Voir le protocole et les données](research/README.md) · [Explorer les 20 projets prioritaires](docs/PRIORITES.md)
+[Examiner les décisions](https://joselobinho100.github.io/Joselobinho100/benchmark/) · [Voir le protocole et les données](research/README.md) · [Filtrer les 20 projets du catalogue](https://joselobinho100.github.io/Joselobinho100/catalogue/)
+
+[Catalogue interactif](https://joselobinho100.github.io/Joselobinho100/catalogue/) · [Taxonomie et niveaux](docs/TAXONOMIE.md) · [Standards de publication](docs/INDUSTRIALISATION.md) · [Flux Atom](https://joselobinho100.github.io/Joselobinho100/feeds/atom.xml)
 
 ## Explorer JNM
 

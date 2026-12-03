@@ -118,7 +118,17 @@ function load(records, source) {
     const avatar = document.createElement("div");
     avatar.className = "agent-avatar";
     avatar.setAttribute("aria-hidden", "true");
-    desk.append(avatar, name, document.createElement("span"));
+    const scene = document.createElement("div");
+    scene.className = "desk-scene";
+    scene.setAttribute("aria-hidden", "true");
+    const table = document.createElement("div");
+    table.className = "iso-table";
+    const monitor = document.createElement("div");
+    monitor.className = "iso-monitor";
+    const chair = document.createElement("div");
+    chair.className = "iso-chair";
+    scene.append(table, monitor, chair, avatar);
+    desk.append(scene, name, document.createElement("span"));
     desk.addEventListener("click", () => {
       selected = selected === agent ? "" : agent;
       draw();

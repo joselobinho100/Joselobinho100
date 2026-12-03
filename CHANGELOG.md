@@ -1,5 +1,10 @@
 # Historique
 
+## Vitrine et bureau
+
+- Postes projetés avec écrans, fauteuils et agents dont la couleur suit l’état.
+- Animation lumineuse de la bannière du portail, désactivée si la réduction des animations est demandée.
+
 ## Prototypes JNM
 
 - Serveur MCP STDIO et explorateur de fichiers graphique.

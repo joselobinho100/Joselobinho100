@@ -42,4 +42,8 @@ dd { margin: .2rem 0 0; color: #bac8de; line-height: 1.5 }
 .gallery figure { margin: 0; overflow: hidden; border: 1px solid #25385d; border-radius: .85rem; background: #101b32 }
 .gallery figure img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #05070d }
 .gallery figcaption { padding: .8rem 1rem }
+.hero { position: relative }
+.hero::after { content: ""; position: absolute; inset: 0 0 auto; aspect-ratio: 8 / 3; background: linear-gradient(112deg, transparent 38%, #8abbff30 50%, transparent 62%); pointer-events: none; animation: banner-light 4s ease-out both }
+@keyframes banner-light { 0% { opacity: 0; transform: translateX(-52%) } 45% { opacity: .8 } 100% { opacity: 0; transform: translateX(52%) } }
+@media (prefers-reduced-motion: reduce) { .hero::after { animation: none; opacity: 0 } }
 

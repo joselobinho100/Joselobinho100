@@ -31,4 +31,13 @@ button:focus-visible, input:focus-visible { outline: 2px solid white; outline-of
 .desk[data-state="working"] .agent-avatar { animation: shift .8s ease-in-out infinite alternate }
 @keyframes shift { to { transform: translateX(10px) translateY(-2px) } }
 @media (prefers-reduced-motion: reduce) { .desk[data-state="working"] .agent-avatar { animation: none } }
+/* Keep controls and names in the document flow. Only the furniture is projected. */
+.desk { min-height: 165px; background: linear-gradient(165deg, #1a2e4d, #0d192d); }
+.desk-scene { position: relative; width: 120px; max-width: 100%; height: 94px; margin: 0 auto .5rem; }
+.iso-table { position: absolute; width: 59px; height: 38px; left: 28px; top: 41px; transform: skewY(-24deg); background: #35588b; box-shadow: 5px 5px #132a4c, 5px 13px #122444; border: 1px solid #7697c8; }
+.iso-monitor { position: absolute; width: 27px; height: 22px; left: 47px; top: 28px; transform: skewY(-24deg); background: #111f37; border: 3px solid #6380aa; box-shadow: 0 4px #0e1a31; }
+.iso-monitor::after { content: ""; display: block; margin: 4px; height: 3px; background: var(--signal); box-shadow: 0 0 8px var(--signal); }
+.iso-chair { position: absolute; left: 15px; top: 64px; width: 27px; height: 20px; border-radius: 6px; background: #162541; transform: skewY(-24deg); box-shadow: 0 5px #080f1d; }
+.desk-scene .agent-avatar { position: absolute; top: 49px; left: 20px; margin: 0; width: 15px; height: 15px; border-radius: 5px; box-shadow: 1px 9px 0 -2px var(--signal), 0 0 12px var(--signal); }
+.desk-scene .agent-avatar::after { content: ""; width: 7px; height: 3px; border-radius: 2px; position: absolute; top: 5px; left: 4px; background: #0c1930; }
 

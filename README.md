@@ -6,6 +6,22 @@ J’explore l’intelligence artificielle, les systèmes autonomes, le génie lo
 
 [Visiter le portail](https://joselobinho100.github.io/Joselobinho100/) · [Divisions](#divisions) · [Bibliothèque](docs/README.md) · [Feuille de route](ROADMAP.md) · [Contributions GitHub](https://github.com/joselobinho100#contribution-activity)
 
+## À la une chez JNM
+
+<p>
+  <a href="https://joselobinho100.github.io/Joselobinho100/benchmark/"><img src="assets/jnm/profile/overview-benchmark.svg" width="48%" alt="Comparateur IA — deux modèles Qwen, vingt tâches"></a>
+  <a href="https://joselobinho100.github.io/Joselobinho100/bureau/"><img src="assets/jnm/profile/overview-office.svg" width="48%" alt="Bureau des agents — simulation interactive et import JSON"></a>
+</p>
+
+**Résultats du benchmark local** · Décisions correctes par politique
+
+| Modèle | Lecture stricte | Lecture et traduction |
+| --- | ---: | ---: |
+| Qwen3 0.6B | 11/20 | 17/20 |
+| Qwen3.5 4B | 20/20 | 20/20 |
+
+[Examiner les décisions](https://joselobinho100.github.io/Joselobinho100/benchmark/) · [Voir le protocole et les données](research/README.md) · [Explorer les 20 projets prioritaires](docs/PRIORITES.md)
+
 ## Explorer JNM
 
 [20 projets prioritaires de JNM](docs/PRIORITES.md) · [Benchmark étendu](research/README.md#benchmark-étendu--vingt-tâches)
@@ -35,7 +51,6 @@ J’explore l’intelligence artificielle, les systèmes autonomes, le génie lo
 
 | Publication | Ce qu’on peut vérifier |
 | --- | --- |
-| [Comparateur interactif des modèles](https://joselobinho100.github.io/Joselobinho100/benchmark/) | Comparer les résultats des deux modèles Qwen et inspecter les décisions tâche par tâche. |
 | [Format des événements d’agents](lab/EVENTS.md) | Valider un export, vérifier les états et retrouver les champs attendus par le bureau. |
 | [Programme des 20 projets](docs/PRIORITES.md) | Voir les prototypes existants, les travaux prévus et leurs critères de validation. |
 | [JNM File Manager pour Windows](https://github.com/joselobinho100/Joselobinho100/releases/tag/file-manager-v0.1.0) | Télécharger l’exécutable et vérifier son empreinte avant de l’essayer. |

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="272" viewBox="0 0 640 272">
+<title>Comparateur IA</title><desc>2 modèles · 20 tâches</desc>
+<defs><linearGradient id="background" x2="1" y2="1"><stop stop-color="#111b32"/><stop offset="1" stop-color="#070e1f"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#284165" stroke-opacity=".42"/></pattern></defs>
+<rect x="1" y="1" width="638" height="270" rx="22" fill="url(#background)" stroke="#79e7ff" stroke-opacity=".64" stroke-width="2"/>
+<rect x="368" y="32" width="240" height="208" rx="14" fill="url(#grid)" stroke="#314767"/>
+<g font-family="system-ui,sans-serif" font-size="15" font-weight="650" fill="#edf6ff"><text x="389" y="84">Qwen3 0.6B</text><text x="587" y="84" text-anchor="end">11/20</text><text x="389" y="152">Qwen3.5 4B</text><text x="587" y="152" text-anchor="end">20/20</text><text x="389" y="210">Lecture stricte</text></g><path d="M389 106h198m-198 68h198" stroke="#263b57" stroke-width="10" stroke-linecap="round"/><path d="M389 106h109m-109 68h198" stroke="#79e7ff" stroke-width="10" stroke-linecap="round"/>
+<g font-family="system-ui, sans-serif"><text x="32" y="65" font-size="16" font-weight="700" letter-spacing="2" fill="#79e7ff">BENCHMARK LOCAL</text><text x="32" y="120" font-size="34" font-weight="750" fill="#f3f8ff">Comparateur IA</text><text x="32" y="155" font-size="18" fill="#bdcde6">2 modèles · 20 tâches</text><rect x="32" y="194" width="181" height="40" rx="20" fill="#79e7ff"/><text x="48" y="220" font-size="16" font-weight="750" fill="#081426">Ouvrir la démo →</text></g>
+</svg>

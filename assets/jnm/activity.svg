@@ -8,15 +8,15 @@
 <text x="253" y="73" font-size="14">Forks</text>
 <text x="253" y="105" font-size="25" fill="#92c4ff">0</text>
 <text x="480" y="73" font-size="14">Commits</text>
-<text x="480" y="105" font-size="25" fill="#92c4ff">11</text>
+<text x="480" y="105" font-size="25" fill="#92c4ff">25</text>
 <text x="26" y="139" font-size="14">Commits par jour actif · 6 dates récentes au maximum</text>
 <text x="26" y="164" font-size="12">2026-02-25</text>
-<rect x="144" y="153" width="40.0" height="12" rx="4" fill="#5594ff"/>
-<text x="192.0" y="164" font-size="12">1</text>
+<rect x="144" y="153" width="16.7" height="12" rx="4" fill="#5594ff"/>
+<text x="168.7" y="164" font-size="12">1</text>
 <text x="26" y="184" font-size="12">2026-12-03</text>
 <rect x="144" y="173" width="400.0" height="12" rx="4" fill="#5594ff"/>
-<text x="552.0" y="184" font-size="12">10</text>
-<text x="26" y="306" font-size="17">Calendrier isométrique · 12 semaines</text>
+<text x="552.0" y="184" font-size="12">24</text>
+<text x="26" y="306" font-size="17">Calendrier isométrique · 12 semaines jusqu’au dernier commit</text>
 <g><title>2026-09-14 : 0 commit(s)</title>
 <path fill="#294065" d="M138 344l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-09-15 : 0 commit(s)</title>
@@ -171,6 +171,10 @@
 <path fill="#294065" d="M198 442l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-27 : 0 commit(s)</title>
 <path fill="#294065" d="M228 442l13 6l-13 6l-13 -6Z"/></g>
+<g><title>2026-12-03 : 24 commit(s)</title>
+<path fill="#3165bd" d="M245 414l13 6v34l-13 -6Z"/>
+<path fill="#244b91" d="M258 420l13 -6v34l-13 6Z"/>
+<path fill="#8bc5ff" d="M258 408l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-22 : 0 commit(s)</title>
 <path fill="#294065" d="M183 449l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-28 : 0 commit(s)</title>

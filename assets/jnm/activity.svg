@@ -4,183 +4,197 @@
 <g font-family="system-ui,sans-serif" fill="#e1edff">
 <text x="26" y="35" font-size="21">Activité du dépôt JNM</text>
 <text x="26" y="73" font-size="14">Étoiles</text>
-<text x="26" y="105" font-size="25" fill="#92c4ff">0</text>
+<text x="26" y="105" font-size="25" fill="#92c4ff">1</text>
 <text x="253" y="73" font-size="14">Forks</text>
 <text x="253" y="105" font-size="25" fill="#92c4ff">0</text>
 <text x="480" y="73" font-size="14">Commits</text>
-<text x="480" y="105" font-size="25" fill="#92c4ff">25</text>
+<text x="480" y="105" font-size="25" fill="#92c4ff">45</text>
 <text x="26" y="139" font-size="14">Commits par jour actif · 6 dates récentes au maximum</text>
 <text x="26" y="164" font-size="12">2026-02-25</text>
-<rect x="144" y="153" width="16.7" height="12" rx="4" fill="#5594ff"/>
-<text x="168.7" y="164" font-size="12">1</text>
+<rect x="144" y="153" width="11.1" height="12" rx="4" fill="#5594ff"/>
+<text x="163.1" y="164" font-size="12">1</text>
 <text x="26" y="184" font-size="12">2026-12-03</text>
 <rect x="144" y="173" width="400.0" height="12" rx="4" fill="#5594ff"/>
-<text x="552.0" y="184" font-size="12">24</text>
+<text x="552.0" y="184" font-size="12">36</text>
+<text x="26" y="204" font-size="12">2026-12-04</text>
+<rect x="144" y="193" width="22.2" height="12" rx="4" fill="#5594ff"/>
+<text x="174.2" y="204" font-size="12">2</text>
+<text x="26" y="224" font-size="12">2026-12-05</text>
+<rect x="144" y="213" width="22.2" height="12" rx="4" fill="#5594ff"/>
+<text x="174.2" y="224" font-size="12">2</text>
+<text x="26" y="244" font-size="12">2026-12-06</text>
+<rect x="144" y="233" width="22.2" height="12" rx="4" fill="#5594ff"/>
+<text x="174.2" y="244" font-size="12">2</text>
+<text x="26" y="264" font-size="12">2026-12-07</text>
+<rect x="144" y="253" width="22.2" height="12" rx="4" fill="#5594ff"/>
+<text x="174.2" y="264" font-size="12">2</text>
 <text x="26" y="306" font-size="17">Calendrier isométrique · 12 semaines jusqu’au dernier commit</text>
-<g><title>2026-09-14 : 0 commit(s)</title>
-<path fill="#294065" d="M138 344l13 6l-13 6l-13 -6Z"/></g>
-<g><title>2026-09-15 : 0 commit(s)</title>
-<path fill="#294065" d="M123 351l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-09-21 : 0 commit(s)</title>
-<path fill="#294065" d="M153 351l13 6l-13 6l-13 -6Z"/></g>
-<g><title>2026-09-16 : 0 commit(s)</title>
-<path fill="#294065" d="M108 358l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M138 344l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-09-22 : 0 commit(s)</title>
-<path fill="#294065" d="M138 358l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M123 351l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-09-28 : 0 commit(s)</title>
-<path fill="#294065" d="M168 358l13 6l-13 6l-13 -6Z"/></g>
-<g><title>2026-09-17 : 0 commit(s)</title>
-<path fill="#294065" d="M93 365l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M153 351l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-09-23 : 0 commit(s)</title>
-<path fill="#294065" d="M123 365l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M108 358l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-09-29 : 0 commit(s)</title>
-<path fill="#294065" d="M153 365l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M138 358l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-05 : 0 commit(s)</title>
-<path fill="#294065" d="M183 365l13 6l-13 6l-13 -6Z"/></g>
-<g><title>2026-09-18 : 0 commit(s)</title>
-<path fill="#294065" d="M78 372l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M168 358l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-09-24 : 0 commit(s)</title>
-<path fill="#294065" d="M108 372l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M93 365l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-09-30 : 0 commit(s)</title>
-<path fill="#294065" d="M138 372l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M123 365l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-06 : 0 commit(s)</title>
-<path fill="#294065" d="M168 372l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M153 365l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-12 : 0 commit(s)</title>
-<path fill="#294065" d="M198 372l13 6l-13 6l-13 -6Z"/></g>
-<g><title>2026-09-19 : 0 commit(s)</title>
-<path fill="#294065" d="M63 379l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M183 365l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-09-25 : 0 commit(s)</title>
-<path fill="#294065" d="M93 379l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M78 372l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-01 : 0 commit(s)</title>
-<path fill="#294065" d="M123 379l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M108 372l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-07 : 0 commit(s)</title>
-<path fill="#294065" d="M153 379l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M138 372l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-13 : 0 commit(s)</title>
-<path fill="#294065" d="M183 379l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M168 372l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-19 : 0 commit(s)</title>
-<path fill="#294065" d="M213 379l13 6l-13 6l-13 -6Z"/></g>
-<g><title>2026-09-20 : 0 commit(s)</title>
-<path fill="#294065" d="M48 386l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M198 372l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-09-26 : 0 commit(s)</title>
-<path fill="#294065" d="M78 386l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M63 379l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-02 : 0 commit(s)</title>
-<path fill="#294065" d="M108 386l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M93 379l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-08 : 0 commit(s)</title>
-<path fill="#294065" d="M138 386l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M123 379l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-14 : 0 commit(s)</title>
-<path fill="#294065" d="M168 386l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M153 379l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-20 : 0 commit(s)</title>
-<path fill="#294065" d="M198 386l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M183 379l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-26 : 0 commit(s)</title>
-<path fill="#294065" d="M228 386l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M213 379l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-09-27 : 0 commit(s)</title>
-<path fill="#294065" d="M63 393l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M48 386l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-03 : 0 commit(s)</title>
-<path fill="#294065" d="M93 393l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M78 386l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-09 : 0 commit(s)</title>
-<path fill="#294065" d="M123 393l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M108 386l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-15 : 0 commit(s)</title>
-<path fill="#294065" d="M153 393l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M138 386l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-21 : 0 commit(s)</title>
-<path fill="#294065" d="M183 393l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M168 386l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-27 : 0 commit(s)</title>
-<path fill="#294065" d="M213 393l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M198 386l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-02 : 0 commit(s)</title>
-<path fill="#294065" d="M243 393l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M228 386l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-04 : 0 commit(s)</title>
-<path fill="#294065" d="M78 400l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M63 393l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-10 : 0 commit(s)</title>
-<path fill="#294065" d="M108 400l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M93 393l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-16 : 0 commit(s)</title>
-<path fill="#294065" d="M138 400l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M123 393l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-22 : 0 commit(s)</title>
-<path fill="#294065" d="M168 400l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M153 393l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-28 : 0 commit(s)</title>
-<path fill="#294065" d="M198 400l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M183 393l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-03 : 0 commit(s)</title>
-<path fill="#294065" d="M228 400l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M213 393l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-09 : 0 commit(s)</title>
-<path fill="#294065" d="M258 400l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M243 393l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-11 : 0 commit(s)</title>
-<path fill="#294065" d="M93 407l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M78 400l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-17 : 0 commit(s)</title>
-<path fill="#294065" d="M123 407l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M108 400l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-23 : 0 commit(s)</title>
-<path fill="#294065" d="M153 407l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M138 400l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-29 : 0 commit(s)</title>
-<path fill="#294065" d="M183 407l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M168 400l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-04 : 0 commit(s)</title>
-<path fill="#294065" d="M213 407l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M198 400l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-10 : 0 commit(s)</title>
-<path fill="#294065" d="M243 407l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M228 400l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-16 : 0 commit(s)</title>
-<path fill="#294065" d="M273 407l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M258 400l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-18 : 0 commit(s)</title>
-<path fill="#294065" d="M108 414l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M93 407l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-24 : 0 commit(s)</title>
-<path fill="#294065" d="M138 414l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M123 407l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-30 : 0 commit(s)</title>
-<path fill="#294065" d="M168 414l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M153 407l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-05 : 0 commit(s)</title>
-<path fill="#294065" d="M198 414l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M183 407l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-11 : 0 commit(s)</title>
-<path fill="#294065" d="M228 414l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M213 407l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-17 : 0 commit(s)</title>
-<path fill="#294065" d="M258 414l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M243 407l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-23 : 0 commit(s)</title>
-<path fill="#294065" d="M288 414l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M273 407l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-25 : 0 commit(s)</title>
-<path fill="#294065" d="M123 421l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M108 414l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-10-31 : 0 commit(s)</title>
-<path fill="#294065" d="M153 421l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M138 414l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-06 : 0 commit(s)</title>
-<path fill="#294065" d="M183 421l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M168 414l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-12 : 0 commit(s)</title>
-<path fill="#294065" d="M213 421l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M198 414l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-18 : 0 commit(s)</title>
-<path fill="#294065" d="M243 421l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M228 414l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-24 : 0 commit(s)</title>
-<path fill="#294065" d="M273 421l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M258 414l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-30 : 0 commit(s)</title>
-<path fill="#294065" d="M303 421l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M288 414l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-01 : 0 commit(s)</title>
-<path fill="#294065" d="M138 428l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M123 421l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-07 : 0 commit(s)</title>
-<path fill="#294065" d="M168 428l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M153 421l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-13 : 0 commit(s)</title>
-<path fill="#294065" d="M198 428l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M183 421l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-19 : 0 commit(s)</title>
-<path fill="#294065" d="M228 428l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M213 421l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-25 : 0 commit(s)</title>
-<path fill="#294065" d="M258 428l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M243 421l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-12-01 : 0 commit(s)</title>
-<path fill="#294065" d="M288 428l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M273 421l13 6l-13 6l-13 -6Z"/></g>
+<g><title>2026-12-07 : 2 commit(s)</title>
+<path fill="#3165bd" d="M290 424l13 6v3l-13 -6Z"/>
+<path fill="#244b91" d="M303 430l13 -6v3l-13 6Z"/>
+<path fill="#8bc5ff" d="M303 418l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-08 : 0 commit(s)</title>
-<path fill="#294065" d="M153 435l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M138 428l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-14 : 0 commit(s)</title>
-<path fill="#294065" d="M183 435l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M168 428l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-20 : 0 commit(s)</title>
-<path fill="#294065" d="M213 435l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M198 428l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-26 : 0 commit(s)</title>
-<path fill="#294065" d="M243 435l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M228 428l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-12-02 : 0 commit(s)</title>
-<path fill="#294065" d="M273 435l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M258 428l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-15 : 0 commit(s)</title>
-<path fill="#294065" d="M168 442l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M153 435l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-21 : 0 commit(s)</title>
-<path fill="#294065" d="M198 442l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M183 435l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-27 : 0 commit(s)</title>
-<path fill="#294065" d="M228 442l13 6l-13 6l-13 -6Z"/></g>
-<g><title>2026-12-03 : 24 commit(s)</title>
-<path fill="#3165bd" d="M245 414l13 6v34l-13 -6Z"/>
-<path fill="#244b91" d="M258 420l13 -6v34l-13 6Z"/>
-<path fill="#8bc5ff" d="M258 408l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M213 435l13 6l-13 6l-13 -6Z"/></g>
+<g><title>2026-12-03 : 36 commit(s)</title>
+<path fill="#3165bd" d="M230 407l13 6v34l-13 -6Z"/>
+<path fill="#244b91" d="M243 413l13 -6v34l-13 6Z"/>
+<path fill="#8bc5ff" d="M243 401l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-22 : 0 commit(s)</title>
-<path fill="#294065" d="M183 449l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M168 442l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-28 : 0 commit(s)</title>
-<path fill="#294065" d="M213 449l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M198 442l13 6l-13 6l-13 -6Z"/></g>
+<g><title>2026-12-04 : 2 commit(s)</title>
+<path fill="#3165bd" d="M215 445l13 6v3l-13 -6Z"/>
+<path fill="#244b91" d="M228 451l13 -6v3l-13 6Z"/>
+<path fill="#8bc5ff" d="M228 439l13 6l-13 6l-13 -6Z"/></g>
 <g><title>2026-11-29 : 0 commit(s)</title>
-<path fill="#294065" d="M198 456l13 6l-13 6l-13 -6Z"/></g>
+<path fill="#294065" d="M183 449l13 6l-13 6l-13 -6Z"/></g>
+<g><title>2026-12-05 : 2 commit(s)</title>
+<path fill="#3165bd" d="M200 452l13 6v3l-13 -6Z"/>
+<path fill="#244b91" d="M213 458l13 -6v3l-13 6Z"/>
+<path fill="#8bc5ff" d="M213 446l13 6l-13 6l-13 -6Z"/></g>
+<g><title>2026-12-06 : 2 commit(s)</title>
+<path fill="#3165bd" d="M185 459l13 6v3l-13 -6Z"/>
+<path fill="#244b91" d="M198 465l13 -6v3l-13 6Z"/>
+<path fill="#8bc5ff" d="M198 453l13 6l-13 6l-13 -6Z"/></g>
 <text x="335" y="379" font-size="13">Une case par jour</text>
 <text x="335" y="401" font-size="13">La hauteur représente les commits</text>
 </g></svg>

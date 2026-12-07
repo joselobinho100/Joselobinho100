@@ -10,6 +10,7 @@ BASE = "https://joselobinho100.github.io/Joselobinho100"
 PAGES = {
     "Portail": "/",
     "Bureau des agents": "/bureau/",
+    "Essais JNM": "/essais/",
     "Catalogue": "/catalogue/",
     "Comparateur IA": "/benchmark/",
     "Code Visualizer": "/visualiseur/",

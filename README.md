@@ -6,12 +6,17 @@ J’explore l’intelligence artificielle, les systèmes autonomes, le génie lo
 
 [Visiter le portail](https://joselobinho100.github.io/Joselobinho100/) · [Divisions](#divisions) · [Bibliothèque](docs/README.md) · [Feuille de route](ROADMAP.md) · [Contributions GitHub](https://github.com/joselobinho100#contribution-activity)
 
-## À la une chez JNM
+## Essayer JNM
 
-<p>
-  <a href="https://joselobinho100.github.io/Joselobinho100/benchmark/"><img src="assets/jnm/profile/overview-benchmark.svg" width="48%" alt="Comparateur IA — deux modèles Qwen, vingt tâches"></a>
-  <a href="https://joselobinho100.github.io/Joselobinho100/bureau/"><img src="assets/jnm/profile/overview-office.svg" width="48%" alt="Bureau des agents — simulation interactive et import JSON"></a>
-</p>
+| Vous voulez… | Ouvrir |
+| --- | --- |
+| Examiner une page web et comparer deux versions d’un site fictif | [Diagnostic web](https://joselobinho100.github.io/Joselobinho100/essais/#site) |
+| Comparer deux exports et récupérer les écarts | [Rapprochement CSV](https://joselobinho100.github.io/Joselobinho100/essais/#tableaux) · [Outil Python CSV/XLSX](lab/reconcile_tables.py) |
+| Exécuter une mission et suivre son journal | [Mission documentaire](https://joselobinho100.github.io/Joselobinho100/essais/#mission) · [Parcours local et Bureau](essais/README.md#mission-documentaire-locale) |
+| Voir et vérifier une protection de rendu | [Cyber Lab](https://joselobinho100.github.io/Joselobinho100/essais/#cyber) |
+| Essayer un outil Windows | [JNM File Manager](https://github.com/joselobinho100/Joselobinho100/releases/tag/file-manager-v0.1.0) |
+
+## Recherche
 
 **Résultats du benchmark local** · Décisions correctes par politique
 

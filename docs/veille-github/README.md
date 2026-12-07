@@ -2,6 +2,8 @@
 
 Relevé du 7 décembre 2026. Ce catalogue renvoie aux sources d’origine pour étudier des projets et leurs mainteneurs.
 
+[Projets à installer et à explorer · cyber, IA et logiciels de bureau](projets-installables.md)
+
 ## Les 10 dépôts les plus étoilés
 
 | Rang | Dépôt GitHub |

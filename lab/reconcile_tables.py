@@ -1,6 +1,7 @@
 """Rapproche deux CSV UTF-8 ou classeurs Excel par identifiant et exporte les écarts."""
 import argparse
 import csv
+from itertools import chain
 from collections import defaultdict
 from pathlib import Path
 from zipfile import BadZipFile, ZipFile
@@ -84,6 +85,37 @@ def spreadsheet_text(value):
     return "'" + value if value.startswith(("\r", "\t", "\n")) or value.lstrip().startswith(("=", "+", "-", "@")) else value
 
 
+HEADERS = ("statut", "identifiant", "champ", "référence", "comparaison")
+
+
+def write_report(path, rows):
+    extension = path.suffix.lower()
+    if extension == ".xlsx":
+        from openpyxl import Workbook
+        from openpyxl.cell import WriteOnlyCell
+
+        workbook = Workbook(write_only=True)
+        try:
+            with path.open("xb") as file:
+                sheet = workbook.create_sheet("Écarts")
+                sheet.freeze_panes = "A2"
+                for row in chain((HEADERS,), rows):
+                    cells = [WriteOnlyCell(sheet, value) for value in row]
+                    for cell in cells:
+                        cell.data_type = "s"
+                    sheet.append(cells)
+                workbook.save(file)
+        finally:
+            workbook.close()
+    elif extension == ".csv":
+        with path.open("x", encoding="utf-8-sig", newline="") as file:
+            writer = csv.writer(file, delimiter=";")
+            writer.writerow(HEADERS)
+            writer.writerows(map(spreadsheet_text, row) for row in rows)
+    else:
+        raise ValueError("Le rapport doit porter l’extension .csv ou .xlsx.")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("reference", type=Path)
@@ -93,12 +125,9 @@ def main():
     args = parser.parse_args()
     try:
         rows = list(compare(read_rows(args.reference), read_rows(args.comparaison), args.cle))
-        with args.rapport.open("x", encoding="utf-8-sig", newline="") as output:
-            writer = csv.writer(output, delimiter=";")
-            writer.writerow(["statut", "identifiant", "champ", "référence", "comparaison"])
-            writer.writerows(map(spreadsheet_text, row) for row in rows)
+        write_report(args.rapport, rows)
     except ModuleNotFoundError:
-        parser.error("Installez openpyxl pour lire les fichiers XLSX. Le CSV fonctionne sans dépendance.")
+        parser.error("Installez openpyxl pour lire ou écrire les fichiers XLSX. Le CSV fonctionne sans dépendance.")
     except (OSError, ValueError, csv.Error, BadZipFile) as error:
         parser.error(str(error))
     print(f"{len(rows)} écart(s) : {args.rapport}")

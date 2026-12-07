@@ -4,10 +4,10 @@ Depuis la racine du dépôt, lancez `python -m http.server 8000 --bind 127.0.0.1
 
 ## Rapprochement Python
 
-La version Python accepte les CSV UTF-8 et la première feuille des XLSX. Pour Excel, installer `openpyxl` dans un environnement Python dédié. Les résultats s’ouvrent dans Excel comme CSV. Les formules des classeurs sont lues via la dernière valeur mise en cache par Excel, qui peut manquer. Les cellules sont comparées en tant que texte. Les doublons sont signalés sans appariement arbitraire et un rapport existant est préservé.
+La version Python accepte les CSV UTF-8 et la première feuille des XLSX. Pour Excel, installer `openpyxl` dans un environnement Python dédié. Choisir l’extension .xlsx pour un classeur de rapport, ou .csv pour un export texte compatible Excel. Les formules des classeurs sont lues via la dernière valeur mise en cache par Excel, qui peut manquer. Les cellules sont comparées en tant que texte. Les doublons sont signalés sans appariement arbitraire et un rapport existant est préservé.
 
 ```sh
-python lab/reconcile_tables.py avant.csv apres.xlsx ecarts.csv --cle id
+python lab/reconcile_tables.py avant.csv apres.xlsx ecarts.xlsx --cle id
 ```
 
 ## Mission documentaire locale

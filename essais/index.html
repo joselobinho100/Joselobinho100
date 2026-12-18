@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Quatre démonstrations JNM Technology à essayer dans votre navigateur.">
+  <title>Essayer les outils · JNM Technology</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <header><a href="../">JNM Technology</a><a href="../bureau/">Bureau des agents</a></header>
+  <main>
+    <h1>Les outils JNM à essayer</h1>
+    <p>Les fichiers sélectionnés sont traités dans ce navigateur. Aucun compte requis.</p>
+    <nav aria-label="Démonstrations">
+      <a href="#site">Diagnostic web</a><a href="#tableaux">Rapprochement CSV</a>
+      <a href="#mission">Mission documentaire</a><a href="#cyber">Cyber Lab</a>
+    </nav>
+    <section id="site">
+      <h2>Diagnostic web</h2>
+      <p>Importez une page HTML ou testez les deux versions de l’exemple fictif. Le diagnostic examine le fichier source. Il ne mesure pas le rendu, la vitesse réseau ni les scripts en production.</p>
+      <label>Fichier HTML <input id="html-input" type="file" accept=".html,.htm,text/html"></label>
+      <div class="actions"><button id="audit-before">Analyser l’avant</button><button id="audit-after">Analyser l’après</button></div>
+      <div class="comparison">
+        <figure><figcaption>Avant · site fictif</figcaption><iframe title="Exemple avant refonte" loading="lazy" sandbox src="avant.html"></iframe></figure>
+        <figure><figcaption>Après · site fictif</figcaption><iframe title="Exemple après refonte" loading="lazy" sandbox src="apres.html"></iframe></figure>
+      </div>
+      <pre id="audit-result" role="status">Sélectionnez une version à analyser.</pre>
+      <div class="actions"><a href="https://pagespeed.web.dev/">Mesurer un site en ligne avec PageSpeed Insights ↗</a><a href="brief-refonte.md" download>Télécharger un brief de refonte</a></div>
+    </section>
+    <section id="tableaux">
+      <h2>Rapprocher deux tableaux</h2>
+      <p>Comparez les exports CSV de deux systèmes par identifiant. Les cellules sont comparées en tant que texte. Excel peut enregistrer un tableau au format CSV UTF-8.</p>
+      <label>Tableau de référence <input id="csv-left" type="file" accept=".csv,text/csv"></label>
+      <label>Tableau à comparer <input id="csv-right" type="file" accept=".csv,text/csv"></label>
+      <label>Nom de la colonne identifiante <input id="csv-key" value="id"></label>
+      <div class="actions"><button id="csv-example">Essayer un exemple</button><button id="csv-run">Comparer les fichiers</button><button id="csv-download" disabled>Exporter pour Excel</button></div>
+      <pre id="csv-result" role="status">Le rapport apparaît ici.</pre>
+    </section>
+    <section id="mission">
+      <h2>Mission documentaire</h2>
+      <p>Le navigateur inventorie les fichiers, extrait leurs premières lignes et prépare un rapport avec leurs noms. Le traitement est déterministe. Une version Python utilise Ollama en option pour produire une synthèse avec un modèle local.</p>
+      <label>Fichiers texte UTF-8 <input id="mission-input" type="file" accept=".txt,.md,.csv,text/plain" multiple></label>
+      <div class="actions"><button id="mission-example">Préparer l’exemple</button><button id="mission-run">Préparer mes fichiers</button><button id="mission-save" disabled>Valider et télécharger</button><button id="mission-export" disabled>Exporter le journal pour le Bureau</button><button id="mission-clear">Effacer le brouillon local</button></div>
+      <pre id="mission-result" role="status">Le brouillon et le journal apparaissent ici. Le brouillon reste en mémoire tant que cette page est ouverte.</pre>
+      <a href="../bureau/">Voir le Bureau des agents</a> · <a href="https://github.com/joselobinho100/Joselobinho100/blob/main/essais/README.md#mission-documentaire-locale">Configurer la mission Python et Ollama</a>
+    </section>
+    <section id="cyber">
+      <h2>Cyber Lab · Protection du rendu</h2>
+      <p>Le module affiche une valeur importée comme texte et exécute trois vérifications dans la page. Vous pouvez inspecter le résultat et relancer les vérifications avec votre propre texte.</p>
+      <label>Valeur importée <input id="cyber-input" value="&lt;strong&gt;message externe&lt;/strong&gt;"></label>
+      <button id="cyber-run">Vérifier le rendu</button>
+      <output id="cyber-render"></output>
+      <pre id="cyber-result" role="status"></pre>
+      <a href="https://github.com/joselobinho100/Joselobinho100/blob/main/docs/academy/securite-web.md">Lire l’exercice dans le dépôt</a>
+    </section>
+  </main>
+  <footer><a href="https://github.com/JNM-Technology">GitHub · JNM Technology</a></footer>
+</body>
+</html>

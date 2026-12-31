@@ -2077,5 +2077,38 @@
         "ms": 121
       }
     }
+  },
+  {
+    "timestamp": "2026-12-31T19:51:01+00:00",
+    "pages": {
+      "Portail": {
+        "status": 200,
+        "ms": 183
+      },
+      "Bureau des agents": {
+        "status": 200,
+        "ms": 552
+      },
+      "Catalogue": {
+        "status": 200,
+        "ms": 155
+      },
+      "Comparateur IA": {
+        "status": 200,
+        "ms": 181
+      },
+      "Code Visualizer": {
+        "status": 200,
+        "ms": 153
+      },
+      "Bureau web": {
+        "status": 200,
+        "ms": 171
+      },
+      "Calcul WebAssembly": {
+        "status": 200,
+        "ms": 181
+      }
+    }
   }
 ]
